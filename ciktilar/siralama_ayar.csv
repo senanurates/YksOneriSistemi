@@ -1,0 +1,1801 @@
+﻿Set,Referans,Yontem,Profil,Seed,PrecisionAt3,NdcgAt5,Spearman
+ayar,A,M0 Rastgele,P1 Duzenli,1000,0.0000,0.8184,-0.2727
+ayar,B,M0 Rastgele,P1 Duzenli,1000,0.3333,0.6587,0.1030
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1000,1.0000,0.9900,0.8788
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1000,0.6667,0.7853,0.4909
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1000,1.0000,0.9900,0.9152
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1000,0.6667,0.7853,0.5636
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1000,1.0000,0.9900,0.9152
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1000,0.6667,0.7853,0.5636
+ayar,A,M5 D skoru,P1 Duzenli,1000,0.6667,0.9873,0.8303
+ayar,B,M5 D skoru,P1 Duzenli,1000,0.6667,0.8359,0.7333
+ayar,A,M6 P skoru (tam),P1 Duzenli,1000,0.6667,0.9508,0.6970
+ayar,B,M6 P skoru (tam),P1 Duzenli,1000,1.0000,0.9982,0.9636
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1001,0.0000,0.8867,-0.5758
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1001,0.0000,0.6672,-0.5636
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1001,1.0000,0.9854,0.5758
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1001,0.6667,0.8218,0.0667
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1001,1.0000,0.9854,0.6121
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1001,0.6667,0.8218,0.1152
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1001,1.0000,0.9854,0.5758
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1001,0.6667,0.8218,0.0667
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1001,1.0000,0.9860,0.8061
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1001,0.6667,0.8224,0.1636
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1001,0.6667,0.9752,0.3212
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1001,0.6667,0.9919,0.9515
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1002,0.0000,0.9677,-0.0182
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1002,0.0000,0.6417,-0.3818
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1002,0.6667,0.9767,0.4377
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1002,0.3333,0.8562,0.5350
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1002,0.6667,0.9779,0.4377
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1002,0.6667,0.8612,0.4863
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1002,0.6667,0.9779,0.4377
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1002,0.6667,0.8612,0.4863
+ayar,A,M5 D skoru,P3 UnutmaRiski,1002,0.6667,0.9770,0.5273
+ayar,B,M5 D skoru,P3 UnutmaRiski,1002,0.3333,0.8483,0.4303
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1002,0.3333,0.9685,0.1879
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1002,1.0000,1.0000,1.0000
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1003,0.0000,0.7440,-0.5758
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1003,0.3333,0.4893,-0.3455
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1003,0.6667,0.8452,0.3654
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1003,0.6667,0.7920,0.7184
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1003,0.6667,0.9023,0.4329
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1003,0.6667,0.7847,0.7134
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1003,0.6667,0.9023,0.4329
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1003,0.6667,0.7847,0.7134
+ayar,A,M5 D skoru,P4 DusukOrneklem,1003,0.3333,0.9647,0.4545
+ayar,B,M5 D skoru,P4 DusukOrneklem,1003,0.3333,0.9048,0.2606
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1003,0.3333,0.8039,0.0424
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1003,0.6667,0.9593,0.5636
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1004,0.3333,0.9505,0.0000
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1004,0.0000,0.4556,-0.7707
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1004,0.3333,0.9541,-0.1421
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1004,0.0000,0.5441,-0.5872
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1004,0.3333,0.9541,-0.1421
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1004,0.0000,0.5441,-0.5872
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1004,0.3333,0.9541,-0.1421
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1004,0.0000,0.5441,-0.5872
+ayar,A,M5 D skoru,P5 DinamikGelisim,1004,0.3333,0.9840,0.4264
+ayar,B,M5 D skoru,P5 DinamikGelisim,1004,0.0000,0.6336,-0.1223
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1004,0.6667,0.9798,0.4264
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1004,1.0000,0.9955,0.9725
+ayar,A,M0 Rastgele,P1 Duzenli,1010,0.0000,0.7452,-0.5758
+ayar,B,M0 Rastgele,P1 Duzenli,1010,0.0000,0.7688,-0.2000
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1010,1.0000,0.9848,0.9152
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1010,0.3333,0.7963,0.2121
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1010,1.0000,0.9848,0.9152
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1010,0.3333,0.7963,0.2121
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1010,1.0000,0.9848,0.9152
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1010,0.3333,0.7963,0.2121
+ayar,A,M5 D skoru,P1 Duzenli,1010,0.3333,0.8930,0.4909
+ayar,B,M5 D skoru,P1 Duzenli,1010,0.0000,0.6444,-0.3576
+ayar,A,M6 P skoru (tam),P1 Duzenli,1010,0.0000,0.8399,0.0788
+ayar,B,M6 P skoru (tam),P1 Duzenli,1010,0.6667,0.9621,0.8545
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1011,0.0000,0.9330,0.0182
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1011,0.3333,0.7408,0.2364
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1011,0.3333,0.9382,0.3818
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1011,0.3333,0.6851,0.1152
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1011,0.3333,0.9382,0.3818
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1011,0.3333,0.6851,0.1152
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1011,0.3333,0.9382,0.3818
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1011,0.3333,0.6851,0.1152
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1011,0.6667,0.9858,0.7212
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1011,0.6667,0.9235,0.3455
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1011,0.6667,0.9693,0.5030
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1011,1.0000,1.0000,0.8909
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1012,0.0000,0.9618,-0.1030
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1012,0.6667,0.8666,0.0909
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1012,0.3333,0.9690,0.0545
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1012,0.3333,0.8496,0.0303
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1012,0.3333,0.9690,0.0545
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1012,0.3333,0.8496,0.0303
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1012,0.3333,0.9690,0.0545
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1012,0.3333,0.8496,0.0303
+ayar,A,M5 D skoru,P3 UnutmaRiski,1012,0.3333,0.9728,0.0788
+ayar,B,M5 D skoru,P3 UnutmaRiski,1012,0.3333,0.8642,0.0303
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1012,0.3333,0.9636,0.1758
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1012,0.6667,0.9945,0.8909
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1013,0.0000,0.6753,-0.2485
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1013,0.3333,0.6582,0.1879
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1013,0.6667,0.8704,0.3868
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1013,0.3333,0.7497,0.3475
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1013,0.6667,0.8704,0.4939
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1013,0.3333,0.7497,0.1790
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1013,0.6667,0.8704,0.4939
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1013,0.3333,0.7497,0.1790
+ayar,A,M5 D skoru,P4 DusukOrneklem,1013,1.0000,1.0000,0.9030
+ayar,B,M5 D skoru,P4 DusukOrneklem,1013,0.3333,0.8632,0.3212
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1013,0.3333,0.7658,0.1030
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1013,0.3333,0.9931,0.9030
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1014,0.3333,0.8929,-0.2504
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1014,0.6667,0.7840,0.3232
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1014,0.3333,0.9294,0.0706
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1014,0.0000,0.6610,-0.1402
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1014,0.3333,0.9294,0.0706
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1014,0.0000,0.6610,-0.1402
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1014,0.3333,0.9294,0.0706
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1014,0.0000,0.6610,-0.1402
+ayar,A,M5 D skoru,P5 DinamikGelisim,1014,0.6667,1.0000,0.9054
+ayar,B,M5 D skoru,P5 DinamikGelisim,1014,0.6667,0.8215,0.2744
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1014,0.3333,0.9795,0.5073
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1014,1.0000,0.9927,0.9390
+ayar,A,M0 Rastgele,P1 Duzenli,1020,0.6667,0.8852,0.5152
+ayar,B,M0 Rastgele,P1 Duzenli,1020,0.3333,0.8298,0.4788
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1020,1.0000,0.9511,0.6970
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1020,0.3333,0.8433,0.4545
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1020,1.0000,0.9511,0.6970
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1020,0.3333,0.8433,0.4545
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1020,1.0000,0.9624,0.7333
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1020,0.3333,0.9365,0.5273
+ayar,A,M5 D skoru,P1 Duzenli,1020,1.0000,0.9993,0.8424
+ayar,B,M5 D skoru,P1 Duzenli,1020,0.3333,0.8828,0.4909
+ayar,A,M6 P skoru (tam),P1 Duzenli,1020,0.6667,0.9477,0.8424
+ayar,B,M6 P skoru (tam),P1 Duzenli,1020,0.6667,0.9528,0.8667
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1021,0.0000,0.9319,-0.2000
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1021,0.3333,0.9015,0.4303
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1021,0.6667,0.9902,0.7212
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1021,0.6667,0.9663,0.6242
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1021,0.6667,0.9902,0.7212
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1021,0.6667,0.9663,0.6242
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1021,0.6667,0.9902,0.7212
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1021,0.6667,0.9663,0.6242
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1021,0.3333,0.9874,0.7455
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1021,0.3333,0.9136,0.4182
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1021,0.6667,0.9972,0.8061
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1021,0.6667,0.9707,0.9030
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1022,0.3333,0.9820,0.5030
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1022,0.6667,0.8972,0.3091
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1022,0.3333,0.9528,-0.1763
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1022,0.3333,0.8239,0.2675
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1022,0.3333,0.9528,-0.1033
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1022,0.3333,0.8239,0.3040
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1022,0.3333,0.9528,-0.1033
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1022,0.3333,0.8239,0.3040
+ayar,A,M5 D skoru,P3 UnutmaRiski,1022,0.3333,0.9757,0.2614
+ayar,B,M5 D skoru,P3 UnutmaRiski,1022,0.3333,0.8621,0.0973
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1022,0.3333,0.9489,-0.0788
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1022,1.0000,0.9920,0.9515
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1023,0.3333,0.8567,0.1030
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1023,0.0000,0.7447,-0.0424
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1023,0.3333,0.9511,0.3633
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1023,0.3333,0.7546,-0.1234
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1023,0.6667,0.9641,0.6197
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1023,0.3333,0.7647,-0.0614
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1023,0.6667,0.9641,0.6197
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1023,0.3333,0.7647,-0.0614
+ayar,A,M5 D skoru,P4 DusukOrneklem,1023,0.3333,0.9344,0.3939
+ayar,B,M5 D skoru,P4 DusukOrneklem,1023,0.3333,0.7679,0.0788
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1023,0.3333,0.8762,0.2727
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1023,0.3333,0.9324,0.6848
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1024,0.3333,0.9190,-0.1220
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1024,0.0000,0.7488,-0.3720
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1024,0.6667,0.9579,0.4430
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1024,0.6667,0.8449,0.2256
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1024,0.6667,0.9579,0.4430
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1024,0.6667,0.8449,0.2256
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1024,0.6667,0.9579,0.4430
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1024,0.6667,0.8916,0.2988
+ayar,A,M5 D skoru,P5 DinamikGelisim,1024,1.0000,1.0000,0.9439
+ayar,B,M5 D skoru,P5 DinamikGelisim,1024,0.3333,0.8265,0.0000
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1024,0.6667,0.9432,0.2954
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1024,0.6667,0.9934,0.8415
+ayar,A,M0 Rastgele,P1 Duzenli,1030,0.3333,0.7831,-0.1636
+ayar,B,M0 Rastgele,P1 Duzenli,1030,0.3333,0.8160,-0.0424
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1030,0.3333,0.9696,0.7333
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1030,0.6667,0.9470,0.8061
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1030,0.3333,0.9696,0.7333
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1030,0.6667,0.9470,0.8061
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1030,0.3333,0.9696,0.7333
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1030,0.6667,0.9470,0.8061
+ayar,A,M5 D skoru,P1 Duzenli,1030,0.6667,0.9851,0.8182
+ayar,B,M5 D skoru,P1 Duzenli,1030,0.6667,0.9520,0.7576
+ayar,A,M6 P skoru (tam),P1 Duzenli,1030,0.3333,0.9278,0.5152
+ayar,B,M6 P skoru (tam),P1 Duzenli,1030,0.6667,0.9596,0.8061
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1031,0.3333,0.9311,-0.1758
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1031,0.3333,0.7404,-0.0909
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1031,0.6667,0.9899,0.8545
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1031,0.3333,0.6878,-0.4909
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1031,0.6667,0.9899,0.8545
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1031,0.3333,0.6878,-0.4909
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1031,0.6667,0.9899,0.8545
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1031,0.3333,0.6878,-0.4909
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1031,0.6667,0.9921,0.6970
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1031,0.3333,0.7392,-0.0545
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1031,0.6667,0.9452,0.0061
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1031,1.0000,0.9841,0.9152
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1032,0.3333,0.9552,-0.1515
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1032,0.3333,0.7165,-0.3333
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1032,0.6667,0.9840,0.3818
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1032,0.6667,0.9087,0.3455
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1032,0.6667,0.9827,0.3091
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1032,1.0000,0.9205,0.4182
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1032,0.6667,0.9874,0.3455
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1032,1.0000,0.9006,0.3939
+ayar,A,M5 D skoru,P3 UnutmaRiski,1032,0.6667,0.9788,0.2121
+ayar,B,M5 D skoru,P3 UnutmaRiski,1032,0.6667,0.9386,0.4667
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1032,0.6667,0.9864,0.3576
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1032,1.0000,0.9998,0.9758
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1033,0.3333,0.8341,-0.0182
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1033,0.6667,0.7408,0.2242
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1033,0.6667,0.8357,0.1172
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1033,0.0000,0.5879,-0.4427
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1033,0.6667,0.8268,0.2778
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1033,0.0000,0.5550,-0.3210
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1033,0.6667,0.8268,0.2778
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1033,0.0000,0.5550,-0.3210
+ayar,A,M5 D skoru,P4 DusukOrneklem,1033,0.6667,0.9841,0.9240
+ayar,B,M5 D skoru,P4 DusukOrneklem,1033,0.3333,0.7468,0.3587
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1033,0.0000,0.8458,0.2121
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1033,1.0000,0.9927,0.9515
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1034,0.3333,0.9557,0.3596
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1034,0.6667,0.8426,0.3951
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1034,0.0000,0.9402,0.1348
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1034,0.3333,0.7493,0.4569
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1034,0.0000,0.9402,0.1348
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1034,0.3333,0.7493,0.4569
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1034,0.0000,0.9402,0.1348
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1034,0.3333,0.7493,0.4569
+ayar,A,M5 D skoru,P5 DinamikGelisim,1034,0.6667,0.9963,0.8540
+ayar,B,M5 D skoru,P5 DinamikGelisim,1034,0.6667,0.8091,0.7100
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1034,0.3333,0.9632,0.5843
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1034,1.0000,1.0000,0.9816
+ayar,A,M0 Rastgele,P1 Duzenli,1040,0.3333,0.6880,-0.0424
+ayar,B,M0 Rastgele,P1 Duzenli,1040,0.3333,0.5315,-0.3333
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1040,0.6667,0.9091,0.6242
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1040,0.3333,0.8428,0.3455
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1040,0.6667,0.9091,0.6242
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1040,0.3333,0.8428,0.3455
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1040,0.6667,0.9091,0.6242
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1040,0.3333,0.8428,0.3455
+ayar,A,M5 D skoru,P1 Duzenli,1040,0.6667,0.9940,0.9030
+ayar,B,M5 D skoru,P1 Duzenli,1040,0.6667,0.9156,0.7697
+ayar,A,M6 P skoru (tam),P1 Duzenli,1040,0.3333,0.9081,0.5758
+ayar,B,M6 P skoru (tam),P1 Duzenli,1040,0.6667,0.9891,0.9273
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1041,0.3333,0.9315,-0.0303
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1041,0.3333,0.7656,-0.5030
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1041,1.0000,0.9977,0.9273
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1041,0.3333,0.7628,-0.0182
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1041,1.0000,0.9977,0.9273
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1041,0.3333,0.7628,-0.0182
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1041,1.0000,0.9977,0.9273
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1041,0.3333,0.7628,-0.0182
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1041,0.6667,0.9975,0.7818
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1041,0.0000,0.8146,-0.1879
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1041,0.3333,0.9520,0.2364
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1041,0.3333,0.9565,0.6970
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1042,0.3333,0.9622,0.1758
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1042,0.6667,0.8016,0.1152
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1042,0.3333,0.9691,0.0182
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1042,0.3333,0.6856,-0.0182
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1042,0.3333,0.9691,0.0545
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1042,0.3333,0.6856,0.0303
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1042,0.3333,0.9691,0.0545
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1042,0.3333,0.6856,0.0303
+ayar,A,M5 D skoru,P3 UnutmaRiski,1042,0.6667,0.9709,0.2727
+ayar,B,M5 D skoru,P3 UnutmaRiski,1042,0.3333,0.7026,0.1394
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1042,0.3333,0.9810,0.3091
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1042,1.0000,0.9988,0.9394
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1043,0.3333,0.8606,-0.0182
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1043,0.0000,0.5621,-0.4061
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1043,0.3333,0.8983,0.3015
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1043,0.0000,0.5517,-0.2613
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1043,0.3333,0.8983,0.3496
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1043,0.0000,0.5517,-0.2988
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1043,0.3333,0.8983,0.3496
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1043,0.0000,0.5517,-0.2988
+ayar,A,M5 D skoru,P4 DusukOrneklem,1043,0.6667,0.9092,0.4061
+ayar,B,M5 D skoru,P4 DusukOrneklem,1043,0.3333,0.7452,-0.0303
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1043,0.3333,0.8441,-0.0788
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1043,0.6667,0.9391,0.8303
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1044,1.0000,0.9732,0.4411
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1044,0.3333,0.5978,-0.5338
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1044,0.6667,0.9183,-0.1041
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1044,0.0000,0.6229,-0.5908
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1044,0.6667,0.9183,-0.1041
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1044,0.0000,0.6229,-0.5908
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1044,0.6667,0.9183,-0.1041
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1044,0.0000,0.6229,-0.5908
+ayar,A,M5 D skoru,P5 DinamikGelisim,1044,1.0000,0.9870,0.7785
+ayar,B,M5 D skoru,P5 DinamikGelisim,1044,0.3333,0.7064,-0.1595
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1044,0.3333,0.9702,0.3633
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1044,0.6667,1.0000,0.9387
+ayar,A,M0 Rastgele,P1 Duzenli,1050,0.3333,0.8495,-0.1636
+ayar,B,M0 Rastgele,P1 Duzenli,1050,0.6667,0.8093,0.3939
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1050,0.6667,0.9429,0.7333
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1050,0.3333,0.6612,0.0061
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1050,0.6667,0.9429,0.7455
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1050,0.3333,0.6612,-0.0788
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1050,0.6667,0.9429,0.7091
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1050,0.3333,0.6612,-0.1515
+ayar,A,M5 D skoru,P1 Duzenli,1050,0.6667,0.9392,0.6727
+ayar,B,M5 D skoru,P1 Duzenli,1050,0.0000,0.5239,-0.2848
+ayar,A,M6 P skoru (tam),P1 Duzenli,1050,0.6667,0.9083,0.3697
+ayar,B,M6 P skoru (tam),P1 Duzenli,1050,0.3333,0.9530,0.8667
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1051,0.3333,0.9589,0.3939
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1051,0.3333,0.7250,-0.0788
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1051,0.6667,0.9820,0.7576
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1051,0.6667,0.8539,0.3212
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1051,0.3333,0.9798,0.7295
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1051,0.6667,0.8568,0.3283
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1051,0.6667,0.9820,0.7576
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1051,0.6667,0.8539,0.3212
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1051,0.6667,0.9972,0.9152
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1051,0.3333,0.7825,0.2242
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1051,0.3333,0.9727,0.5273
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1051,1.0000,1.0000,0.9636
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1052,0.0000,0.9112,-0.6242
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1052,0.0000,0.6519,-0.3939
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1052,0.3333,0.9701,0.3161
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1052,0.3333,0.7434,-0.0547
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1052,0.3333,0.9701,0.2242
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1052,0.3333,0.7434,-0.0545
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1052,0.3333,0.9701,0.2242
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1052,0.3333,0.7434,-0.0545
+ayar,A,M5 D skoru,P3 UnutmaRiski,1052,0.3333,0.9702,0.3818
+ayar,B,M5 D skoru,P3 UnutmaRiski,1052,0.3333,0.7214,-0.0061
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1052,0.6667,0.9926,0.6848
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1052,1.0000,0.9998,0.9758
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1053,0.6667,0.9432,0.4788
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1053,0.3333,0.7848,0.1515
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1053,0.6667,0.8442,0.2633
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1053,0.3333,0.6791,-0.3788
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1053,0.6667,0.8442,0.2797
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1053,0.3333,0.6791,-0.4386
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1053,0.6667,0.8442,0.2797
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1053,0.3333,0.6791,-0.4386
+ayar,A,M5 D skoru,P4 DusukOrneklem,1053,0.6667,0.9591,0.7455
+ayar,B,M5 D skoru,P4 DusukOrneklem,1053,0.3333,0.8032,0.1273
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1053,0.3333,0.8869,0.0545
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1053,1.0000,0.9945,0.8061
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1054,0.6667,0.9186,0.1513
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1054,0.3333,0.8107,0.3058
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1054,0.3333,0.9062,-0.0792
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1054,0.0000,0.7571,0.0491
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1054,0.3333,0.9062,-0.0395
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1054,0.0000,0.7571,0.0979
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1054,0.3333,0.9062,-0.0395
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1054,0.0000,0.7571,0.0979
+ayar,A,M5 D skoru,P5 DinamikGelisim,1054,0.6667,0.9803,0.8093
+ayar,B,M5 D skoru,P5 DinamikGelisim,1054,0.3333,0.7688,0.4710
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1054,0.6667,0.9186,0.2303
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1054,0.6667,0.9947,0.9419
+ayar,A,M0 Rastgele,P1 Duzenli,1060,0.3333,0.8726,0.0667
+ayar,B,M0 Rastgele,P1 Duzenli,1060,0.3333,0.6710,0.0909
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1060,0.6667,0.9838,0.8545
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1060,0.6667,0.7722,0.4788
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1060,0.6667,0.9838,0.8545
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1060,0.6667,0.7722,0.4788
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1060,0.6667,0.9838,0.8788
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1060,0.6667,0.7722,0.4061
+ayar,A,M5 D skoru,P1 Duzenli,1060,0.6667,0.9973,0.7939
+ayar,B,M5 D skoru,P1 Duzenli,1060,0.6667,0.9028,0.6606
+ayar,A,M6 P skoru (tam),P1 Duzenli,1060,1.0000,0.9721,0.7091
+ayar,B,M6 P skoru (tam),P1 Duzenli,1060,1.0000,0.9696,0.9152
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1061,0.3333,0.9078,0.1758
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1061,0.3333,0.7962,-0.1394
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1061,0.3333,0.9635,0.4424
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1061,0.3333,0.8966,0.4788
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1061,0.3333,0.9635,0.4424
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1061,0.3333,0.8966,0.4788
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1061,0.3333,0.9635,0.4424
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1061,0.3333,0.8966,0.4788
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1061,0.6667,0.9868,0.8061
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1061,0.0000,0.8450,0.1636
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1061,0.6667,0.9287,0.1879
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1061,0.6667,0.9731,0.8909
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1062,0.6667,0.9829,0.4909
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1062,0.3333,0.8715,0.2727
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1062,0.3333,0.9666,0.4788
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1062,0.3333,0.7862,-0.3333
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1062,0.3333,0.9666,0.4620
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1062,0.3333,0.7862,-0.3708
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1062,0.3333,0.9664,0.4545
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1062,0.0000,0.7815,-0.3939
+ayar,A,M5 D skoru,P3 UnutmaRiski,1062,0.6667,0.9876,0.7939
+ayar,B,M5 D skoru,P3 UnutmaRiski,1062,0.3333,0.7186,-0.4424
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1062,0.3333,0.9397,-0.2727
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1062,0.6667,0.9968,0.9273
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1063,0.6667,0.9000,0.1515
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1063,0.3333,0.7171,-0.2970
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1063,0.6667,0.9245,0.4550
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1063,0.3333,0.7549,0.2431
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1063,0.6667,0.9227,0.4573
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1063,0.3333,0.8086,0.2073
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1063,0.6667,0.9227,0.4573
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1063,0.3333,0.8086,0.2073
+ayar,A,M5 D skoru,P4 DusukOrneklem,1063,0.6667,0.9633,0.5758
+ayar,B,M5 D skoru,P4 DusukOrneklem,1063,0.3333,0.8340,0.0667
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1063,0.6667,0.9335,0.5394
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1063,1.0000,0.9984,0.9758
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1064,0.3333,0.9204,0.3892
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1064,0.6667,0.7169,0.0671
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1064,0.3333,0.8875,-0.2335
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1064,0.3333,0.6855,-0.0488
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1064,0.3333,0.8745,-0.2725
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1064,0.3333,0.6981,-0.0305
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1064,0.3333,0.8659,-0.3503
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1064,0.3333,0.6618,-0.1341
+ayar,A,M5 D skoru,P5 DinamikGelisim,1064,0.6667,1.0000,0.9342
+ayar,B,M5 D skoru,P5 DinamikGelisim,1064,1.0000,0.9347,0.5793
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1064,0.6667,0.9732,0.5060
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1064,1.0000,1.0000,0.9939
+ayar,A,M0 Rastgele,P1 Duzenli,1070,0.0000,0.7144,-0.7212
+ayar,B,M0 Rastgele,P1 Duzenli,1070,0.3333,0.8058,0.1879
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1070,0.3333,0.9524,0.6727
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1070,0.6667,0.8943,0.2000
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1070,0.3333,0.9524,0.6727
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1070,0.6667,0.8943,0.2000
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1070,0.3333,0.9524,0.6727
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1070,0.6667,0.8943,0.2000
+ayar,A,M5 D skoru,P1 Duzenli,1070,1.0000,0.9725,0.8061
+ayar,B,M5 D skoru,P1 Duzenli,1070,0.0000,0.7253,-0.2242
+ayar,A,M6 P skoru (tam),P1 Duzenli,1070,0.0000,0.7937,-0.2121
+ayar,B,M6 P skoru (tam),P1 Duzenli,1070,0.6667,0.9496,0.8424
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1071,0.0000,0.9213,-0.0424
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1071,0.3333,0.8134,0.2121
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1071,1.0000,0.9868,0.6485
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1071,0.0000,0.7077,-0.1394
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1071,1.0000,0.9868,0.6485
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1071,0.0000,0.7077,-0.1394
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1071,1.0000,0.9868,0.6485
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1071,0.0000,0.7077,-0.1394
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1071,0.3333,0.9662,0.2485
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1071,0.0000,0.7441,0.2364
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1071,0.0000,0.9316,-0.0545
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1071,1.0000,0.9922,0.9394
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1072,0.6667,0.9583,0.4667
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1072,0.3333,0.7551,0.1152
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1072,0.6667,0.9715,0.3818
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1072,0.3333,0.7311,0.0061
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1072,0.6667,0.9715,0.3818
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1072,0.3333,0.7311,0.0061
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1072,0.6667,0.9715,0.3818
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1072,0.3333,0.7311,0.0061
+ayar,A,M5 D skoru,P3 UnutmaRiski,1072,0.6667,0.9719,0.5394
+ayar,B,M5 D skoru,P3 UnutmaRiski,1072,0.3333,0.7288,-0.0061
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1072,0.3333,0.9504,0.1394
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1072,1.0000,0.9942,0.9273
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1073,0.3333,0.9009,0.2121
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1073,0.3333,0.7718,-0.1030
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1073,0.6667,0.9722,0.5963
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1073,0.3333,0.8347,0.2479
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1073,0.6667,0.9722,0.7364
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1073,0.3333,0.8347,0.2580
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1073,0.6667,0.9722,0.7364
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1073,0.3333,0.8347,0.2580
+ayar,A,M5 D skoru,P4 DusukOrneklem,1073,0.6667,0.9643,0.4061
+ayar,B,M5 D skoru,P4 DusukOrneklem,1073,0.3333,0.8074,-0.0061
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1073,0.3333,0.8773,-0.0303
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1073,0.6667,0.9784,0.8424
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1074,0.3333,0.9327,0.0778
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1074,0.0000,0.7093,-0.4630
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1074,0.0000,0.9107,-0.3373
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1074,0.3333,0.8048,0.1050
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1074,0.0000,0.9107,-0.3373
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1074,0.3333,0.8048,0.1050
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1074,0.0000,0.9107,-0.3373
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1074,0.3333,0.8048,0.1050
+ayar,A,M5 D skoru,P5 DinamikGelisim,1074,0.6667,0.9835,0.8044
+ayar,B,M5 D skoru,P5 DinamikGelisim,1074,0.0000,0.7453,-0.1729
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1074,0.0000,0.8790,-0.2854
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1074,0.6667,0.9909,0.9199
+ayar,A,M0 Rastgele,P1 Duzenli,1080,0.0000,0.8386,-0.1879
+ayar,B,M0 Rastgele,P1 Duzenli,1080,0.3333,0.8422,0.2121
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1080,0.6667,0.9242,0.3091
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1080,0.3333,0.8169,-0.0182
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1080,0.6667,0.9242,0.3091
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1080,0.3333,0.8169,-0.0182
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1080,0.6667,0.9242,0.3091
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1080,0.3333,0.8169,-0.0182
+ayar,A,M5 D skoru,P1 Duzenli,1080,0.6667,0.9602,0.6970
+ayar,B,M5 D skoru,P1 Duzenli,1080,0.3333,0.8430,0.4545
+ayar,A,M6 P skoru (tam),P1 Duzenli,1080,0.3333,0.9356,0.6242
+ayar,B,M6 P skoru (tam),P1 Duzenli,1080,0.6667,0.9827,0.8788
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1081,0.6667,0.9663,0.2727
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1081,0.3333,0.6290,-0.6242
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1081,0.3333,0.9573,0.4182
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1081,0.0000,0.5671,-0.7455
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1081,0.3333,0.9573,0.4182
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1081,0.0000,0.5671,-0.7455
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1081,0.3333,0.9573,0.4182
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1081,0.0000,0.5671,-0.7455
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1081,0.3333,0.9515,0.2970
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1081,0.3333,0.8275,0.1758
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1081,0.0000,0.9308,-0.3455
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1081,0.3333,0.9587,0.7455
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1082,0.3333,0.9498,0.0788
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1082,0.3333,0.6273,-0.4182
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1082,0.6667,0.9685,0.6687
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1082,1.0000,0.9008,0.7599
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1082,0.6667,0.9688,0.6565
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1082,1.0000,0.9083,0.7903
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1082,0.6667,0.9688,0.6121
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1082,1.0000,0.9083,0.7939
+ayar,A,M5 D skoru,P3 UnutmaRiski,1082,0.6667,0.9688,0.6970
+ayar,B,M5 D skoru,P3 UnutmaRiski,1082,1.0000,0.9083,0.7818
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1082,0.6667,0.9585,0.4424
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1082,1.0000,0.9860,0.9515
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1083,0.0000,0.6526,-0.1394
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1083,0.0000,0.4560,-0.5273
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1083,0.6667,0.9874,0.7432
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1083,0.6667,0.9166,0.5450
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1083,0.6667,0.9675,0.7462
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1083,0.6667,0.8048,0.4710
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1083,0.6667,0.9675,0.7462
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1083,0.6667,0.8048,0.4710
+ayar,A,M5 D skoru,P4 DusukOrneklem,1083,0.6667,0.9525,0.7697
+ayar,B,M5 D skoru,P4 DusukOrneklem,1083,0.6667,0.7307,0.3455
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1083,0.6667,0.9145,0.5273
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1083,0.6667,0.9477,0.8909
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1084,0.6667,0.9675,0.4526
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1084,0.3333,0.7970,0.3704
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1084,0.3333,0.8746,-0.3133
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1084,0.3333,0.7911,0.2284
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1084,0.3333,0.8746,-0.3133
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1084,0.3333,0.7911,0.2284
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1084,0.3333,0.8746,-0.3133
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1084,0.3333,0.7911,0.2284
+ayar,A,M5 D skoru,P5 DinamikGelisim,1084,0.6667,1.0000,0.8704
+ayar,B,M5 D skoru,P5 DinamikGelisim,1084,0.3333,0.7920,0.5865
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1084,0.6667,0.9424,0.5222
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1084,1.0000,0.9992,0.9693
+ayar,A,M0 Rastgele,P1 Duzenli,1090,0.0000,0.9141,0.3333
+ayar,B,M0 Rastgele,P1 Duzenli,1090,0.3333,0.8867,0.6727
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1090,0.6667,0.9304,0.5394
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1090,0.6667,0.9237,0.3939
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1090,0.6667,0.9304,0.5394
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1090,0.6667,0.9237,0.3939
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1090,0.6667,0.9304,0.5394
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1090,0.6667,0.9237,0.3939
+ayar,A,M5 D skoru,P1 Duzenli,1090,0.3333,0.9538,0.6121
+ayar,B,M5 D skoru,P1 Duzenli,1090,0.3333,0.6673,-0.0061
+ayar,A,M6 P skoru (tam),P1 Duzenli,1090,0.6667,0.8752,0.2606
+ayar,B,M6 P skoru (tam),P1 Duzenli,1090,1.0000,0.9272,0.8909
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1091,0.0000,0.9125,-0.6364
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1091,0.3333,0.7337,0.0061
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1091,0.6667,0.9740,0.6970
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1091,0.3333,0.7633,0.2364
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1091,0.6667,0.9740,0.6970
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1091,0.3333,0.7633,0.2364
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1091,0.6667,0.9740,0.6970
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1091,0.3333,0.7633,0.2364
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1091,0.6667,0.9876,0.8545
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1091,0.0000,0.5572,-0.0667
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1091,0.3333,0.9559,0.2000
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1091,1.0000,0.9896,0.9758
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1092,0.3333,0.9410,-0.0545
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1092,0.0000,0.7059,-0.2121
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1092,0.3333,0.9447,-0.0788
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1092,0.3333,0.7147,-0.2727
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1092,0.3333,0.9447,-0.0788
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1092,0.3333,0.7147,-0.2727
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1092,0.3333,0.9447,-0.0788
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1092,0.3333,0.7147,-0.2727
+ayar,A,M5 D skoru,P3 UnutmaRiski,1092,0.3333,0.9464,-0.0303
+ayar,B,M5 D skoru,P3 UnutmaRiski,1092,0.3333,0.7113,-0.2970
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1092,0.3333,0.9384,-0.3455
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1092,1.0000,0.9703,0.9030
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1093,0.6667,0.8259,0.1515
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1093,0.0000,0.5850,-0.2242
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1093,0.3333,0.9503,0.7830
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1093,0.3333,0.6552,0.3092
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1093,0.3333,0.9724,0.7223
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1093,0.6667,0.8414,0.4445
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1093,0.3333,0.9724,0.7223
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1093,0.6667,0.8414,0.4445
+ayar,A,M5 D skoru,P4 DusukOrneklem,1093,1.0000,1.0000,0.9879
+ayar,B,M5 D skoru,P4 DusukOrneklem,1093,0.3333,0.8734,0.2121
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1093,0.3333,0.8355,0.2727
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1093,0.6667,0.9980,0.9879
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1094,0.3333,0.9186,-0.4152
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1094,0.3333,0.6468,-0.1969
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1094,0.0000,0.8821,-0.6507
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1094,0.3333,0.4893,-0.4013
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1094,0.0000,0.8821,-0.6507
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1094,0.3333,0.4893,-0.4013
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1094,0.0000,0.8821,-0.6507
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1094,0.3333,0.4893,-0.4013
+ayar,A,M5 D skoru,P5 DinamikGelisim,1094,0.6667,0.9826,0.7288
+ayar,B,M5 D skoru,P5 DinamikGelisim,1094,0.3333,0.6798,0.3889
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1094,0.3333,0.9505,0.3114
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1094,1.0000,1.0000,0.9355
+ayar,A,M0 Rastgele,P1 Duzenli,1100,0.3333,0.8948,0.2727
+ayar,B,M0 Rastgele,P1 Duzenli,1100,0.3333,0.7636,0.1515
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1100,0.6667,0.9840,0.7576
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1100,0.3333,0.9203,0.6970
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1100,0.6667,0.9840,0.7576
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1100,0.3333,0.9203,0.6970
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1100,0.6667,0.9840,0.7576
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1100,0.3333,0.9203,0.6970
+ayar,A,M5 D skoru,P1 Duzenli,1100,0.6667,0.9958,0.9030
+ayar,B,M5 D skoru,P1 Duzenli,1100,0.6667,0.9499,0.7212
+ayar,A,M6 P skoru (tam),P1 Duzenli,1100,0.6667,0.9917,0.7818
+ayar,B,M6 P skoru (tam),P1 Duzenli,1100,1.0000,0.9959,0.9030
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1101,0.0000,0.8696,-0.6121
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1101,0.3333,0.7275,0.1030
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1101,0.6667,0.9915,0.7576
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1101,0.0000,0.7852,-0.0545
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1101,0.6667,0.9915,0.7576
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1101,0.0000,0.7852,-0.0545
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1101,0.6667,0.9915,0.7576
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1101,0.0000,0.7852,-0.0545
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1101,0.6667,0.9915,0.7576
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1101,0.0000,0.7852,-0.0545
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1101,0.6667,0.9568,0.2242
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1101,0.6667,0.9915,0.9273
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1102,0.3333,0.9448,0.1394
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1102,0.0000,0.7400,-0.6242
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1102,0.3333,0.9660,0.2364
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1102,0.3333,0.8227,0.3212
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1102,0.3333,0.9686,0.2848
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1102,0.3333,0.8273,0.3576
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1102,0.3333,0.9686,0.2848
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1102,0.3333,0.8273,0.3576
+ayar,A,M5 D skoru,P3 UnutmaRiski,1102,0.3333,0.9965,0.8545
+ayar,B,M5 D skoru,P3 UnutmaRiski,1102,0.3333,0.7778,0.1152
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1102,0.0000,0.9658,-0.1152
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1102,0.6667,0.9930,0.9758
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1103,0.3333,0.8304,0.0061
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1103,0.3333,0.6102,-0.2121
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1103,0.3333,0.8928,0.4352
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1103,0.3333,0.6152,0.0000
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1103,0.6667,0.9161,0.4862
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1103,0.0000,0.6899,0.0187
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1103,0.6667,0.9161,0.4862
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1103,0.0000,0.6899,0.0187
+ayar,A,M5 D skoru,P4 DusukOrneklem,1103,1.0000,0.9407,0.5515
+ayar,B,M5 D skoru,P4 DusukOrneklem,1103,0.0000,0.6000,-0.2485
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1103,0.3333,0.8614,0.1030
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1103,0.6667,0.9585,0.8545
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1104,0.3333,0.9705,0.3830
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1104,0.3333,0.8092,0.1239
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1104,0.3333,0.9541,-0.1044
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1104,0.3333,0.8746,0.2044
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1104,0.3333,0.9541,-0.1044
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1104,0.3333,0.8746,0.2044
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1104,0.3333,0.9541,-0.1044
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1104,0.3333,0.8746,0.2044
+ayar,A,M5 D skoru,P5 DinamikGelisim,1104,0.3333,0.9842,0.6615
+ayar,B,M5 D skoru,P5 DinamikGelisim,1104,0.3333,0.8234,0.3716
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1104,0.3333,0.9678,0.3133
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1104,0.3333,0.9804,0.8423
+ayar,A,M0 Rastgele,P1 Duzenli,1110,0.6667,0.9051,0.1879
+ayar,B,M0 Rastgele,P1 Duzenli,1110,0.6667,0.8475,0.2606
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1110,0.6667,0.9797,0.5879
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1110,0.6667,0.8903,0.3455
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1110,0.6667,0.9797,0.5879
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1110,0.6667,0.8903,0.3455
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1110,0.6667,0.9797,0.5879
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1110,0.6667,0.8903,0.3455
+ayar,A,M5 D skoru,P1 Duzenli,1110,0.6667,0.9671,0.4424
+ayar,B,M5 D skoru,P1 Duzenli,1110,0.6667,0.7366,-0.0424
+ayar,A,M6 P skoru (tam),P1 Duzenli,1110,0.6667,0.9717,0.5273
+ayar,B,M6 P skoru (tam),P1 Duzenli,1110,0.6667,0.9735,0.8545
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1111,0.3333,0.9236,-0.2364
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1111,0.6667,0.9146,0.5273
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1111,0.3333,0.9735,0.3697
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1111,0.3333,0.8153,-0.1879
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1111,0.3333,0.9735,0.3697
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1111,0.3333,0.8153,-0.1879
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1111,0.3333,0.9735,0.3697
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1111,0.3333,0.8153,-0.1879
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1111,0.6667,0.9823,0.6970
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1111,0.3333,0.8828,-0.0424
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1111,0.6667,0.9573,0.3212
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1111,0.6667,0.9964,0.8788
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1112,0.3333,0.9629,0.2000
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1112,0.3333,0.8353,0.2000
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1112,0.3333,0.9572,0.0486
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1112,0.3333,0.6818,-0.1641
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1112,0.6667,0.9602,0.0729
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1112,0.3333,0.6970,-0.0426
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1112,0.6667,0.9602,0.0729
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1112,0.3333,0.6970,-0.0426
+ayar,A,M5 D skoru,P3 UnutmaRiski,1112,0.6667,0.9804,0.3818
+ayar,B,M5 D skoru,P3 UnutmaRiski,1112,0.3333,0.8047,0.3576
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1112,0.3333,0.9710,0.2000
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1112,1.0000,0.9926,0.8667
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1113,0.6667,0.8866,0.4061
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1113,0.3333,0.9747,0.7818
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1113,1.0000,0.9342,0.4130
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1113,0.3333,0.7610,0.1901
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1113,1.0000,0.9458,0.4830
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1113,0.3333,0.8828,0.3952
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1113,1.0000,0.9458,0.4830
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1113,0.3333,0.8828,0.3952
+ayar,A,M5 D skoru,P4 DusukOrneklem,1113,0.3333,0.9118,0.2918
+ayar,B,M5 D skoru,P4 DusukOrneklem,1113,0.6667,0.9575,0.7052
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1113,0.3333,0.8055,-0.0729
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1113,0.3333,0.9810,0.8632
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1114,0.3333,0.9361,0.2369
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1114,0.0000,0.6151,-0.4329
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1114,0.3333,0.9217,-0.2040
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1114,0.6667,0.7357,0.0305
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1114,0.3333,0.9217,-0.2040
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1114,0.6667,0.7357,0.0305
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1114,0.3333,0.9217,-0.2040
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1114,0.6667,0.7357,0.0305
+ayar,A,M5 D skoru,P5 DinamikGelisim,1114,0.3333,0.9864,0.7106
+ayar,B,M5 D skoru,P5 DinamikGelisim,1114,0.3333,0.7467,0.0061
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1114,0.6667,0.9288,-0.0197
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1114,1.0000,0.9988,0.9329
+ayar,A,M0 Rastgele,P1 Duzenli,1120,0.3333,0.8350,0.0545
+ayar,B,M0 Rastgele,P1 Duzenli,1120,0.3333,0.6337,-0.2242
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1120,0.3333,0.9711,0.7333
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1120,0.3333,0.8943,0.4788
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1120,0.3333,0.9711,0.7333
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1120,0.3333,0.8943,0.5515
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1120,0.3333,0.9711,0.7333
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1120,0.3333,0.8943,0.5515
+ayar,A,M5 D skoru,P1 Duzenli,1120,0.6667,0.9570,0.7455
+ayar,B,M5 D skoru,P1 Duzenli,1120,0.3333,0.8089,0.3576
+ayar,A,M6 P skoru (tam),P1 Duzenli,1120,0.6667,0.9849,0.8061
+ayar,B,M6 P skoru (tam),P1 Duzenli,1120,0.6667,0.9988,0.9394
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1121,0.0000,0.9507,-0.2000
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1121,0.6667,0.8778,0.5879
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1121,0.3333,0.9868,0.3576
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1121,0.3333,0.6719,-0.2364
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1121,0.3333,0.9868,0.3576
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1121,0.3333,0.6719,-0.2364
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1121,0.3333,0.9868,0.3818
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1121,0.3333,0.6719,-0.3333
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1121,0.3333,0.9911,0.6000
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1121,0.6667,0.8015,0.4545
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1121,0.3333,0.9706,-0.0667
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1121,1.0000,1.0000,0.9879
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1122,0.3333,0.9494,-0.2970
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1122,0.6667,0.9216,0.3697
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1122,0.6667,0.9368,-0.2121
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1122,0.0000,0.5348,-0.6485
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1122,0.6667,0.9368,-0.2121
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1122,0.0000,0.5348,-0.6485
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1122,0.6667,0.9368,-0.2121
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1122,0.0000,0.5348,-0.6485
+ayar,A,M5 D skoru,P3 UnutmaRiski,1122,0.6667,0.9392,-0.1636
+ayar,B,M5 D skoru,P3 UnutmaRiski,1122,0.0000,0.5414,-0.5758
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1122,0.0000,0.9484,0.0303
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1122,1.0000,0.9926,0.9152
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1123,0.3333,0.9333,0.0061
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1123,0.3333,0.7017,0.3818
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1123,0.3333,0.9654,0.1376
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1123,0.0000,0.6645,-0.2752
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1123,0.3333,0.9654,0.3643
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1123,0.0000,0.6645,-0.1482
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1123,0.3333,0.9654,0.3643
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1123,0.0000,0.6645,-0.1482
+ayar,A,M5 D skoru,P4 DusukOrneklem,1123,0.0000,0.9284,-0.1636
+ayar,B,M5 D skoru,P4 DusukOrneklem,1123,0.0000,0.6488,-0.1758
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1123,0.3333,0.9265,-0.0061
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1123,0.6667,0.9794,0.8788
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1124,0.3333,0.9549,0.1168
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1124,0.6667,0.8829,0.5610
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1124,0.3333,0.9317,0.2725
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1124,0.0000,0.6354,-0.6098
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1124,0.3333,0.9317,0.2725
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1124,0.0000,0.6354,-0.6098
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1124,0.0000,0.9294,0.2335
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1124,0.0000,0.6391,-0.5976
+ayar,A,M5 D skoru,P5 DinamikGelisim,1124,0.6667,1.0000,0.8953
+ayar,B,M5 D skoru,P5 DinamikGelisim,1124,0.3333,0.6837,-0.5000
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1124,0.3333,0.9266,-0.1946
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1124,1.0000,0.9932,0.9451
+ayar,A,M0 Rastgele,P1 Duzenli,1130,0.6667,0.9555,0.3576
+ayar,B,M0 Rastgele,P1 Duzenli,1130,0.3333,0.8633,0.4061
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1130,0.6667,0.9351,0.2970
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1130,0.3333,0.7056,0.1273
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1130,0.6667,0.9351,0.2970
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1130,0.3333,0.7056,0.1273
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1130,0.6667,0.9351,0.2970
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1130,0.3333,0.7056,0.1273
+ayar,A,M5 D skoru,P1 Duzenli,1130,0.6667,0.9723,0.7697
+ayar,B,M5 D skoru,P1 Duzenli,1130,0.3333,0.6351,0.0303
+ayar,A,M6 P skoru (tam),P1 Duzenli,1130,0.3333,0.8984,0.2970
+ayar,B,M6 P skoru (tam),P1 Duzenli,1130,1.0000,1.0000,0.8909
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1131,0.6667,0.9249,0.2606
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1131,0.3333,0.8400,0.1273
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1131,0.6667,0.9848,0.7091
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1131,0.3333,0.8753,0.2364
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1131,0.6667,0.9873,0.7333
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1131,0.3333,0.8776,0.2485
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1131,0.6667,0.9873,0.7333
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1131,0.3333,0.8776,0.2485
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1131,0.6667,0.9887,0.8788
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1131,0.6667,0.8812,0.4182
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1131,0.6667,0.9844,0.7818
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1131,0.6667,0.9955,0.9030
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1132,0.0000,0.9719,0.0061
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1132,0.0000,0.6816,-0.3697
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1132,1.0000,0.9990,0.9394
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1132,0.6667,0.8590,0.3091
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1132,1.0000,0.9965,0.9394
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1132,0.6667,0.9029,0.3576
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1132,1.0000,0.9965,0.9394
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1132,0.6667,0.9029,0.3576
+ayar,A,M5 D skoru,P3 UnutmaRiski,1132,1.0000,0.9980,0.8667
+ayar,B,M5 D skoru,P3 UnutmaRiski,1132,0.6667,0.8331,0.3697
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1132,0.6667,0.9663,0.3818
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1132,1.0000,0.9995,0.9879
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1133,0.3333,0.8978,0.3939
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1133,0.3333,0.8330,0.5515
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1133,0.6667,0.9313,0.6747
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1133,0.6667,0.8646,0.5709
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1133,0.6667,0.9313,0.6589
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1133,0.6667,0.8646,0.6209
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1133,0.6667,0.9313,0.6589
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1133,0.6667,0.8646,0.6209
+ayar,A,M5 D skoru,P4 DusukOrneklem,1133,0.3333,0.9075,0.2485
+ayar,B,M5 D skoru,P4 DusukOrneklem,1133,0.3333,0.8042,0.1273
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1133,0.3333,0.9631,0.4667
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1133,0.3333,0.9142,0.5394
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1134,0.3333,0.9642,0.2202
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1134,0.6667,0.9444,0.4569
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1134,0.6667,0.9700,0.4954
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1134,0.6667,0.7682,0.2531
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1134,0.6667,0.9700,0.4954
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1134,0.6667,0.7682,0.2531
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1134,0.6667,0.9700,0.4954
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1134,0.6667,0.7682,0.2531
+ayar,A,M5 D skoru,P5 DinamikGelisim,1134,0.6667,1.0000,0.8257
+ayar,B,M5 D skoru,P5 DinamikGelisim,1134,0.6667,0.7575,0.2099
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1134,0.3333,0.9657,0.1651
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1134,0.6667,1.0000,0.9631
+ayar,A,M0 Rastgele,P1 Duzenli,1140,0.0000,0.9063,0.3212
+ayar,B,M0 Rastgele,P1 Duzenli,1140,0.3333,0.8379,0.2000
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1140,0.3333,0.9760,0.7697
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1140,0.6667,0.8964,0.6000
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1140,0.6667,0.9753,0.7818
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1140,0.3333,0.8850,0.5152
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1140,0.6667,0.9753,0.7818
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1140,0.3333,0.8850,0.5152
+ayar,A,M5 D skoru,P1 Duzenli,1140,0.6667,0.9997,0.9030
+ayar,B,M5 D skoru,P1 Duzenli,1140,1.0000,0.9770,0.7212
+ayar,A,M6 P skoru (tam),P1 Duzenli,1140,0.6667,0.9429,0.7455
+ayar,B,M6 P skoru (tam),P1 Duzenli,1140,1.0000,1.0000,0.9879
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1141,0.6667,0.9884,0.9030
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1141,0.6667,0.8175,0.1515
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1141,0.6667,0.9817,0.6606
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1141,0.6667,0.8624,0.3455
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1141,0.6667,0.9817,0.6606
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1141,0.6667,0.8624,0.3455
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1141,0.6667,0.9817,0.6606
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1141,0.6667,0.8624,0.3455
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1141,0.6667,0.9877,0.8424
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1141,0.3333,0.7286,-0.1758
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1141,0.3333,0.9574,0.3697
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1141,1.0000,0.9811,0.9152
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1142,0.3333,0.9608,-0.1152
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1142,0.6667,0.7848,0.0909
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1142,0.3333,0.9612,0.2067
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1142,0.3333,0.7349,0.0547
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1142,0.3333,0.9612,0.2067
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1142,0.3333,0.7349,0.0547
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1142,0.3333,0.9612,0.2067
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1142,0.3333,0.7349,0.0547
+ayar,A,M5 D skoru,P3 UnutmaRiski,1142,0.3333,0.9802,0.4545
+ayar,B,M5 D skoru,P3 UnutmaRiski,1142,0.0000,0.7606,0.1394
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1142,0.3333,0.9568,-0.0424
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1142,1.0000,0.9850,0.9394
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1143,0.3333,0.8161,-0.2970
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1143,0.3333,0.7223,-0.1394
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1143,0.6667,0.8312,0.1825
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1143,0.0000,0.7152,-0.2706
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1143,0.6667,0.8312,0.1825
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1143,0.0000,0.7152,-0.2706
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1143,0.6667,0.8312,0.1825
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1143,0.0000,0.7152,-0.2706
+ayar,A,M5 D skoru,P4 DusukOrneklem,1143,0.6667,0.8896,0.1459
+ayar,B,M5 D skoru,P4 DusukOrneklem,1143,0.3333,0.6524,-0.1459
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1143,0.0000,0.7599,-0.5879
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1143,1.0000,0.9319,0.8788
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1144,0.0000,0.8806,-0.5000
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1144,0.3333,0.7708,0.1646
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1144,0.0000,0.8948,-0.2500
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1144,0.3333,0.7496,-0.0244
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1144,0.0000,0.8948,-0.2500
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1144,0.3333,0.7496,-0.0244
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1144,0.0000,0.8948,-0.2500
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1144,0.3333,0.7496,-0.0244
+ayar,A,M5 D skoru,P5 DinamikGelisim,1144,0.6667,0.9807,0.6251
+ayar,B,M5 D skoru,P5 DinamikGelisim,1144,0.3333,0.7552,0.1402
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1144,0.6667,0.9038,-0.0263
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1144,1.0000,0.9959,0.9390
+ayar,A,M0 Rastgele,P1 Duzenli,1150,0.0000,0.8038,-0.3455
+ayar,B,M0 Rastgele,P1 Duzenli,1150,0.0000,0.6824,-0.2000
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1150,0.6667,0.9404,0.7333
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1150,0.0000,0.7250,0.1636
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1150,0.6667,0.9404,0.7333
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1150,0.0000,0.7250,0.1636
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1150,0.6667,0.9404,0.7333
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1150,0.0000,0.7250,0.1636
+ayar,A,M5 D skoru,P1 Duzenli,1150,1.0000,0.9884,0.7576
+ayar,B,M5 D skoru,P1 Duzenli,1150,0.3333,0.7259,0.3455
+ayar,A,M6 P skoru (tam),P1 Duzenli,1150,0.6667,0.9018,0.4303
+ayar,B,M6 P skoru (tam),P1 Duzenli,1150,0.6667,0.9638,0.8788
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1151,0.0000,0.9583,-0.1152
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1151,0.3333,0.7665,0.0303
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1151,0.6667,0.9921,0.7576
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1151,0.0000,0.7755,0.2364
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1151,0.6667,0.9921,0.7576
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1151,0.0000,0.7755,0.2364
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1151,0.6667,0.9921,0.7576
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1151,0.0000,0.7755,0.2364
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1151,0.6667,0.9785,0.6364
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1151,0.3333,0.8141,0.3455
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1151,0.3333,0.9943,0.7939
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1151,1.0000,0.9932,0.9636
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1152,0.0000,0.9544,-0.6485
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1152,0.3333,0.8068,0.1515
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1152,0.3333,0.9817,0.3091
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1152,0.3333,0.8017,-0.0182
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1152,0.3333,0.9817,0.3091
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1152,0.3333,0.8017,-0.0182
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1152,0.3333,0.9817,0.3091
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1152,0.3333,0.8017,-0.0182
+ayar,A,M5 D skoru,P3 UnutmaRiski,1152,0.6667,0.9846,0.4545
+ayar,B,M5 D skoru,P3 UnutmaRiski,1152,0.3333,0.8118,0.2121
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1152,0.3333,0.9836,0.3333
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1152,1.0000,0.9959,0.9636
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1153,0.0000,0.7132,-0.6242
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1153,0.0000,0.5445,-0.3333
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1153,1.0000,0.9779,0.8643
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1153,0.3333,0.6598,0.0938
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1153,0.6667,0.9739,0.8211
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1153,0.3333,0.7612,0.2470
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1153,0.6667,0.9739,0.8211
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1153,0.3333,0.7612,0.2470
+ayar,A,M5 D skoru,P4 DusukOrneklem,1153,0.6667,0.9625,0.7416
+ayar,B,M5 D skoru,P4 DusukOrneklem,1153,0.3333,0.6535,0.0912
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1153,0.6667,0.9420,0.5394
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1153,0.6667,0.9620,0.8303
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1154,0.3333,0.9407,0.0550
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1154,0.0000,0.6577,-0.0795
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1154,0.0000,0.9256,-0.2752
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1154,0.3333,0.7846,0.3976
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1154,0.0000,0.9256,-0.2752
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1154,0.3333,0.7846,0.3976
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1154,0.0000,0.9241,-0.3303
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1154,0.3333,0.7753,0.3303
+ayar,A,M5 D skoru,P5 DinamikGelisim,1154,0.3333,0.9934,0.7707
+ayar,B,M5 D skoru,P5 DinamikGelisim,1154,0.6667,0.8556,0.4649
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1154,0.3333,0.9770,0.3303
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1154,1.0000,1.0000,0.9909
+ayar,A,M0 Rastgele,P1 Duzenli,1160,0.6667,0.8726,0.4545
+ayar,B,M0 Rastgele,P1 Duzenli,1160,0.6667,0.7937,0.4667
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1160,0.6667,0.9448,0.4863
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1160,0.6667,0.9251,0.4742
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1160,0.6667,0.9448,0.5758
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1160,0.6667,0.9251,0.5636
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1160,0.6667,0.9448,0.5758
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1160,0.6667,0.9251,0.5636
+ayar,A,M5 D skoru,P1 Duzenli,1160,1.0000,0.9705,0.8667
+ayar,B,M5 D skoru,P1 Duzenli,1160,1.0000,0.9645,0.8909
+ayar,A,M6 P skoru (tam),P1 Duzenli,1160,1.0000,0.9776,0.9273
+ayar,B,M6 P skoru (tam),P1 Duzenli,1160,1.0000,0.9910,0.9394
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1161,0.3333,0.9238,-0.0909
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1161,0.3333,0.6457,-0.1758
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1161,0.6667,0.9728,0.6242
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1161,0.3333,0.7257,0.1758
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1161,0.6667,0.9728,0.6242
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1161,0.3333,0.7257,0.1758
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1161,0.6667,0.9728,0.6242
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1161,0.3333,0.7257,0.1758
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1161,0.3333,0.9805,0.6121
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1161,0.3333,0.6562,0.2121
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1161,0.0000,0.9272,-0.0667
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1161,1.0000,0.9855,0.9758
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1162,0.0000,0.9351,-0.0545
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1162,0.0000,0.5684,-0.2364
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1162,0.3333,0.9540,0.1515
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1162,0.3333,0.7680,-0.1273
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1162,0.3333,0.9540,0.2485
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1162,0.3333,0.7680,-0.1030
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1162,0.3333,0.9540,0.2485
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1162,0.3333,0.7680,-0.1030
+ayar,A,M5 D skoru,P3 UnutmaRiski,1162,0.3333,0.9598,0.2727
+ayar,B,M5 D skoru,P3 UnutmaRiski,1162,0.3333,0.7624,0.0182
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1162,0.3333,0.9335,-0.2121
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1162,1.0000,0.9905,0.9394
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1163,0.3333,0.7838,-0.1879
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1163,0.0000,0.4694,-0.1030
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1163,0.6667,0.9281,0.6992
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1163,0.3333,0.7941,0.3115
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1163,0.6667,0.9278,0.6545
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1163,0.3333,0.7939,0.3364
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1163,0.6667,0.9278,0.6545
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1163,0.3333,0.7939,0.3364
+ayar,A,M5 D skoru,P4 DusukOrneklem,1163,0.6667,0.9503,0.7416
+ayar,B,M5 D skoru,P4 DusukOrneklem,1163,0.6667,0.9150,0.8450
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1163,0.3333,0.8884,0.4182
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1163,1.0000,0.9852,0.9636
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1164,0.3333,0.9812,0.4352
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1164,0.0000,0.8236,0.0065
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1164,0.0000,0.9461,-0.4352
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1164,0.0000,0.8146,-0.2521
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1164,0.0000,0.9461,-0.4352
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1164,0.0000,0.8146,-0.2521
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1164,0.0000,0.9461,-0.4352
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1164,0.0000,0.8146,-0.2521
+ayar,A,M5 D skoru,P5 DinamikGelisim,1164,0.3333,0.9791,0.1741
+ayar,B,M5 D skoru,P5 DinamikGelisim,1164,0.0000,0.7912,0.0323
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1164,0.6667,0.9769,0.3482
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1164,1.0000,0.9956,0.9245
+ayar,A,M0 Rastgele,P1 Duzenli,1170,0.3333,0.7785,-0.2364
+ayar,B,M0 Rastgele,P1 Duzenli,1170,0.3333,0.7158,-0.0667
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1170,0.6667,0.9297,0.4863
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1170,0.6667,0.8466,0.4134
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1170,0.6667,0.9297,0.4499
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1170,0.6667,0.8466,0.5228
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1170,0.6667,0.9297,0.4499
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1170,0.6667,0.8466,0.5228
+ayar,A,M5 D skoru,P1 Duzenli,1170,1.0000,1.0000,0.8146
+ayar,B,M5 D skoru,P1 Duzenli,1170,0.3333,0.7475,-0.1945
+ayar,A,M6 P skoru (tam),P1 Duzenli,1170,0.3333,0.8494,0.0851
+ayar,B,M6 P skoru (tam),P1 Duzenli,1170,1.0000,0.9837,0.9483
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1171,0.3333,0.9629,0.0303
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1171,0.6667,0.8992,0.5636
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1171,0.3333,0.9805,0.3333
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1171,0.3333,0.7042,0.0424
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1171,0.3333,0.9805,0.3333
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1171,0.3333,0.7042,0.0424
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1171,0.3333,0.9805,0.3333
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1171,0.3333,0.7042,0.0424
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1171,0.6667,0.9884,0.5030
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1171,0.3333,0.7606,0.1152
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1171,0.3333,0.9865,0.6242
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1171,0.6667,0.9619,0.8788
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1172,0.3333,0.9338,-0.0303
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1172,0.3333,0.8033,0.0061
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1172,0.3333,0.9136,-0.0545
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1172,0.3333,0.7338,-0.0424
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1172,0.3333,0.9080,-0.0909
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1172,0.3333,0.7360,-0.0424
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1172,0.3333,0.9080,-0.0909
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1172,0.3333,0.7360,-0.0424
+ayar,A,M5 D skoru,P3 UnutmaRiski,1172,0.3333,0.9523,0.2121
+ayar,B,M5 D skoru,P3 UnutmaRiski,1172,0.3333,0.7346,-0.0667
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1172,0.0000,0.9150,-0.0424
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1172,1.0000,0.9997,0.9758
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1173,0.0000,0.5373,-0.6606
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1173,0.0000,0.4365,-0.4545
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1173,0.3333,0.8817,0.4168
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1173,0.3333,0.8154,0.3536
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1173,0.3333,0.8322,0.3425
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1173,0.3333,0.7532,0.2263
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1173,0.3333,0.8322,0.3425
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1173,0.3333,0.7532,0.2263
+ayar,A,M5 D skoru,P4 DusukOrneklem,1173,1.0000,0.9552,0.6201
+ayar,B,M5 D skoru,P4 DusukOrneklem,1173,1.0000,0.9509,0.7052
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1173,1.0000,0.9552,0.6809
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1173,1.0000,0.9509,0.9119
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1174,0.3333,0.9022,-0.1072
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1174,0.3333,0.6504,-0.2927
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1174,0.3333,0.9265,0.2077
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1174,0.3333,0.7560,0.0793
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1174,0.3333,0.9265,0.2077
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1174,0.3333,0.7560,0.0793
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1174,0.3333,0.9265,0.2077
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1174,0.3333,0.7560,0.0793
+ayar,A,M5 D skoru,P5 DinamikGelisim,1174,0.6667,1.0000,0.8375
+ayar,B,M5 D skoru,P5 DinamikGelisim,1174,0.3333,0.8691,0.3659
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1174,0.3333,0.9749,0.5427
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1174,0.6667,0.9977,0.9207
+ayar,A,M0 Rastgele,P1 Duzenli,1180,0.0000,0.8525,-0.0182
+ayar,B,M0 Rastgele,P1 Duzenli,1180,0.3333,0.6854,-0.0545
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1180,0.6667,0.9833,0.7818
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1180,0.3333,0.7330,0.0909
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1180,0.6667,0.9833,0.7818
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1180,0.3333,0.7330,0.0909
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1180,0.6667,0.9833,0.7818
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1180,0.3333,0.7330,0.0909
+ayar,A,M5 D skoru,P1 Duzenli,1180,0.6667,0.9532,0.6364
+ayar,B,M5 D skoru,P1 Duzenli,1180,0.3333,0.5801,-0.2727
+ayar,A,M6 P skoru (tam),P1 Duzenli,1180,0.3333,0.9530,0.5152
+ayar,B,M6 P skoru (tam),P1 Duzenli,1180,0.6667,0.9326,0.8303
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1181,0.3333,0.9278,0.1394
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1181,0.3333,0.7575,-0.0303
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1181,0.3333,0.9880,0.7455
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1181,0.3333,0.7855,0.2242
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1181,0.3333,0.9880,0.7455
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1181,0.3333,0.7855,0.2242
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1181,0.3333,0.9880,0.7455
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1181,0.3333,0.7855,0.2242
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1181,1.0000,0.9963,0.9758
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1181,1.0000,0.8552,0.5515
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1181,1.0000,0.9827,0.6848
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1181,1.0000,0.9973,0.9636
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1182,0.6667,0.9364,0.0061
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1182,0.6667,0.7662,0.2848
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1182,0.3333,0.9332,-0.1394
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1182,0.0000,0.6762,-0.2606
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1182,0.3333,0.9332,-0.1515
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1182,0.0000,0.6762,-0.2970
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1182,0.3333,0.9332,-0.1515
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1182,0.0000,0.6762,-0.2970
+ayar,A,M5 D skoru,P3 UnutmaRiski,1182,0.3333,0.9344,-0.1030
+ayar,B,M5 D skoru,P3 UnutmaRiski,1182,0.0000,0.6743,-0.3091
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1182,0.3333,0.9696,0.3333
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1182,0.6667,0.9931,0.9394
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1183,0.3333,0.6566,-0.2848
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1183,0.0000,0.7927,-0.5515
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1183,1.0000,0.9478,0.8041
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1183,0.3333,0.8388,-0.0187
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1183,1.0000,0.9704,0.7707
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1183,0.3333,0.8179,-0.1284
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1183,1.0000,0.9704,0.7707
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1183,0.3333,0.8179,-0.1284
+ayar,A,M5 D skoru,P4 DusukOrneklem,1183,0.6667,0.9766,0.8303
+ayar,B,M5 D skoru,P4 DusukOrneklem,1183,0.3333,0.8313,-0.0667
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1183,0.0000,0.6529,-0.3576
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1183,0.3333,0.9184,0.3939
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1184,0.3333,0.9579,0.0711
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1184,0.3333,0.6708,-0.1350
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1184,0.0000,0.9190,-0.5685
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1184,0.3333,0.7799,0.1043
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1184,0.0000,0.9190,-0.5685
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1184,0.3333,0.7799,0.1043
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1184,0.0000,0.9190,-0.5685
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1184,0.3333,0.7799,0.1043
+ayar,A,M5 D skoru,P5 DinamikGelisim,1184,0.6667,0.9653,0.1421
+ayar,B,M5 D skoru,P5 DinamikGelisim,1184,0.6667,0.7891,0.2638
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1184,0.3333,0.9723,0.2843
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1184,1.0000,1.0000,0.9878
+ayar,A,M0 Rastgele,P1 Duzenli,1190,0.0000,0.8361,-0.4303
+ayar,B,M0 Rastgele,P1 Duzenli,1190,0.3333,0.7006,0.0545
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1190,0.3333,0.9142,0.0909
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1190,0.3333,0.7293,0.3455
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1190,0.3333,0.9142,0.0909
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1190,0.3333,0.7293,0.3455
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1190,0.3333,0.9142,0.0909
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1190,0.3333,0.7293,0.3455
+ayar,A,M5 D skoru,P1 Duzenli,1190,0.0000,0.8967,-0.0788
+ayar,B,M5 D skoru,P1 Duzenli,1190,0.3333,0.7397,0.0303
+ayar,A,M6 P skoru (tam),P1 Duzenli,1190,0.3333,0.9292,0.3818
+ayar,B,M6 P skoru (tam),P1 Duzenli,1190,1.0000,0.9820,0.9273
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1191,0.0000,0.9102,-0.4909
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1191,0.0000,0.6093,-0.5152
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1191,0.3333,0.9787,0.5030
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1191,0.0000,0.8341,0.2606
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1191,0.3333,0.9787,0.5030
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1191,0.0000,0.8341,0.2606
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1191,0.3333,0.9787,0.5030
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1191,0.0000,0.8341,0.2606
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1191,1.0000,0.9999,0.9758
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1191,0.3333,0.8858,0.5758
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1191,0.6667,0.9705,0.7212
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1191,0.6667,0.9964,0.9515
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1192,0.3333,0.9760,0.0545
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1192,0.6667,0.8543,0.2121
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1192,0.0000,0.9493,-0.3283
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1192,0.3333,0.9085,0.7295
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1192,0.0000,0.9493,-0.3283
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1192,0.3333,0.9085,0.7295
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1192,0.0000,0.9493,-0.3283
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1192,0.3333,0.9085,0.7295
+ayar,A,M5 D skoru,P3 UnutmaRiski,1192,0.3333,0.9630,0.1030
+ayar,B,M5 D skoru,P3 UnutmaRiski,1192,0.0000,0.8768,0.5758
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1192,0.3333,0.9539,-0.2242
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1192,0.6667,0.9992,0.9394
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1193,0.3333,0.8746,0.2606
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1193,0.6667,0.8392,0.4545
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1193,0.6667,0.9349,0.5650
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1193,0.3333,0.7575,0.4752
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1193,0.6667,0.9513,0.6046
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1193,0.3333,0.8749,0.5485
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1193,0.6667,0.9513,0.6046
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1193,0.3333,0.8749,0.5485
+ayar,A,M5 D skoru,P4 DusukOrneklem,1193,0.6667,0.9867,0.8061
+ayar,B,M5 D skoru,P4 DusukOrneklem,1193,0.3333,0.8530,0.7333
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1193,0.3333,0.9247,0.4667
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1193,1.0000,0.9618,0.9152
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1194,0.0000,0.9070,-0.3788
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1194,0.3333,0.7537,0.0979
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1194,0.0000,0.8641,-0.6698
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1194,0.3333,0.8046,0.3558
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1194,0.0000,0.8641,-0.6698
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1194,0.3333,0.8046,0.3558
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1194,0.0000,0.8641,-0.6698
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1194,0.3333,0.8046,0.3558
+ayar,A,M5 D skoru,P5 DinamikGelisim,1194,0.6667,0.9663,0.5650
+ayar,B,M5 D skoru,P5 DinamikGelisim,1194,0.3333,0.8255,0.4771
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1194,0.0000,0.9144,-0.0514
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1194,1.0000,0.9797,0.9725
+ayar,A,M0 Rastgele,P1 Duzenli,1200,0.3333,0.8873,0.0788
+ayar,B,M0 Rastgele,P1 Duzenli,1200,0.3333,0.5966,-0.5273
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1200,0.3333,0.8849,0.3333
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1200,0.3333,0.8917,0.6242
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1200,0.3333,0.8849,0.4061
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1200,0.3333,0.8917,0.6242
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1200,0.3333,0.8849,0.4061
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1200,0.3333,0.8917,0.6242
+ayar,A,M5 D skoru,P1 Duzenli,1200,0.6667,0.9389,0.5030
+ayar,B,M5 D skoru,P1 Duzenli,1200,0.3333,0.8602,0.4424
+ayar,A,M6 P skoru (tam),P1 Duzenli,1200,0.3333,0.8587,0.0909
+ayar,B,M6 P skoru (tam),P1 Duzenli,1200,0.3333,0.9357,0.7697
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1201,0.3333,0.9265,-0.3455
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1201,0.0000,0.6305,-0.2000
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1201,0.3333,0.9645,0.5879
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1201,0.6667,0.7171,0.3697
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1201,0.3333,0.9645,0.5879
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1201,0.6667,0.7171,0.3697
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1201,0.3333,0.9645,0.5879
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1201,0.6667,0.7171,0.3697
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1201,0.6667,0.9822,0.7212
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1201,0.6667,0.9226,0.8182
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1201,0.3333,0.9794,0.6121
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1201,1.0000,1.0000,0.9515
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1202,0.3333,0.9581,0.1394
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1202,0.6667,0.8745,0.1515
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1202,0.0000,0.9237,-0.6606
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1202,0.3333,0.8134,0.0303
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1202,0.0000,0.9254,-0.6322
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1202,0.3333,0.9144,0.1885
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1202,0.0000,0.9254,-0.5758
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1202,0.3333,0.9144,0.2242
+ayar,A,M5 D skoru,P3 UnutmaRiski,1202,0.3333,0.9270,-0.5515
+ayar,B,M5 D skoru,P3 UnutmaRiski,1202,0.6667,0.9303,0.3818
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1202,0.3333,0.9358,-0.2606
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1202,0.6667,0.9739,0.8667
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1203,0.3333,0.7487,-0.5273
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1203,0.0000,0.5450,-0.7091
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1203,1.0000,0.9188,0.3417
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1203,0.6667,0.8303,-0.1005
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1203,1.0000,0.9188,0.3839
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1203,0.6667,0.8303,-0.1007
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1203,1.0000,0.9188,0.3839
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1203,0.6667,0.8303,-0.1007
+ayar,A,M5 D skoru,P4 DusukOrneklem,1203,1.0000,0.9383,0.6727
+ayar,B,M5 D skoru,P4 DusukOrneklem,1203,0.6667,0.8405,0.3091
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1203,0.6667,0.8647,0.2121
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1203,0.6667,0.9285,0.7212
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1204,0.6667,0.9579,0.1798
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1204,0.3333,0.9609,0.6178
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1204,0.0000,0.9004,-0.4944
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1204,0.6667,0.9336,0.2630
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1204,0.0000,0.9004,-0.4944
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1204,0.6667,0.9336,0.2630
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1204,0.0000,0.9004,-0.4944
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1204,0.6667,0.9336,0.2630
+ayar,A,M5 D skoru,P5 DinamikGelisim,1204,0.3333,0.9610,0.4944
+ayar,B,M5 D skoru,P5 DinamikGelisim,1204,0.6667,0.9321,0.4526
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1204,0.0000,0.9144,0.0449
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1204,0.6667,0.9777,0.9114
+ayar,A,M0 Rastgele,P1 Duzenli,1210,0.0000,0.8832,0.0182
+ayar,B,M0 Rastgele,P1 Duzenli,1210,0.6667,0.6918,0.1879
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1210,0.6667,0.9563,0.5394
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1210,0.0000,0.7859,0.0667
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1210,0.6667,0.9563,0.5394
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1210,0.0000,0.7859,0.0667
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1210,0.6667,0.9563,0.5394
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1210,0.0000,0.7859,0.0667
+ayar,A,M5 D skoru,P1 Duzenli,1210,0.6667,0.9310,0.6970
+ayar,B,M5 D skoru,P1 Duzenli,1210,0.0000,0.7084,-0.0788
+ayar,A,M6 P skoru (tam),P1 Duzenli,1210,0.3333,0.8697,0.1152
+ayar,B,M6 P skoru (tam),P1 Duzenli,1210,0.6667,0.9880,0.9030
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1211,0.3333,0.9477,0.5394
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1211,0.6667,0.9031,0.5879
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1211,1.0000,0.9933,0.8061
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1211,0.3333,0.6870,-0.0909
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1211,1.0000,0.9933,0.8061
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1211,0.3333,0.6870,-0.0909
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1211,1.0000,0.9933,0.8061
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1211,0.3333,0.6870,-0.0909
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1211,0.6667,0.9730,0.6848
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1211,0.6667,0.7838,0.0303
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1211,0.3333,0.9540,0.2848
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1211,1.0000,0.9839,0.8909
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1212,0.3333,0.9861,0.6121
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1212,0.6667,0.8673,0.4182
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1212,0.0000,0.9472,0.1758
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1212,0.0000,0.6312,-0.1030
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1212,0.0000,0.9472,0.1515
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1212,0.0000,0.6312,-0.0545
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1212,0.0000,0.9472,0.1515
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1212,0.0000,0.6312,-0.0545
+ayar,A,M5 D skoru,P3 UnutmaRiski,1212,0.3333,0.9646,0.5030
+ayar,B,M5 D skoru,P3 UnutmaRiski,1212,0.3333,0.7012,0.1394
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1212,0.6667,0.9709,0.4667
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1212,1.0000,0.9982,0.9758
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1213,0.6667,0.8877,0.2000
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1213,0.3333,0.7021,-0.1152
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1213,0.3333,0.7961,-0.0636
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1213,0.3333,0.5974,-0.1716
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1213,0.6667,0.8084,-0.0679
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1213,0.3333,0.6000,-0.2161
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1213,0.6667,0.8084,-0.0679
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1213,0.3333,0.6000,-0.2161
+ayar,A,M5 D skoru,P4 DusukOrneklem,1213,0.6667,0.8956,0.3040
+ayar,B,M5 D skoru,P4 DusukOrneklem,1213,0.3333,0.7579,-0.0790
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1213,0.6667,0.7936,0.0667
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1213,1.0000,0.9374,0.8545
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1214,0.3333,0.9401,-0.3419
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1214,0.0000,0.7099,-0.1563
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1214,0.0000,0.9633,0.0380
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1214,0.6667,0.7497,0.0938
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1214,0.0000,0.9633,0.0380
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1214,0.6667,0.7497,0.0938
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1214,0.0000,0.9633,0.0380
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1214,0.6667,0.7497,0.0938
+ayar,A,M5 D skoru,P5 DinamikGelisim,1214,0.0000,0.9768,0.3419
+ayar,B,M5 D skoru,P5 DinamikGelisim,1214,0.6667,0.8200,0.2939
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1214,0.3333,0.9858,0.4179
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1214,1.0000,1.0000,0.9567
+ayar,A,M0 Rastgele,P1 Duzenli,1220,0.6667,0.8901,0.3697
+ayar,B,M0 Rastgele,P1 Duzenli,1220,0.0000,0.5246,-0.3455
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1220,0.6667,0.9666,0.7576
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1220,0.3333,0.8650,0.6000
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1220,0.6667,0.9666,0.7576
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1220,0.3333,0.8650,0.6000
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1220,0.6667,0.9666,0.7576
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1220,0.3333,0.8650,0.6000
+ayar,A,M5 D skoru,P1 Duzenli,1220,1.0000,0.9762,0.9152
+ayar,B,M5 D skoru,P1 Duzenli,1220,0.3333,0.6974,0.1636
+ayar,A,M6 P skoru (tam),P1 Duzenli,1220,0.3333,0.8934,0.3697
+ayar,B,M6 P skoru (tam),P1 Duzenli,1220,1.0000,0.9732,0.9030
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1221,0.6667,0.9146,-0.1758
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1221,0.3333,0.6708,-0.4545
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1221,0.6667,0.9654,0.2485
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1221,0.3333,0.5859,-0.4545
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1221,0.6667,0.9714,0.3212
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1221,0.3333,0.6190,-0.3455
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1221,0.6667,0.9654,0.2485
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1221,0.3333,0.5859,-0.4545
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1221,0.6667,0.9894,0.6364
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1221,0.6667,0.7782,0.4667
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1221,0.6667,0.9693,0.3455
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1221,1.0000,0.9944,0.9515
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1222,0.3333,0.9691,0.0667
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1222,0.0000,0.7304,0.0303
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1222,0.3333,0.9707,0.0667
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1222,0.0000,0.7738,0.2364
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1222,0.3333,0.9707,0.0667
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1222,0.0000,0.7738,0.2364
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1222,0.3333,0.9707,0.0667
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1222,0.0000,0.7738,0.2364
+ayar,A,M5 D skoru,P3 UnutmaRiski,1222,0.3333,0.9717,0.2242
+ayar,B,M5 D skoru,P3 UnutmaRiski,1222,0.0000,0.7721,0.1879
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1222,0.3333,0.9736,0.1273
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1222,0.6667,0.9631,0.8667
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1223,0.6667,0.8990,0.4182
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1223,0.3333,0.7692,0.1273
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1223,0.6667,0.8812,0.6374
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1223,0.3333,0.6508,-0.1439
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1223,0.6667,0.9434,0.6688
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1223,0.3333,0.8034,0.0920
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1223,0.6667,0.9434,0.6688
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1223,0.3333,0.8034,0.0920
+ayar,A,M5 D skoru,P4 DusukOrneklem,1223,1.0000,0.9690,0.7052
+ayar,B,M5 D skoru,P4 DusukOrneklem,1223,0.3333,0.7862,0.3404
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1223,0.6667,0.9518,0.5758
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1223,0.6667,0.9908,0.9273
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1224,0.3333,0.9151,-0.3468
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1224,0.0000,0.6424,-0.1590
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1224,0.6667,0.9877,0.5340
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1224,0.3333,0.7853,0.2018
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1224,0.6667,0.9877,0.5340
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1224,0.3333,0.7853,0.2018
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1224,0.6667,0.9877,0.5340
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1224,0.3333,0.7853,0.2018
+ayar,A,M5 D skoru,P5 DinamikGelisim,1224,0.6667,1.0000,0.8114
+ayar,B,M5 D skoru,P5 DinamikGelisim,1224,0.3333,0.7022,-0.0428
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1224,0.6667,0.9705,0.0694
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1224,1.0000,0.9748,0.8808
+ayar,A,M0 Rastgele,P1 Duzenli,1230,0.3333,0.7106,-0.1515
+ayar,B,M0 Rastgele,P1 Duzenli,1230,0.3333,0.6644,-0.3091
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1230,0.3333,0.8725,0.2970
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1230,0.6667,0.8531,0.2606
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1230,0.3333,0.8725,0.2970
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1230,0.6667,0.8531,0.2606
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1230,0.3333,0.8725,0.2970
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1230,0.6667,0.8531,0.2606
+ayar,A,M5 D skoru,P1 Duzenli,1230,0.3333,0.9278,0.6485
+ayar,B,M5 D skoru,P1 Duzenli,1230,0.6667,0.7811,0.1515
+ayar,A,M6 P skoru (tam),P1 Duzenli,1230,0.3333,0.8652,0.3455
+ayar,B,M6 P skoru (tam),P1 Duzenli,1230,1.0000,0.9305,0.7455
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1231,0.6667,0.9607,0.2848
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1231,0.3333,0.7839,0.5394
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1231,0.6667,0.9948,0.5636
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1231,0.3333,0.8509,0.4667
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1231,0.6667,0.9948,0.5636
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1231,0.3333,0.8509,0.4667
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1231,0.6667,0.9948,0.5636
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1231,0.3333,0.8509,0.4667
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1231,0.3333,0.9464,0.2848
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1231,1.0000,0.9479,0.7212
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1231,0.3333,0.9569,0.1515
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1231,1.0000,0.9856,0.9030
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1232,0.0000,0.9204,-0.5515
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1232,0.0000,0.7104,-0.5030
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1232,0.3333,0.9715,0.1398
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1232,0.0000,0.6613,-0.6079
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1232,0.0000,0.9709,0.0061
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1232,0.0000,0.6607,-0.6485
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1232,0.0000,0.9709,0.0061
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1232,0.0000,0.6607,-0.6485
+ayar,A,M5 D skoru,P3 UnutmaRiski,1232,0.0000,0.9699,0.1273
+ayar,B,M5 D skoru,P3 UnutmaRiski,1232,0.0000,0.6297,-0.6121
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1232,0.6667,0.9702,0.4909
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1232,1.0000,0.9979,0.9515
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1233,0.3333,0.9044,0.3091
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1233,0.3333,0.7451,0.2121
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1233,1.0000,0.9815,0.8405
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1233,1.0000,0.8396,0.6400
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1233,1.0000,0.9824,0.7744
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1233,1.0000,0.8511,0.6646
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1233,1.0000,0.9824,0.7744
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1233,1.0000,0.8511,0.6646
+ayar,A,M5 D skoru,P4 DusukOrneklem,1233,0.0000,0.8607,0.3576
+ayar,B,M5 D skoru,P4 DusukOrneklem,1233,0.0000,0.6314,0.1152
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1233,0.6667,0.9075,0.5636
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1233,0.6667,0.9685,0.7818
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1234,0.3333,0.9455,-0.0402
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1234,0.3333,0.8506,0.0184
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1234,0.6667,0.9679,0.3417
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1234,0.3333,0.8120,0.2638
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1234,0.6667,0.9679,0.3417
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1234,0.3333,0.8120,0.2638
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1234,0.6667,0.9679,0.3417
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1234,0.3333,0.8593,0.3129
+ayar,A,M5 D skoru,P5 DinamikGelisim,1234,0.6667,0.9986,0.8442
+ayar,B,M5 D skoru,P5 DinamikGelisim,1234,0.3333,0.8249,0.1902
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1234,0.3333,0.9660,0.1407
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1234,0.6667,0.9948,0.9387
+ayar,A,M0 Rastgele,P1 Duzenli,1240,0.6667,0.8383,0.0545
+ayar,B,M0 Rastgele,P1 Duzenli,1240,0.3333,0.5451,-0.2970
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1240,0.3333,0.8604,0.1394
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1240,0.3333,0.7395,0.1394
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1240,0.3333,0.8604,0.1394
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1240,0.3333,0.7395,0.1394
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1240,0.3333,0.8604,0.1394
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1240,0.3333,0.7395,0.1394
+ayar,A,M5 D skoru,P1 Duzenli,1240,1.0000,0.9738,0.9030
+ayar,B,M5 D skoru,P1 Duzenli,1240,0.3333,0.9142,0.5636
+ayar,A,M6 P skoru (tam),P1 Duzenli,1240,0.3333,0.8625,0.3333
+ayar,B,M6 P skoru (tam),P1 Duzenli,1240,1.0000,0.9819,0.9394
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1241,0.3333,0.9772,0.3576
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1241,0.0000,0.7669,-0.0182
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1241,1.0000,0.9889,0.6606
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1241,0.3333,0.7716,0.2606
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1241,1.0000,0.9889,0.6606
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1241,0.3333,0.7716,0.2606
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1241,1.0000,0.9889,0.6606
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1241,0.3333,0.7716,0.2606
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1241,0.3333,0.9539,0.0545
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1241,0.3333,0.7318,-0.0788
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1241,0.6667,0.9429,-0.0667
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1241,0.6667,0.9617,0.7697
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1242,0.3333,0.9589,0.1636
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1242,1.0000,0.9144,0.5879
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1242,0.6667,0.9937,0.6121
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1242,0.3333,0.8617,0.1636
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1242,0.6667,0.9945,0.8061
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1242,0.3333,0.8599,0.1879
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1242,0.6667,0.9945,0.8061
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1242,0.3333,0.8599,0.1879
+ayar,A,M5 D skoru,P3 UnutmaRiski,1242,0.6667,0.9931,0.6606
+ayar,B,M5 D skoru,P3 UnutmaRiski,1242,0.6667,0.8770,0.3333
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1242,0.3333,0.9781,0.2970
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1242,1.0000,0.9981,0.9758
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1243,0.3333,0.8908,0.1030
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1243,0.6667,0.7970,0.3212
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1243,0.6667,0.9082,0.5141
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1243,0.6667,0.7710,0.4181
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1243,0.6667,0.9082,0.2902
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1243,0.6667,0.7710,0.2531
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1243,0.6667,0.9082,0.2902
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1243,0.6667,0.7710,0.2531
+ayar,A,M5 D skoru,P4 DusukOrneklem,1243,0.6667,0.9612,0.5471
+ayar,B,M5 D skoru,P4 DusukOrneklem,1243,0.3333,0.8235,0.1702
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1243,0.3333,0.9330,0.6121
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1243,0.6667,0.9982,0.9394
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1244,0.3333,0.9380,-0.0790
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1244,0.3333,0.6321,-0.4124
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1244,0.0000,0.9004,-0.3267
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1244,0.0000,0.6404,-0.1358
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1244,0.0000,0.9004,-0.3267
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1244,0.0000,0.6404,-0.1358
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1244,0.0000,0.9004,-0.3267
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1244,0.0000,0.6404,-0.1358
+ayar,A,M5 D skoru,P5 DinamikGelisim,1244,0.6667,0.9815,0.6711
+ayar,B,M5 D skoru,P5 DinamikGelisim,1244,0.6667,0.8880,0.5416
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1244,1.0000,0.9868,0.7369
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1244,1.0000,1.0000,0.9847
+ayar,A,M0 Rastgele,P1 Duzenli,1250,0.0000,0.7933,-0.2000
+ayar,B,M0 Rastgele,P1 Duzenli,1250,0.0000,0.7374,-0.2606
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1250,0.6667,0.9447,0.6727
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1250,0.6667,0.8652,0.4788
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1250,0.6667,0.9447,0.6727
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1250,0.6667,0.8652,0.4788
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1250,0.6667,0.9447,0.6727
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1250,0.6667,0.8652,0.4788
+ayar,A,M5 D skoru,P1 Duzenli,1250,0.6667,0.9966,0.9636
+ayar,B,M5 D skoru,P1 Duzenli,1250,0.6667,0.9411,0.8061
+ayar,A,M6 P skoru (tam),P1 Duzenli,1250,1.0000,0.9675,0.9152
+ayar,B,M6 P skoru (tam),P1 Duzenli,1250,1.0000,0.9923,0.9394
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1251,0.3333,0.9419,-0.2606
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1251,0.6667,0.9195,0.6121
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1251,0.6667,0.9823,0.5030
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1251,0.6667,0.8066,0.2364
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1251,1.0000,0.9851,0.5758
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1251,0.3333,0.8046,0.2121
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1251,0.6667,0.9823,0.5030
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1251,0.6667,0.8066,0.2364
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1251,0.6667,0.9896,0.8303
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1251,0.0000,0.4622,-0.5152
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1251,0.6667,0.9360,-0.1030
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1251,0.6667,0.9980,0.9515
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1252,0.3333,0.9692,0.0788
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1252,0.3333,0.8320,0.3333
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1252,0.6667,0.9656,0.3939
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1252,0.3333,0.6643,0.1152
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1252,0.3333,0.9603,0.2606
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1252,0.6667,0.6840,0.2848
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1252,0.3333,0.9514,0.0788
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1252,0.6667,0.6802,0.2727
+ayar,A,M5 D skoru,P3 UnutmaRiski,1252,0.6667,0.9656,0.3939
+ayar,B,M5 D skoru,P3 UnutmaRiski,1252,0.3333,0.6643,0.1152
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1252,0.3333,0.9191,0.0182
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1252,0.6667,0.9912,0.9758
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1253,0.6667,0.8388,0.3091
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1253,0.6667,0.7446,0.4182
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1253,0.3333,0.8714,0.2613
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1253,0.0000,0.6364,-0.0268
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1253,0.3333,0.8714,0.3438
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1253,0.0000,0.6364,0.1233
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1253,0.3333,0.8714,0.3438
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1253,0.0000,0.6364,0.1233
+ayar,A,M5 D skoru,P4 DusukOrneklem,1253,0.3333,0.9465,0.7781
+ayar,B,M5 D skoru,P4 DusukOrneklem,1253,0.3333,0.7797,0.6079
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1253,0.3333,0.8672,0.3697
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1253,0.6667,0.9919,0.9273
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1254,0.0000,0.9359,0.0000
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1254,0.0000,0.6786,-0.0610
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1254,0.6667,0.9432,-0.0550
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1254,0.3333,0.7037,0.0122
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1254,0.6667,0.9432,-0.0550
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1254,0.3333,0.7037,0.0122
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1254,0.6667,0.9432,-0.0550
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1254,0.3333,0.7037,0.0122
+ayar,A,M5 D skoru,P5 DinamikGelisim,1254,0.6667,0.9864,0.6881
+ayar,B,M5 D skoru,P5 DinamikGelisim,1254,0.3333,0.8139,0.5488
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1254,0.6667,1.0000,0.7156
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1254,1.0000,1.0000,0.9939
+ayar,A,M0 Rastgele,P1 Duzenli,1260,0.3333,0.8665,0.0182
+ayar,B,M0 Rastgele,P1 Duzenli,1260,0.3333,0.7978,0.0424
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1260,0.6667,0.9820,0.8632
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1260,0.6667,0.8444,0.0851
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1260,0.6667,0.9820,0.8909
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1260,0.6667,0.8444,0.1273
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1260,0.6667,0.9820,0.8909
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1260,0.6667,0.8444,0.1273
+ayar,A,M5 D skoru,P1 Duzenli,1260,0.6667,0.9934,0.7212
+ayar,B,M5 D skoru,P1 Duzenli,1260,0.6667,0.8698,0.3091
+ayar,A,M6 P skoru (tam),P1 Duzenli,1260,0.3333,0.8921,0.1152
+ayar,B,M6 P skoru (tam),P1 Duzenli,1260,1.0000,0.9691,0.8424
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1261,0.0000,0.9481,-0.2970
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1261,0.0000,0.5370,-0.4909
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1261,0.3333,0.9725,0.4182
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1261,0.3333,0.6784,0.2242
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1261,0.3333,0.9725,0.4182
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1261,0.3333,0.6784,0.2242
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1261,0.3333,0.9725,0.4182
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1261,0.3333,0.6784,0.2242
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1261,0.6667,0.9806,0.7455
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1261,0.6667,0.8051,0.5030
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1261,1.0000,0.9811,0.8182
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1261,1.0000,0.9807,0.9152
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1262,0.3333,0.9800,0.2606
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1262,0.0000,0.8613,0.3333
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1262,0.6667,0.9852,0.0545
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1262,0.3333,0.6718,-0.1273
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1262,0.6667,0.9852,0.0909
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1262,0.3333,0.6718,-0.0909
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1262,0.6667,0.9852,0.0909
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1262,0.3333,0.6718,-0.0909
+ayar,A,M5 D skoru,P3 UnutmaRiski,1262,0.6667,0.9858,0.1758
+ayar,B,M5 D skoru,P3 UnutmaRiski,1262,0.3333,0.7358,0.0182
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1262,0.3333,0.9873,0.1879
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1262,0.6667,0.9975,0.8909
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1263,0.3333,0.8175,-0.2848
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1263,0.0000,0.5611,-0.6970
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1263,0.0000,0.8561,-0.3116
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1263,0.3333,0.7303,-0.0249
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1263,0.0000,0.8761,-0.2585
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1263,0.3333,0.7889,0.0000
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1263,0.0000,0.8761,-0.2585
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1263,0.3333,0.7889,0.0000
+ayar,A,M5 D skoru,P4 DusukOrneklem,1263,0.0000,0.9347,0.2485
+ayar,B,M5 D skoru,P4 DusukOrneklem,1263,0.3333,0.6918,0.0303
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1263,0.3333,0.8692,-0.1030
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1263,0.6667,0.8632,0.6000
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1264,0.3333,0.9074,-0.1557
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1264,0.3333,0.5845,-0.6444
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1264,0.0000,0.8599,-0.5060
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1264,0.0000,0.7182,-0.0729
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1264,0.0000,0.8599,-0.5060
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1264,0.0000,0.7182,-0.0729
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1264,0.0000,0.8599,-0.5060
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1264,0.0000,0.7182,-0.0729
+ayar,A,M5 D skoru,P5 DinamikGelisim,1264,0.6667,0.9732,0.5839
+ayar,B,M5 D skoru,P5 DinamikGelisim,1264,0.6667,0.8892,0.2310
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1264,0.6667,0.9403,0.0389
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1264,1.0000,0.9920,0.9119
+ayar,A,M0 Rastgele,P1 Duzenli,1270,0.0000,0.8288,-0.2606
+ayar,B,M0 Rastgele,P1 Duzenli,1270,0.0000,0.8936,0.0303
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1270,0.6667,0.9481,0.3455
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1270,0.0000,0.8369,-0.1152
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1270,0.6667,0.9481,0.3455
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1270,0.0000,0.8369,-0.1152
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1270,0.6667,0.9481,0.3455
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1270,0.0000,0.8369,-0.1152
+ayar,A,M5 D skoru,P1 Duzenli,1270,0.3333,0.9179,0.4303
+ayar,B,M5 D skoru,P1 Duzenli,1270,0.3333,0.9279,-0.1030
+ayar,A,M6 P skoru (tam),P1 Duzenli,1270,0.0000,0.8859,0.2242
+ayar,B,M6 P skoru (tam),P1 Duzenli,1270,0.3333,0.9365,0.1879
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1271,0.3333,0.9368,-0.0303
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1271,0.3333,0.7874,0.2970
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1271,0.6667,0.9885,0.4182
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1271,0.3333,0.6445,-0.2970
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1271,0.6667,0.9885,0.4182
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1271,0.3333,0.6445,-0.2970
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1271,0.6667,0.9885,0.4182
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1271,0.3333,0.6445,-0.2970
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1271,0.6667,0.9892,0.7939
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1271,0.6667,0.7759,0.2848
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1271,0.6667,0.9738,0.6000
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1271,1.0000,0.9598,0.9758
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1272,0.0000,0.9318,-0.3576
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1272,0.3333,0.7237,-0.2242
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1272,0.0000,0.9472,0.2979
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1272,0.0000,0.5567,-0.3647
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1272,0.0000,0.9472,0.2485
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1272,0.0000,0.5567,-0.3212
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1272,0.0000,0.9418,0.2242
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1272,0.0000,0.6248,-0.2606
+ayar,A,M5 D skoru,P3 UnutmaRiski,1272,0.0000,0.9630,0.5273
+ayar,B,M5 D skoru,P3 UnutmaRiski,1272,0.0000,0.5352,-0.4667
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1272,0.3333,0.9500,-0.1273
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1272,0.6667,0.9959,0.9636
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1273,0.0000,0.5859,-0.7576
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1273,0.0000,0.6110,-0.4424
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1273,0.6667,0.9401,0.6711
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1273,0.6667,0.8886,0.3553
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1273,0.6667,0.9401,0.6607
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1273,0.6667,0.8886,0.3366
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1273,0.6667,0.9401,0.6607
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1273,0.6667,0.8886,0.3366
+ayar,A,M5 D skoru,P4 DusukOrneklem,1273,0.6667,0.9906,0.7939
+ayar,B,M5 D skoru,P4 DusukOrneklem,1273,0.6667,0.8274,0.4667
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1273,0.6667,0.8403,0.3091
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1273,0.6667,0.9227,0.8424
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1274,0.3333,0.8883,-0.1990
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1274,0.3333,0.5584,-0.1829
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1274,0.0000,0.8652,-0.6935
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1274,0.3333,0.6175,-0.2866
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1274,0.0000,0.8652,-0.6935
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1274,0.3333,0.6175,-0.2866
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1274,0.0000,0.8652,-0.6935
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1274,0.3333,0.6175,-0.2866
+ayar,A,M5 D skoru,P5 DinamikGelisim,1274,0.3333,0.9679,0.6421
+ayar,B,M5 D skoru,P5 DinamikGelisim,1274,0.3333,0.8036,0.4939
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1274,0.3333,0.9533,0.4430
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1274,1.0000,0.9922,0.9268
+ayar,A,M0 Rastgele,P1 Duzenli,1280,0.3333,0.9112,-0.1152
+ayar,B,M0 Rastgele,P1 Duzenli,1280,0.6667,0.8855,0.5394
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1280,0.3333,0.9012,-0.1515
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1280,0.0000,0.6851,-0.1636
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1280,0.3333,0.9343,-0.0424
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1280,0.0000,0.6694,-0.1879
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1280,0.3333,0.9343,-0.0424
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1280,0.0000,0.6694,-0.1879
+ayar,A,M5 D skoru,P1 Duzenli,1280,0.6667,0.9767,0.6364
+ayar,B,M5 D skoru,P1 Duzenli,1280,0.3333,0.8575,0.4788
+ayar,A,M6 P skoru (tam),P1 Duzenli,1280,0.0000,0.8966,0.1030
+ayar,B,M6 P skoru (tam),P1 Duzenli,1280,1.0000,0.9845,0.9636
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1281,0.3333,0.9384,-0.0303
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1281,0.6667,0.7635,0.0909
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1281,0.6667,0.9868,0.8545
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1281,1.0000,0.8758,0.6606
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1281,0.6667,0.9894,0.8909
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1281,1.0000,0.8866,0.6848
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1281,0.6667,0.9868,0.8545
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1281,1.0000,0.8758,0.6606
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1281,0.6667,0.9812,0.5515
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1281,0.3333,0.7790,0.3455
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1281,0.6667,0.9765,0.6242
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1281,0.6667,0.9967,0.9515
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1282,0.0000,0.9492,-0.3576
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1282,0.6667,0.7890,0.3091
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1282,0.0000,0.9382,-0.1636
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1282,0.3333,0.7097,0.0303
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1282,0.0000,0.9382,-0.1636
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1282,0.3333,0.7097,0.0303
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1282,0.0000,0.9400,-0.0667
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1282,0.3333,0.7103,0.0667
+ayar,A,M5 D skoru,P3 UnutmaRiski,1282,0.3333,0.9710,0.3333
+ayar,B,M5 D skoru,P3 UnutmaRiski,1282,0.6667,0.8604,0.2970
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1282,0.3333,0.9658,0.1879
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1282,1.0000,0.9937,0.9636
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1283,0.3333,0.7533,0.0303
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1283,0.0000,0.6373,-0.1636
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1283,0.6667,0.9242,0.5762
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1283,0.3333,0.7526,0.3149
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1283,1.0000,0.9376,0.6420
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1283,0.6667,0.7738,0.4280
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1283,1.0000,0.9376,0.6420
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1283,0.6667,0.7738,0.4280
+ayar,A,M5 D skoru,P4 DusukOrneklem,1283,1.0000,0.9948,0.8328
+ayar,B,M5 D skoru,P4 DusukOrneklem,1283,0.6667,0.9388,0.6140
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1283,0.6667,0.8637,0.4061
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1283,1.0000,0.9456,0.8182
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1284,0.0000,0.9010,0.0389
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1284,0.3333,0.7880,-0.1159
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1284,0.6667,0.9204,0.3892
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1284,0.3333,0.7668,-0.1159
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1284,0.6667,0.9204,0.3892
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1284,0.3333,0.7668,-0.0732
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1284,0.6667,0.9204,0.3892
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1284,0.3333,0.7668,-0.0732
+ayar,A,M5 D skoru,P5 DinamikGelisim,1284,1.0000,1.0000,0.9342
+ayar,B,M5 D skoru,P5 DinamikGelisim,1284,0.3333,0.7982,0.0366
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1284,0.3333,0.9667,0.5839
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1284,1.0000,0.9765,0.8171
+ayar,A,M0 Rastgele,P1 Duzenli,1290,0.6667,0.8627,0.4303
+ayar,B,M0 Rastgele,P1 Duzenli,1290,0.3333,0.7141,-0.2242
+ayar,A,M1 Naive 1-C/N,P1 Duzenli,1290,1.0000,0.9916,0.7333
+ayar,B,M1 Naive 1-C/N,P1 Duzenli,1290,0.3333,0.7536,-0.1030
+ayar,A,M2 Bayes 1-S,P1 Duzenli,1290,1.0000,0.9811,0.7091
+ayar,B,M2 Bayes 1-S,P1 Duzenli,1290,0.3333,0.8136,-0.0303
+ayar,A,M3 Bayes+gamma kesif,P1 Duzenli,1290,1.0000,0.9811,0.7091
+ayar,B,M3 Bayes+gamma kesif,P1 Duzenli,1290,0.3333,0.8136,-0.0303
+ayar,A,M5 D skoru,P1 Duzenli,1290,0.3333,0.9592,0.7091
+ayar,B,M5 D skoru,P1 Duzenli,1290,0.0000,0.6671,-0.1515
+ayar,A,M6 P skoru (tam),P1 Duzenli,1290,0.3333,0.8529,0.2242
+ayar,B,M6 P skoru (tam),P1 Duzenli,1290,0.6667,0.9861,0.9152
+ayar,A,M0 Rastgele,P2 KronikBasarisiz,1291,0.0000,0.9261,-0.1879
+ayar,B,M0 Rastgele,P2 KronikBasarisiz,1291,0.0000,0.6661,-0.3576
+ayar,A,M1 Naive 1-C/N,P2 KronikBasarisiz,1291,0.3333,0.9405,0.0608
+ayar,B,M1 Naive 1-C/N,P2 KronikBasarisiz,1291,0.6667,0.7909,0.0912
+ayar,A,M2 Bayes 1-S,P2 KronikBasarisiz,1291,0.3333,0.9427,0.0545
+ayar,B,M2 Bayes 1-S,P2 KronikBasarisiz,1291,0.6667,0.7958,0.1636
+ayar,A,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1291,0.3333,0.9495,0.0909
+ayar,B,M3 Bayes+gamma kesif,P2 KronikBasarisiz,1291,0.6667,0.7750,0.1152
+ayar,A,M5 D skoru,P2 KronikBasarisiz,1291,0.6667,0.9449,0.0909
+ayar,B,M5 D skoru,P2 KronikBasarisiz,1291,0.3333,0.8060,0.2121
+ayar,A,M6 P skoru (tam),P2 KronikBasarisiz,1291,0.3333,0.9592,0.2727
+ayar,B,M6 P skoru (tam),P2 KronikBasarisiz,1291,0.6667,0.9737,0.9030
+ayar,A,M0 Rastgele,P3 UnutmaRiski,1292,0.3333,0.9710,0.0788
+ayar,B,M0 Rastgele,P3 UnutmaRiski,1292,0.3333,0.7167,-0.1515
+ayar,A,M1 Naive 1-C/N,P3 UnutmaRiski,1292,0.3333,0.9690,0.0424
+ayar,B,M1 Naive 1-C/N,P3 UnutmaRiski,1292,0.6667,0.9053,0.5152
+ayar,A,M2 Bayes 1-S,P3 UnutmaRiski,1292,0.3333,0.9670,0.0303
+ayar,B,M2 Bayes 1-S,P3 UnutmaRiski,1292,0.6667,0.8395,0.4545
+ayar,A,M3 Bayes+gamma kesif,P3 UnutmaRiski,1292,0.3333,0.9670,0.0303
+ayar,B,M3 Bayes+gamma kesif,P3 UnutmaRiski,1292,0.6667,0.8395,0.4545
+ayar,A,M5 D skoru,P3 UnutmaRiski,1292,0.3333,0.9706,0.1394
+ayar,B,M5 D skoru,P3 UnutmaRiski,1292,0.6667,0.7766,0.4424
+ayar,A,M6 P skoru (tam),P3 UnutmaRiski,1292,0.0000,0.9709,0.2970
+ayar,B,M6 P skoru (tam),P3 UnutmaRiski,1292,1.0000,0.9949,0.9394
+ayar,A,M0 Rastgele,P4 DusukOrneklem,1293,0.3333,0.7588,-0.2242
+ayar,B,M0 Rastgele,P4 DusukOrneklem,1293,0.3333,0.7052,-0.0909
+ayar,A,M1 Naive 1-C/N,P4 DusukOrneklem,1293,0.6667,0.8963,0.4440
+ayar,B,M1 Naive 1-C/N,P4 DusukOrneklem,1293,1.0000,0.9238,0.5878
+ayar,A,M2 Bayes 1-S,P4 DusukOrneklem,1293,0.6667,0.8963,0.5063
+ayar,B,M2 Bayes 1-S,P4 DusukOrneklem,1293,1.0000,0.9238,0.6421
+ayar,A,M3 Bayes+gamma kesif,P4 DusukOrneklem,1293,0.6667,0.8963,0.5063
+ayar,B,M3 Bayes+gamma kesif,P4 DusukOrneklem,1293,1.0000,0.9238,0.6421
+ayar,A,M5 D skoru,P4 DusukOrneklem,1293,0.3333,0.8354,0.1152
+ayar,B,M5 D skoru,P4 DusukOrneklem,1293,0.6667,0.7712,0.4545
+ayar,A,M6 P skoru (tam),P4 DusukOrneklem,1293,0.6667,0.8759,0.4303
+ayar,B,M6 P skoru (tam),P4 DusukOrneklem,1293,1.0000,0.9547,0.9152
+ayar,A,M0 Rastgele,P5 DinamikGelisim,1294,0.0000,0.9191,0.0389
+ayar,B,M0 Rastgele,P5 DinamikGelisim,1294,0.3333,0.8567,0.1585
+ayar,A,M1 Naive 1-C/N,P5 DinamikGelisim,1294,0.6667,0.9384,0.2725
+ayar,B,M1 Naive 1-C/N,P5 DinamikGelisim,1294,0.3333,0.8918,0.3842
+ayar,A,M2 Bayes 1-S,P5 DinamikGelisim,1294,0.6667,0.9384,0.2725
+ayar,B,M2 Bayes 1-S,P5 DinamikGelisim,1294,0.3333,0.8918,0.3842
+ayar,A,M3 Bayes+gamma kesif,P5 DinamikGelisim,1294,0.6667,0.9266,0.2335
+ayar,B,M3 Bayes+gamma kesif,P5 DinamikGelisim,1294,0.3333,0.8350,0.3110
+ayar,A,M5 D skoru,P5 DinamikGelisim,1294,0.6667,0.9986,0.8563
+ayar,B,M5 D skoru,P5 DinamikGelisim,1294,0.6667,0.8504,0.3659
+ayar,A,M6 P skoru (tam),P5 DinamikGelisim,1294,0.3333,0.9388,0.1557
+ayar,B,M6 P skoru (tam),P5 DinamikGelisim,1294,1.0000,0.9773,0.9573

@@ -461,6 +461,7 @@ Ana profillerde 1500 konunun 1030'u, EK karma profilde 300 konunun 159'u bir kur
 - **Danışman kararı:** U3 uyumsuzluğu (bölüm 9.5). Çok başarılı konularda Tekrar'ın 10 gün yerine 14–36 günde başlaması kabul mü edilecek, yoksa K3'e ayrı bir koşul mu eklenecek?
 - Oturum sıklığının unutma hızını etkilediği bir veri üreticisiyle F seans ve F aralık karşılaştırmasının tekrarlanması.
 - Güç yasası ile üretilmiş veride çapraz test.
+- Soru havuzu sürüm 1.0 hazırlandı (`docs/soru_havuzu.md`: 14 konu, 350 şablon tabanlı özgün soru, cevaplar bağımsız doğrulandı). Konu bazında sınav ağırlıkları (W_exam, şu an hepsi 1,5) danışmanla belirlenecek.
 - Zaman içinde adım adım simülasyon (P5, adaptasyon gecikmesi).
 - Sıralamadaki katkının R (unutma) ve F (çalışma aralığı) bileşenlerine ayrıştırılması (sınıflandırma için kısmen yapıldı: λ = 0 ve w_f = 0 ayrı ayrı P3'ü kaçırır, bölüm 9.3 ve 9.4). Ölçek etkisinden bağımsız ayrıştırma için eşik yeniden ayarlanarak tekrarlanmalı.
 - Bayes düzeltmesinin etiket etkisinin orta örneklemde (N = 4–29) sınanması.

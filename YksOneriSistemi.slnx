@@ -1,6 +1,7 @@
 <Solution>
   <Folder Name="/src/">
     <Project Path="src/Core/Core.csproj" />
+    <Project Path="src/QuestionBank/QuestionBank.csproj" />
     <Project Path="src/Simulation/Simulation.csproj" />
   </Folder>
   <Folder Name="/tests/">

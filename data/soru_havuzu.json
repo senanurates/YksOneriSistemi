@@ -1,0 +1,6652 @@
+{
+  "Version": "1.0",
+  "Seed": 2026,
+  "Note": "Sorular sablonlardan uretilmis ozgun sorulardir; dogru cevaplar kodla hesaplanir ve tools/soru_dogrula.py ile bagimsiz olarak yeniden dogrulanir. ExamWeight degerleri simdilik varsayilandir (1,5).",
+  "Subjects": [
+    {
+      "Id": 1,
+      "ExamType": "TYT",
+      "Name": "TYT Matematik"
+    },
+    {
+      "Id": 2,
+      "ExamType": "AYT",
+      "Name": "AYT Matematik"
+    },
+    {
+      "Id": 3,
+      "ExamType": "TYT",
+      "Name": "TYT Fizik"
+    }
+  ],
+  "Topics": [
+    {
+      "Id": 1,
+      "SubjectId": 1,
+      "Code": "MAT-USLU",
+      "Name": "Üslü Sayılar",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 2,
+      "SubjectId": 1,
+      "Code": "MAT-EBOB",
+      "Name": "EBOB ve EKOK",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 3,
+      "SubjectId": 1,
+      "Code": "MAT-DENK",
+      "Name": "Birinci Dereceden Denklemler",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 4,
+      "SubjectId": 1,
+      "Code": "MAT-YUZDE",
+      "Name": "Yüzde ve Kâr-Zarar Problemleri",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 5,
+      "SubjectId": 1,
+      "Code": "MAT-OLAS",
+      "Name": "Permütasyon, Kombinasyon ve Olasılık",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 6,
+      "SubjectId": 2,
+      "Code": "MAT-LOG",
+      "Name": "Logaritma",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 7,
+      "SubjectId": 2,
+      "Code": "MAT-TUREV",
+      "Name": "Türev",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 8,
+      "SubjectId": 2,
+      "Code": "MAT-INT",
+      "Name": "İntegral",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 9,
+      "SubjectId": 3,
+      "Code": "FIZ-HAREKET",
+      "Name": "Doğrusal Hareket",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 10,
+      "SubjectId": 3,
+      "Code": "FIZ-NEWTON",
+      "Name": "Newton'un Hareket Yasaları",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 11,
+      "SubjectId": 3,
+      "Code": "FIZ-ENERJI",
+      "Name": "İş, Güç ve Enerji",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 12,
+      "SubjectId": 3,
+      "Code": "FIZ-BASINC",
+      "Name": "Basınç",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 13,
+      "SubjectId": 3,
+      "Code": "FIZ-ELEKTRIK",
+      "Name": "Elektrik Akımı ve Devreler",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    },
+    {
+      "Id": 14,
+      "SubjectId": 3,
+      "Code": "FIZ-ISI",
+      "Name": "Isı ve Sıcaklık",
+      "ExamWeight": 1.5,
+      "IdealIntervalDays": 7
+    }
+  ],
+  "Questions": [
+    {
+      "Id": 1,
+      "TopicId": 1,
+      "Text": "2⁴ · 2⁸ / 2⁹ ifadesi 2 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "21",
+      "OptionE": "23",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "Tabanlar aynı olduğundan çarpımda üsler toplanır, bölümde çıkarılır: 4 + 8 − 9 = 3.",
+      "TemplateId": "MAT-USLU-1",
+      "Parameters": {
+        "t": 2,
+        "a": 4,
+        "b": 8,
+        "c": 9
+      }
+    },
+    {
+      "Id": 2,
+      "TopicId": 1,
+      "Text": "2ˣ⁺⁶ = 128 olduğuna göre x kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "7",
+      "OptionD": "13",
+      "OptionE": "58",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "128 = 2⁷ olduğundan x + 6 = 7, buradan x = 1.",
+      "TemplateId": "MAT-USLU-2",
+      "Parameters": {
+        "t": 2,
+        "p": 6,
+        "q": 7
+      }
+    },
+    {
+      "Id": 3,
+      "TopicId": 1,
+      "Text": "(3⁵)² · 3³ ifadesi 3 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "9",
+      "OptionB": "10",
+      "OptionC": "11",
+      "OptionD": "13",
+      "OptionE": "28",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Üssün üssünde üsler çarpılır: (3⁵)² = 3¹⁰. Çarpımda üsler toplanır: 10 + 3 = 13.",
+      "TemplateId": "MAT-USLU-3",
+      "Parameters": {
+        "t": 3,
+        "m": 5,
+        "n": 2,
+        "k": 3
+      }
+    },
+    {
+      "Id": 4,
+      "TopicId": 1,
+      "Text": "2ˣ + 2ˣ = 32 olduğuna göre x kaçtır?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "7",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Sol taraf 2 · 2ˣ = 2¹ · 2ˣ = 2ˣ⁺¹. 32 = 2⁵ olduğundan x + 1 = 5, x = 4.",
+      "TemplateId": "MAT-USLU-4",
+      "Parameters": {
+        "adet": 2,
+        "q": 5
+      }
+    },
+    {
+      "Id": 5,
+      "TopicId": 1,
+      "Text": "2⁶ · 2⁷ / 2² ifadesi 2 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "1",
+      "OptionB": "8",
+      "OptionC": "9",
+      "OptionD": "10",
+      "OptionE": "11",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Tabanlar aynı olduğundan çarpımda üsler toplanır, bölümde çıkarılır: 6 + 7 − 2 = 11.",
+      "TemplateId": "MAT-USLU-1",
+      "Parameters": {
+        "t": 2,
+        "a": 6,
+        "b": 7,
+        "c": 2
+      }
+    },
+    {
+      "Id": 6,
+      "TopicId": 1,
+      "Text": "3ˣ⁺² = 729 olduğuna göre x kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "6",
+      "OptionE": "8",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "729 = 3⁶ olduğundan x + 2 = 6, buradan x = 4.",
+      "TemplateId": "MAT-USLU-2",
+      "Parameters": {
+        "t": 3,
+        "p": 2,
+        "q": 6
+      }
+    },
+    {
+      "Id": 7,
+      "TopicId": 1,
+      "Text": "(7²)² · 7⁵ ifadesi 7 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "9",
+      "OptionB": "10",
+      "OptionC": "11",
+      "OptionD": "14",
+      "OptionE": "20",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Üssün üssünde üsler çarpılır: (7²)² = 7⁴. Çarpımda üsler toplanır: 4 + 5 = 9.",
+      "TemplateId": "MAT-USLU-3",
+      "Parameters": {
+        "t": 7,
+        "m": 2,
+        "n": 2,
+        "k": 5
+      }
+    },
+    {
+      "Id": 8,
+      "TopicId": 1,
+      "Text": "2ˣ + 2ˣ = 8 olduğuna göre x kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Sol taraf 2 · 2ˣ = 2¹ · 2ˣ = 2ˣ⁺¹. 8 = 2³ olduğundan x + 1 = 3, x = 2.",
+      "TemplateId": "MAT-USLU-4",
+      "Parameters": {
+        "adet": 2,
+        "q": 3
+      }
+    },
+    {
+      "Id": 9,
+      "TopicId": 1,
+      "Text": "2⁶ · 2³ / 2² ifadesi 2 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "7",
+      "OptionE": "16",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "Tabanlar aynı olduğundan çarpımda üsler toplanır, bölümde çıkarılır: 6 + 3 − 2 = 7.",
+      "TemplateId": "MAT-USLU-1",
+      "Parameters": {
+        "t": 2,
+        "a": 6,
+        "b": 3,
+        "c": 2
+      }
+    },
+    {
+      "Id": 10,
+      "TopicId": 1,
+      "Text": "2ˣ⁺⁵ = 256 olduğuna göre x kaçtır?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "8",
+      "OptionD": "13",
+      "OptionE": "123",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "256 = 2⁸ olduğundan x + 5 = 8, buradan x = 3.",
+      "TemplateId": "MAT-USLU-2",
+      "Parameters": {
+        "t": 2,
+        "p": 5,
+        "q": 8
+      }
+    },
+    {
+      "Id": 11,
+      "TopicId": 1,
+      "Text": "(5²)⁴ · 5⁴ ifadesi 5 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "8",
+      "OptionB": "9",
+      "OptionC": "10",
+      "OptionD": "11",
+      "OptionE": "12",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Üssün üssünde üsler çarpılır: (5²)⁴ = 5⁸. Çarpımda üsler toplanır: 8 + 4 = 12.",
+      "TemplateId": "MAT-USLU-3",
+      "Parameters": {
+        "t": 5,
+        "m": 2,
+        "n": 4,
+        "k": 4
+      }
+    },
+    {
+      "Id": 12,
+      "TopicId": 1,
+      "Text": "2ˣ + 2ˣ = 2048 olduğuna göre x kaçtır?",
+      "OptionA": "6",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "9",
+      "OptionE": "10",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Sol taraf 2 · 2ˣ = 2¹ · 2ˣ = 2ˣ⁺¹. 2048 = 2¹¹ olduğundan x + 1 = 11, x = 10.",
+      "TemplateId": "MAT-USLU-4",
+      "Parameters": {
+        "adet": 2,
+        "q": 11
+      }
+    },
+    {
+      "Id": 13,
+      "TopicId": 1,
+      "Text": "5³ · 5³ / 5⁴ ifadesi 5 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "10",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "Tabanlar aynı olduğundan çarpımda üsler toplanır, bölümde çıkarılır: 3 + 3 − 4 = 2.",
+      "TemplateId": "MAT-USLU-1",
+      "Parameters": {
+        "t": 5,
+        "a": 3,
+        "b": 3,
+        "c": 4
+      }
+    },
+    {
+      "Id": 14,
+      "TopicId": 1,
+      "Text": "2ˣ⁺² = 128 olduğuna göre x kaçtır?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "7",
+      "OptionE": "9",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "128 = 2⁷ olduğundan x + 2 = 7, buradan x = 5.",
+      "TemplateId": "MAT-USLU-2",
+      "Parameters": {
+        "t": 2,
+        "p": 2,
+        "q": 7
+      }
+    },
+    {
+      "Id": 15,
+      "TopicId": 1,
+      "Text": "(5⁴)⁴ · 5² ifadesi 5 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "10",
+      "OptionB": "14",
+      "OptionC": "16",
+      "OptionD": "18",
+      "OptionE": "258",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Üssün üssünde üsler çarpılır: (5⁴)⁴ = 5¹⁶. Çarpımda üsler toplanır: 16 + 2 = 18.",
+      "TemplateId": "MAT-USLU-3",
+      "Parameters": {
+        "t": 5,
+        "m": 4,
+        "n": 4,
+        "k": 2
+      }
+    },
+    {
+      "Id": 16,
+      "TopicId": 1,
+      "Text": "2ˣ + 2ˣ = 256 olduğuna göre x kaçtır?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "9",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Sol taraf 2 · 2ˣ = 2¹ · 2ˣ = 2ˣ⁺¹. 256 = 2⁸ olduğundan x + 1 = 8, x = 7.",
+      "TemplateId": "MAT-USLU-4",
+      "Parameters": {
+        "adet": 2,
+        "q": 8
+      }
+    },
+    {
+      "Id": 17,
+      "TopicId": 1,
+      "Text": "3³ · 3⁴ / 3⁶ ifadesi 3 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "1",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "7",
+      "OptionE": "13",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Tabanlar aynı olduğundan çarpımda üsler toplanır, bölümde çıkarılır: 3 + 4 − 6 = 1.",
+      "TemplateId": "MAT-USLU-1",
+      "Parameters": {
+        "t": 3,
+        "a": 3,
+        "b": 4,
+        "c": 6
+      }
+    },
+    {
+      "Id": 18,
+      "TopicId": 1,
+      "Text": "3ˣ⁺⁴ = 243 olduğuna göre x kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "5",
+      "OptionD": "9",
+      "OptionE": "77",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "243 = 3⁵ olduğundan x + 4 = 5, buradan x = 1.",
+      "TemplateId": "MAT-USLU-2",
+      "Parameters": {
+        "t": 3,
+        "p": 4,
+        "q": 5
+      }
+    },
+    {
+      "Id": 19,
+      "TopicId": 1,
+      "Text": "(3⁵)³ · 3⁶ ifadesi 3 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "14",
+      "OptionB": "21",
+      "OptionC": "45",
+      "OptionD": "90",
+      "OptionE": "131",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Üssün üssünde üsler çarpılır: (3⁵)³ = 3¹⁵. Çarpımda üsler toplanır: 15 + 6 = 21.",
+      "TemplateId": "MAT-USLU-3",
+      "Parameters": {
+        "t": 3,
+        "m": 5,
+        "n": 3,
+        "k": 6
+      }
+    },
+    {
+      "Id": 20,
+      "TopicId": 1,
+      "Text": "2ˣ + 2ˣ + 2ˣ + 2ˣ + 2ˣ + 2ˣ + 2ˣ + 2ˣ = 128 olduğuna göre x kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "7",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Sol taraf 8 · 2ˣ = 2³ · 2ˣ = 2ˣ⁺³. 128 = 2⁷ olduğundan x + 3 = 7, x = 4.",
+      "TemplateId": "MAT-USLU-4",
+      "Parameters": {
+        "adet": 8,
+        "q": 7
+      }
+    },
+    {
+      "Id": 21,
+      "TopicId": 1,
+      "Text": "5⁹ · 5⁷ / 5⁷ ifadesi 5 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "9",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Tabanlar aynı olduğundan çarpımda üsler toplanır, bölümde çıkarılır: 9 + 7 − 7 = 9.",
+      "TemplateId": "MAT-USLU-1",
+      "Parameters": {
+        "t": 5,
+        "a": 9,
+        "b": 7,
+        "c": 7
+      }
+    },
+    {
+      "Id": 22,
+      "TopicId": 1,
+      "Text": "3ˣ⁺¹ = 729 olduğuna göre x kaçtır?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "7",
+      "OptionE": "242",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "729 = 3⁶ olduğundan x + 1 = 6, buradan x = 5.",
+      "TemplateId": "MAT-USLU-2",
+      "Parameters": {
+        "t": 3,
+        "p": 1,
+        "q": 6
+      }
+    },
+    {
+      "Id": 23,
+      "TopicId": 1,
+      "Text": "(7³)² · 7² ifadesi 7 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "7",
+      "OptionE": "8",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Üssün üssünde üsler çarpılır: (7³)² = 7⁶. Çarpımda üsler toplanır: 6 + 2 = 8.",
+      "TemplateId": "MAT-USLU-3",
+      "Parameters": {
+        "t": 7,
+        "m": 3,
+        "n": 2,
+        "k": 2
+      }
+    },
+    {
+      "Id": 24,
+      "TopicId": 1,
+      "Text": "2ˣ + 2ˣ + 2ˣ + 2ˣ + 2ˣ + 2ˣ + 2ˣ + 2ˣ = 1024 olduğuna göre x kaçtır?",
+      "OptionA": "2",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "7",
+      "OptionE": "10",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Sol taraf 8 · 2ˣ = 2³ · 2ˣ = 2ˣ⁺³. 1024 = 2¹⁰ olduğundan x + 3 = 10, x = 7.",
+      "TemplateId": "MAT-USLU-4",
+      "Parameters": {
+        "adet": 8,
+        "q": 10
+      }
+    },
+    {
+      "Id": 25,
+      "TopicId": 1,
+      "Text": "5⁵ · 5² / 5⁵ ifadesi 5 sayısının kaçıncı kuvvetidir?",
+      "OptionA": "2",
+      "OptionB": "5",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "12",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Tabanlar aynı olduğundan çarpımda üsler toplanır, bölümde çıkarılır: 5 + 2 − 5 = 2.",
+      "TemplateId": "MAT-USLU-1",
+      "Parameters": {
+        "t": 5,
+        "a": 5,
+        "b": 2,
+        "c": 5
+      }
+    },
+    {
+      "Id": 26,
+      "TopicId": 2,
+      "Text": "18 ile 45 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+      "OptionA": "7",
+      "OptionB": "8",
+      "OptionC": "9",
+      "OptionD": "18",
+      "OptionE": "90",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "18 = 9 · 2 ve 45 = 9 · 5. 2 ile 5 aralarında asal olduğundan EBOB = 9.",
+      "TemplateId": "MAT-EBOB-1",
+      "Parameters": {
+        "a": 18,
+        "b": 45
+      }
+    },
+    {
+      "Id": 27,
+      "TopicId": 2,
+      "Text": "45 ile 63 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+      "OptionA": "9",
+      "OptionB": "108",
+      "OptionC": "157",
+      "OptionD": "315",
+      "OptionE": "2835",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "EBOB(45, 63) = 9 ve EKOK = 45 · 63 / 9 = 315.",
+      "TemplateId": "MAT-EBOB-2",
+      "Parameters": {
+        "a": 45,
+        "b": 63
+      }
+    },
+    {
+      "Id": 28,
+      "TopicId": 2,
+      "Text": "Kenar uzunlukları 99 cm ve 22 cm olan dikdörtgen biçimindeki bir karton, hiç parça artmayacak şekilde eş karelere bölünecektir. En az kaç kare elde edilir?",
+      "OptionA": "11",
+      "OptionB": "12",
+      "OptionC": "14",
+      "OptionD": "16",
+      "OptionE": "18",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Karenin kenarı en büyük olmalı: EBOB(99, 22) = 11 cm. Kare sayısı (99 / 11) · (22 / 11) = 9 · 2 = 18.",
+      "TemplateId": "MAT-EBOB-3",
+      "Parameters": {
+        "a": 99,
+        "b": 22
+      }
+    },
+    {
+      "Id": 29,
+      "TopicId": 2,
+      "Text": "4 ile de 10 ile de bölündüğünde 2 kalanını veren en küçük üç basamaklı doğal sayı kaçtır?",
+      "OptionA": "100",
+      "OptionB": "102",
+      "OptionC": "104",
+      "OptionD": "112",
+      "OptionE": "122",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Sayı, EKOK(4, 10) = 20 sayısının bir katının 2 fazlasıdır. 20k + 2 ≥ 100 koşulunu sağlayan en küçük değer 102.",
+      "TemplateId": "MAT-EBOB-4",
+      "Parameters": {
+        "a": 4,
+        "b": 10,
+        "kalan": 2
+      }
+    },
+    {
+      "Id": 30,
+      "TopicId": 2,
+      "Text": "35 ile 42 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "14",
+      "OptionE": "210",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "35 = 7 · 5 ve 42 = 7 · 6. 5 ile 6 aralarında asal olduğundan EBOB = 7.",
+      "TemplateId": "MAT-EBOB-1",
+      "Parameters": {
+        "a": 35,
+        "b": 42
+      }
+    },
+    {
+      "Id": 31,
+      "TopicId": 2,
+      "Text": "55 ile 33 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+      "OptionA": "11",
+      "OptionB": "82",
+      "OptionC": "165",
+      "OptionD": "185",
+      "OptionE": "1815",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "EBOB(55, 33) = 11 ve EKOK = 55 · 33 / 11 = 165.",
+      "TemplateId": "MAT-EBOB-2",
+      "Parameters": {
+        "a": 55,
+        "b": 33
+      }
+    },
+    {
+      "Id": 32,
+      "TopicId": 2,
+      "Text": "Kenar uzunlukları 15 cm ve 25 cm olan dikdörtgen biçimindeki bir karton, hiç parça artmayacak şekilde eş karelere bölünecektir. En az kaç kare elde edilir?",
+      "OptionA": "8",
+      "OptionB": "15",
+      "OptionC": "16",
+      "OptionD": "17",
+      "OptionE": "75",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Karenin kenarı en büyük olmalı: EBOB(15, 25) = 5 cm. Kare sayısı (15 / 5) · (25 / 5) = 3 · 5 = 15.",
+      "TemplateId": "MAT-EBOB-3",
+      "Parameters": {
+        "a": 15,
+        "b": 25
+      }
+    },
+    {
+      "Id": 33,
+      "TopicId": 2,
+      "Text": "4 ile de 9 ile de bölündüğünde 3 kalanını veren en küçük üç basamaklı doğal sayı kaçtır?",
+      "OptionA": "39",
+      "OptionB": "91",
+      "OptionC": "101",
+      "OptionD": "108",
+      "OptionE": "111",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Sayı, EKOK(4, 9) = 36 sayısının bir katının 3 fazlasıdır. 36k + 3 ≥ 100 koşulunu sağlayan en küçük değer 111.",
+      "TemplateId": "MAT-EBOB-4",
+      "Parameters": {
+        "a": 4,
+        "b": 9,
+        "kalan": 3
+      }
+    },
+    {
+      "Id": 34,
+      "TopicId": 2,
+      "Text": "21 ile 6 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+      "OptionA": "3",
+      "OptionB": "6",
+      "OptionC": "14",
+      "OptionD": "15",
+      "OptionE": "42",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "21 = 3 · 7 ve 6 = 3 · 2. 7 ile 2 aralarında asal olduğundan EBOB = 3.",
+      "TemplateId": "MAT-EBOB-1",
+      "Parameters": {
+        "a": 21,
+        "b": 6
+      }
+    },
+    {
+      "Id": 35,
+      "TopicId": 2,
+      "Text": "28 ile 24 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+      "OptionA": "4",
+      "OptionB": "52",
+      "OptionC": "84",
+      "OptionD": "168",
+      "OptionE": "672",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "EBOB(28, 24) = 4 ve EKOK = 28 · 24 / 4 = 168.",
+      "TemplateId": "MAT-EBOB-2",
+      "Parameters": {
+        "a": 28,
+        "b": 24
+      }
+    },
+    {
+      "Id": 36,
+      "TopicId": 2,
+      "Text": "Kenar uzunlukları 45 cm ve 81 cm olan dikdörtgen biçimindeki bir karton, hiç parça artmayacak şekilde eş karelere bölünecektir. En az kaç kare elde edilir?",
+      "OptionA": "14",
+      "OptionB": "45",
+      "OptionC": "50",
+      "OptionD": "55",
+      "OptionE": "405",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Karenin kenarı en büyük olmalı: EBOB(45, 81) = 9 cm. Kare sayısı (45 / 9) · (81 / 9) = 5 · 9 = 45.",
+      "TemplateId": "MAT-EBOB-3",
+      "Parameters": {
+        "a": 45,
+        "b": 81
+      }
+    },
+    {
+      "Id": 37,
+      "TopicId": 2,
+      "Text": "7 ile de 5 ile de bölündüğünde 1 kalanını veren en küçük üç basamaklı doğal sayı kaçtır?",
+      "OptionA": "106",
+      "OptionB": "107",
+      "OptionC": "116",
+      "OptionD": "126",
+      "OptionE": "141",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "Sayı, EKOK(7, 5) = 35 sayısının bir katının 1 fazlasıdır. 35k + 1 ≥ 100 koşulunu sağlayan en küçük değer 106.",
+      "TemplateId": "MAT-EBOB-4",
+      "Parameters": {
+        "a": 7,
+        "b": 5,
+        "kalan": 1
+      }
+    },
+    {
+      "Id": 38,
+      "TopicId": 2,
+      "Text": "21 ile 9 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "6",
+      "OptionE": "63",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "21 = 3 · 7 ve 9 = 3 · 3. 7 ile 3 aralarında asal olduğundan EBOB = 3.",
+      "TemplateId": "MAT-EBOB-1",
+      "Parameters": {
+        "a": 21,
+        "b": 9
+      }
+    },
+    {
+      "Id": 39,
+      "TopicId": 2,
+      "Text": "30 ile 80 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+      "OptionA": "10",
+      "OptionB": "110",
+      "OptionC": "120",
+      "OptionD": "240",
+      "OptionE": "2400",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "EBOB(30, 80) = 10 ve EKOK = 30 · 80 / 10 = 240.",
+      "TemplateId": "MAT-EBOB-2",
+      "Parameters": {
+        "a": 30,
+        "b": 80
+      }
+    },
+    {
+      "Id": 40,
+      "TopicId": 2,
+      "Text": "Kenar uzunlukları 63 cm ve 72 cm olan dikdörtgen biçimindeki bir karton, hiç parça artmayacak şekilde eş karelere bölünecektir. En az kaç kare elde edilir?",
+      "OptionA": "9",
+      "OptionB": "15",
+      "OptionC": "30",
+      "OptionD": "51",
+      "OptionE": "56",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Karenin kenarı en büyük olmalı: EBOB(63, 72) = 9 cm. Kare sayısı (63 / 9) · (72 / 9) = 7 · 8 = 56.",
+      "TemplateId": "MAT-EBOB-3",
+      "Parameters": {
+        "a": 63,
+        "b": 72
+      }
+    },
+    {
+      "Id": 41,
+      "TopicId": 2,
+      "Text": "5 ile de 3 ile de bölündüğünde 2 kalanını veren en küçük üç basamaklı doğal sayı kaçtır?",
+      "OptionA": "17",
+      "OptionB": "87",
+      "OptionC": "97",
+      "OptionD": "105",
+      "OptionE": "107",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Sayı, EKOK(5, 3) = 15 sayısının bir katının 2 fazlasıdır. 15k + 2 ≥ 100 koşulunu sağlayan en küçük değer 107.",
+      "TemplateId": "MAT-EBOB-4",
+      "Parameters": {
+        "a": 5,
+        "b": 3,
+        "kalan": 2
+      }
+    },
+    {
+      "Id": 42,
+      "TopicId": 2,
+      "Text": "56 ile 24 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "168",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "56 = 8 · 7 ve 24 = 8 · 3. 7 ile 3 aralarında asal olduğundan EBOB = 8.",
+      "TemplateId": "MAT-EBOB-1",
+      "Parameters": {
+        "a": 56,
+        "b": 24
+      }
+    },
+    {
+      "Id": 43,
+      "TopicId": 2,
+      "Text": "48 ile 84 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+      "OptionA": "336",
+      "OptionB": "386",
+      "OptionC": "436",
+      "OptionD": "486",
+      "OptionE": "4032",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "EBOB(48, 84) = 12 ve EKOK = 48 · 84 / 12 = 336.",
+      "TemplateId": "MAT-EBOB-2",
+      "Parameters": {
+        "a": 48,
+        "b": 84
+      }
+    },
+    {
+      "Id": 44,
+      "TopicId": 2,
+      "Text": "Kenar uzunlukları 18 cm ve 48 cm olan dikdörtgen biçimindeki bir karton, hiç parça artmayacak şekilde eş karelere bölünecektir. En az kaç kare elde edilir?",
+      "OptionA": "6",
+      "OptionB": "11",
+      "OptionC": "24",
+      "OptionD": "26",
+      "OptionE": "144",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Karenin kenarı en büyük olmalı: EBOB(18, 48) = 6 cm. Kare sayısı (18 / 6) · (48 / 6) = 3 · 8 = 24.",
+      "TemplateId": "MAT-EBOB-3",
+      "Parameters": {
+        "a": 18,
+        "b": 48
+      }
+    },
+    {
+      "Id": 45,
+      "TopicId": 2,
+      "Text": "3 ile de 8 ile de bölündüğünde 1 kalanını veren en küçük üç basamaklı doğal sayı kaçtır?",
+      "OptionA": "120",
+      "OptionB": "121",
+      "OptionC": "122",
+      "OptionD": "141",
+      "OptionE": "145",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Sayı, EKOK(3, 8) = 24 sayısının bir katının 1 fazlasıdır. 24k + 1 ≥ 100 koşulunu sağlayan en küçük değer 121.",
+      "TemplateId": "MAT-EBOB-4",
+      "Parameters": {
+        "a": 3,
+        "b": 8,
+        "kalan": 1
+      }
+    },
+    {
+      "Id": 46,
+      "TopicId": 2,
+      "Text": "72 ile 16 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "144",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "72 = 8 · 9 ve 16 = 8 · 2. 9 ile 2 aralarında asal olduğundan EBOB = 8.",
+      "TemplateId": "MAT-EBOB-1",
+      "Parameters": {
+        "a": 72,
+        "b": 16
+      }
+    },
+    {
+      "Id": 47,
+      "TopicId": 2,
+      "Text": "6 ile 14 sayılarının en küçük ortak katı (EKOK) kaçtır?",
+      "OptionA": "2",
+      "OptionB": "42",
+      "OptionC": "47",
+      "OptionD": "52",
+      "OptionE": "84",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "EBOB(6, 14) = 2 ve EKOK = 6 · 14 / 2 = 42.",
+      "TemplateId": "MAT-EBOB-2",
+      "Parameters": {
+        "a": 6,
+        "b": 14
+      }
+    },
+    {
+      "Id": 48,
+      "TopicId": 2,
+      "Text": "Kenar uzunlukları 60 cm ve 36 cm olan dikdörtgen biçimindeki bir karton, hiç parça artmayacak şekilde eş karelere bölünecektir. En az kaç kare elde edilir?",
+      "OptionA": "15",
+      "OptionB": "16",
+      "OptionC": "17",
+      "OptionD": "19",
+      "OptionE": "180",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Karenin kenarı en büyük olmalı: EBOB(60, 36) = 12 cm. Kare sayısı (60 / 12) · (36 / 12) = 5 · 3 = 15.",
+      "TemplateId": "MAT-EBOB-3",
+      "Parameters": {
+        "a": 60,
+        "b": 36
+      }
+    },
+    {
+      "Id": 49,
+      "TopicId": 2,
+      "Text": "12 ile de 8 ile de bölündüğünde 4 kalanını veren en küçük üç basamaklı doğal sayı kaçtır?",
+      "OptionA": "28",
+      "OptionB": "80",
+      "OptionC": "90",
+      "OptionD": "96",
+      "OptionE": "100",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Sayı, EKOK(12, 8) = 24 sayısının bir katının 4 fazlasıdır. 24k + 4 ≥ 100 koşulunu sağlayan en küçük değer 100.",
+      "TemplateId": "MAT-EBOB-4",
+      "Parameters": {
+        "a": 12,
+        "b": 8,
+        "kalan": 4
+      }
+    },
+    {
+      "Id": 50,
+      "TopicId": 2,
+      "Text": "16 ile 14 sayılarının en büyük ortak böleni (EBOB) kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "56",
+      "OptionE": "112",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "16 = 2 · 8 ve 14 = 2 · 7. 8 ile 7 aralarında asal olduğundan EBOB = 2.",
+      "TemplateId": "MAT-EBOB-1",
+      "Parameters": {
+        "a": 16,
+        "b": 14
+      }
+    },
+    {
+      "Id": 51,
+      "TopicId": 3,
+      "Text": "7x + 14 = 77 olduğuna göre x kaçtır?",
+      "OptionA": "7",
+      "OptionB": "8",
+      "OptionC": "9",
+      "OptionD": "11",
+      "OptionE": "13",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "7x = 77 − 14 = 63, buradan x = 9.",
+      "TemplateId": "MAT-DENK-1",
+      "Parameters": {
+        "a": 7,
+        "b": 14,
+        "c": 77
+      }
+    },
+    {
+      "Id": 52,
+      "TopicId": 3,
+      "Text": "6(x − 1) + 3 = 2x + 21 denklemini sağlayan x değeri kaçtır?",
+      "OptionA": "19/4",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "15/2",
+      "OptionE": "8",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Parantez açılır: 6x − 6 + 3 = 2x + 21. x'li terimler bir tarafa: 4x = 24, x = 6.",
+      "TemplateId": "MAT-DENK-2",
+      "Parameters": {
+        "a": 6,
+        "b": 1,
+        "k": 3,
+        "d": 2,
+        "e": 21
+      }
+    },
+    {
+      "Id": 53,
+      "TopicId": 3,
+      "Text": "x/3 + x/5 = 8 olduğuna göre x kaçtır?",
+      "OptionA": "11",
+      "OptionB": "13",
+      "OptionC": "15",
+      "OptionD": "32",
+      "OptionE": "64",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Paydalar EKOK(3, 5) = 15 ile eşitlenir: x · (5 + 3) / 15 = 8, buradan x = 15.",
+      "TemplateId": "MAT-DENK-3",
+      "Parameters": {
+        "a": 3,
+        "b": 5,
+        "c": 8
+      }
+    },
+    {
+      "Id": 54,
+      "TopicId": 3,
+      "Text": "Ali'nin yaşı, kardeşinin yaşının 2 katıdır. 6 yıl sonra ikisinin yaşları toplamı 57 olacaktır. Ali'nin bugünkü yaşı kaçtır?",
+      "OptionA": "15",
+      "OptionB": "20",
+      "OptionC": "25",
+      "OptionD": "30",
+      "OptionE": "36",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Kardeşin yaşı y olsun. 6 yıl sonra toplam (2y + 6) + (y + 6) = 57, 3y = 45, y = 15. Ali 2 · 15 = 30 yaşındadır.",
+      "TemplateId": "MAT-DENK-4",
+      "Parameters": {
+        "k": 2,
+        "n": 6,
+        "toplam": 57
+      }
+    },
+    {
+      "Id": 55,
+      "TopicId": 3,
+      "Text": "2x + 20 = 34 olduğuna göre x kaçtır?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "7",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "2x = 34 − 20 = 14, buradan x = 7.",
+      "TemplateId": "MAT-DENK-1",
+      "Parameters": {
+        "a": 2,
+        "b": 20,
+        "c": 34
+      }
+    },
+    {
+      "Id": 56,
+      "TopicId": 3,
+      "Text": "2(x − 1) + 1 = x + 6 denklemini sağlayan x değeri kaçtır?",
+      "OptionA": "6",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "9",
+      "OptionE": "10",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Parantez açılır: 2x − 2 + 1 = x + 6. x'li terimler bir tarafa: 1x = 7, x = 7.",
+      "TemplateId": "MAT-DENK-2",
+      "Parameters": {
+        "a": 2,
+        "b": 1,
+        "k": 1,
+        "d": 1,
+        "e": 6
+      }
+    },
+    {
+      "Id": 57,
+      "TopicId": 3,
+      "Text": "x/4 + x/5 = 27 olduğuna göre x kaçtır?",
+      "OptionA": "50",
+      "OptionB": "55",
+      "OptionC": "60",
+      "OptionD": "243/2",
+      "OptionE": "243",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Paydalar EKOK(4, 5) = 20 ile eşitlenir: x · (5 + 4) / 20 = 27, buradan x = 60.",
+      "TemplateId": "MAT-DENK-3",
+      "Parameters": {
+        "a": 4,
+        "b": 5,
+        "c": 27
+      }
+    },
+    {
+      "Id": 58,
+      "TopicId": 3,
+      "Text": "Ali'nin yaşı, kardeşinin yaşının 4 katıdır. 2 yıl sonra ikisinin yaşları toplamı 59 olacaktır. Ali'nin bugünkü yaşı kaçtır?",
+      "OptionA": "11",
+      "OptionB": "34",
+      "OptionC": "39",
+      "OptionD": "44",
+      "OptionE": "46",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Kardeşin yaşı y olsun. 2 yıl sonra toplam (4y + 2) + (y + 2) = 59, 5y = 55, y = 11. Ali 4 · 11 = 44 yaşındadır.",
+      "TemplateId": "MAT-DENK-4",
+      "Parameters": {
+        "k": 4,
+        "n": 2,
+        "toplam": 59
+      }
+    },
+    {
+      "Id": 59,
+      "TopicId": 3,
+      "Text": "4x + 14 = 38 olduğuna göre x kaçtır?",
+      "OptionA": "6",
+      "OptionB": "19/2",
+      "OptionC": "13",
+      "OptionD": "20",
+      "OptionE": "24",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "4x = 38 − 14 = 24, buradan x = 6.",
+      "TemplateId": "MAT-DENK-1",
+      "Parameters": {
+        "a": 4,
+        "b": 14,
+        "c": 38
+      }
+    },
+    {
+      "Id": 60,
+      "TopicId": 3,
+      "Text": "4(x − 3) + 2 = 5x − 12 denklemini sağlayan x değeri kaçtır?",
+      "OptionA": "-2",
+      "OptionB": "-1",
+      "OptionC": "0",
+      "OptionD": "1",
+      "OptionE": "2",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Parantez açılır: 4x − 12 + 2 = 5x − 12. x'li terimler bir tarafa: -1x = -2, x = 2.",
+      "TemplateId": "MAT-DENK-2",
+      "Parameters": {
+        "a": 4,
+        "b": 3,
+        "k": 2,
+        "d": 5,
+        "e": -12
+      }
+    },
+    {
+      "Id": 61,
+      "TopicId": 3,
+      "Text": "x/6 + x/5 = 33 olduğuna göre x kaçtır?",
+      "OptionA": "80",
+      "OptionB": "90",
+      "OptionC": "363/2",
+      "OptionD": "363",
+      "OptionE": "990",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Paydalar EKOK(6, 5) = 30 ile eşitlenir: x · (5 + 6) / 30 = 33, buradan x = 90.",
+      "TemplateId": "MAT-DENK-3",
+      "Parameters": {
+        "a": 6,
+        "b": 5,
+        "c": 33
+      }
+    },
+    {
+      "Id": 62,
+      "TopicId": 3,
+      "Text": "Ali'nin yaşı, kardeşinin yaşının 2 katıdır. 8 yıl sonra ikisinin yaşları toplamı 37 olacaktır. Ali'nin bugünkü yaşı kaçtır?",
+      "OptionA": "7",
+      "OptionB": "12",
+      "OptionC": "14",
+      "OptionD": "58/3",
+      "OptionE": "22",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Kardeşin yaşı y olsun. 8 yıl sonra toplam (2y + 8) + (y + 8) = 37, 3y = 21, y = 7. Ali 2 · 7 = 14 yaşındadır.",
+      "TemplateId": "MAT-DENK-4",
+      "Parameters": {
+        "k": 2,
+        "n": 8,
+        "toplam": 37
+      }
+    },
+    {
+      "Id": 63,
+      "TopicId": 3,
+      "Text": "3x + 9 = 45 olduğuna göre x kaçtır?",
+      "OptionA": "9",
+      "OptionB": "10",
+      "OptionC": "11",
+      "OptionD": "12",
+      "OptionE": "18",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "3x = 45 − 9 = 36, buradan x = 12.",
+      "TemplateId": "MAT-DENK-1",
+      "Parameters": {
+        "a": 3,
+        "b": 9,
+        "c": 45
+      }
+    },
+    {
+      "Id": 64,
+      "TopicId": 3,
+      "Text": "6(x − 5) + 7 = 5x − 13 denklemini sağlayan x değeri kaçtır?",
+      "OptionA": "-15",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "9",
+      "OptionE": "10",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Parantez açılır: 6x − 30 + 7 = 5x − 13. x'li terimler bir tarafa: 1x = 10, x = 10.",
+      "TemplateId": "MAT-DENK-2",
+      "Parameters": {
+        "a": 6,
+        "b": 5,
+        "k": 7,
+        "d": 5,
+        "e": -13
+      }
+    },
+    {
+      "Id": 65,
+      "TopicId": 3,
+      "Text": "x/3 + x/6 = 12 olduğuna göre x kaçtır?",
+      "OptionA": "24",
+      "OptionB": "26",
+      "OptionC": "54",
+      "OptionD": "72",
+      "OptionE": "108",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Paydalar EKOK(3, 6) = 6 ile eşitlenir: x · (2 + 1) / 6 = 12, buradan x = 24.",
+      "TemplateId": "MAT-DENK-3",
+      "Parameters": {
+        "a": 3,
+        "b": 6,
+        "c": 12
+      }
+    },
+    {
+      "Id": 66,
+      "TopicId": 3,
+      "Text": "Ali'nin yaşı, kardeşinin yaşının 3 katıdır. 10 yıl sonra ikisinin yaşları toplamı 44 olacaktır. Ali'nin bugünkü yaşı kaçtır?",
+      "OptionA": "18",
+      "OptionB": "20",
+      "OptionC": "51/2",
+      "OptionD": "28",
+      "OptionE": "33",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "Kardeşin yaşı y olsun. 10 yıl sonra toplam (3y + 10) + (y + 10) = 44, 4y = 24, y = 6. Ali 3 · 6 = 18 yaşındadır.",
+      "TemplateId": "MAT-DENK-4",
+      "Parameters": {
+        "k": 3,
+        "n": 10,
+        "toplam": 44
+      }
+    },
+    {
+      "Id": 67,
+      "TopicId": 3,
+      "Text": "4x + 19 = 71 olduğuna göre x kaçtır?",
+      "OptionA": "9",
+      "OptionB": "11",
+      "OptionC": "13",
+      "OptionD": "71/4",
+      "OptionE": "45/2",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "4x = 71 − 19 = 52, buradan x = 13.",
+      "TemplateId": "MAT-DENK-1",
+      "Parameters": {
+        "a": 4,
+        "b": 19,
+        "c": 71
+      }
+    },
+    {
+      "Id": 68,
+      "TopicId": 3,
+      "Text": "6(x − 1) + 1 = 3x − 2 denklemini sağlayan x değeri kaçtır?",
+      "OptionA": "-2",
+      "OptionB": "-1",
+      "OptionC": "-2/3",
+      "OptionD": "0",
+      "OptionE": "1",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Parantez açılır: 6x − 6 + 1 = 3x − 2. x'li terimler bir tarafa: 3x = 3, x = 1.",
+      "TemplateId": "MAT-DENK-2",
+      "Parameters": {
+        "a": 6,
+        "b": 1,
+        "k": 1,
+        "d": 3,
+        "e": -2
+      }
+    },
+    {
+      "Id": 69,
+      "TopicId": 3,
+      "Text": "x/6 + x/3 = 6 olduğuna göre x kaçtır?",
+      "OptionA": "4",
+      "OptionB": "10",
+      "OptionC": "11",
+      "OptionD": "12",
+      "OptionE": "54",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Paydalar EKOK(6, 3) = 6 ile eşitlenir: x · (1 + 2) / 6 = 6, buradan x = 12.",
+      "TemplateId": "MAT-DENK-3",
+      "Parameters": {
+        "a": 6,
+        "b": 3,
+        "c": 6
+      }
+    },
+    {
+      "Id": 70,
+      "TopicId": 3,
+      "Text": "Ali'nin yaşı, kardeşinin yaşının 3 katıdır. 8 yıl sonra ikisinin yaşları toplamı 56 olacaktır. Ali'nin bugünkü yaşı kaçtır?",
+      "OptionA": "10",
+      "OptionB": "30",
+      "OptionC": "36",
+      "OptionD": "38",
+      "OptionE": "42",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Kardeşin yaşı y olsun. 8 yıl sonra toplam (3y + 8) + (y + 8) = 56, 4y = 40, y = 10. Ali 3 · 10 = 30 yaşındadır.",
+      "TemplateId": "MAT-DENK-4",
+      "Parameters": {
+        "k": 3,
+        "n": 8,
+        "toplam": 56
+      }
+    },
+    {
+      "Id": 71,
+      "TopicId": 3,
+      "Text": "2x + 12 = 36 olduğuna göre x kaçtır?",
+      "OptionA": "9",
+      "OptionB": "10",
+      "OptionC": "11",
+      "OptionD": "12",
+      "OptionE": "24",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "2x = 36 − 12 = 24, buradan x = 12.",
+      "TemplateId": "MAT-DENK-1",
+      "Parameters": {
+        "a": 2,
+        "b": 12,
+        "c": 36
+      }
+    },
+    {
+      "Id": 72,
+      "TopicId": 3,
+      "Text": "3(x − 2) + 7 = 5x − 9 denklemini sağlayan x değeri kaçtır?",
+      "OptionA": "-2",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Parantez açılır: 3x − 6 + 7 = 5x − 9. x'li terimler bir tarafa: -2x = -10, x = 5.",
+      "TemplateId": "MAT-DENK-2",
+      "Parameters": {
+        "a": 3,
+        "b": 2,
+        "k": 7,
+        "d": 5,
+        "e": -9
+      }
+    },
+    {
+      "Id": 73,
+      "TopicId": 3,
+      "Text": "x/6 + x/3 = 9 olduğuna göre x kaçtır?",
+      "OptionA": "6",
+      "OptionB": "18",
+      "OptionC": "81/2",
+      "OptionD": "54",
+      "OptionE": "81",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Paydalar EKOK(6, 3) = 6 ile eşitlenir: x · (1 + 2) / 6 = 9, buradan x = 18.",
+      "TemplateId": "MAT-DENK-3",
+      "Parameters": {
+        "a": 6,
+        "b": 3,
+        "c": 9
+      }
+    },
+    {
+      "Id": 74,
+      "TopicId": 3,
+      "Text": "Ali'nin yaşı, kardeşinin yaşının 4 katıdır. 10 yıl sonra ikisinin yaşları toplamı 85 olacaktır. Ali'nin bugünkü yaşı kaçtır?",
+      "OptionA": "13",
+      "OptionB": "47",
+      "OptionC": "52",
+      "OptionD": "60",
+      "OptionE": "62",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Kardeşin yaşı y olsun. 10 yıl sonra toplam (4y + 10) + (y + 10) = 85, 5y = 65, y = 13. Ali 4 · 13 = 52 yaşındadır.",
+      "TemplateId": "MAT-DENK-4",
+      "Parameters": {
+        "k": 4,
+        "n": 10,
+        "toplam": 85
+      }
+    },
+    {
+      "Id": 75,
+      "TopicId": 3,
+      "Text": "4x + 8 = 52 olduğuna göre x kaçtır?",
+      "OptionA": "11",
+      "OptionB": "13",
+      "OptionC": "15",
+      "OptionD": "19",
+      "OptionE": "44",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "4x = 52 − 8 = 44, buradan x = 11.",
+      "TemplateId": "MAT-DENK-1",
+      "Parameters": {
+        "a": 4,
+        "b": 8,
+        "c": 52
+      }
+    },
+    {
+      "Id": 76,
+      "TopicId": 4,
+      "Text": "380 sayısının %5 kadarı kaçtır?",
+      "OptionA": "15",
+      "OptionB": "17",
+      "OptionC": "19",
+      "OptionD": "361",
+      "OptionE": "399",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "380 · 5 / 100 = 19.",
+      "TemplateId": "MAT-YUZDE-1",
+      "Parameters": {
+        "a": 380,
+        "p": 5
+      }
+    },
+    {
+      "Id": 77,
+      "TopicId": 4,
+      "Text": "Maliyeti 320 TL olan bir ürün %35 kârla satılıyor. Ürünün satış fiyatı kaç TL'dir?",
+      "OptionA": "112",
+      "OptionB": "208",
+      "OptionC": "355",
+      "OptionD": "432",
+      "OptionE": "544",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Kâr 320 · 35 / 100 = 112 TL, satış fiyatı 320 + 112 = 432 TL.",
+      "TemplateId": "MAT-YUZDE-2",
+      "Parameters": {
+        "m": 320,
+        "p": 35
+      }
+    },
+    {
+      "Id": 78,
+      "TopicId": 4,
+      "Text": "Bir ürünün fiyatına önce %20 zam, ardından yeni fiyat üzerinden %20 indirim yapılıyor. Ürünün son fiyatı, ilk fiyatının yüzde kaçıdır?",
+      "OptionA": "66",
+      "OptionB": "76",
+      "OptionC": "80",
+      "OptionD": "86",
+      "OptionE": "96",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "İlk fiyat 100 olsun. Zamla 120, indirimle 120 · 80 / 100 = 96. Son fiyat / ilk fiyat = 96 / 100, yani yüzde 96.",
+      "TemplateId": "MAT-YUZDE-3",
+      "Parameters": {
+        "p": 20,
+        "q": 20
+      }
+    },
+    {
+      "Id": 79,
+      "TopicId": 4,
+      "Text": "Bir ürün %35 kârla 1053 TL'ye satılmıştır. Bu ürünün maliyeti kaç TL'dir?",
+      "OptionA": "684,45",
+      "OptionB": "780",
+      "OptionC": "880",
+      "OptionD": "980",
+      "OptionE": "1018",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Maliyet M ise M · 135 / 100 = 1053. Buradan M = 1053 · 100 / 135 = 780 TL. (Satış fiyatından %35 düşmek yanlıştır, kâr maliyet üzerinden hesaplanır.)",
+      "TemplateId": "MAT-YUZDE-4",
+      "Parameters": {
+        "s": 1053,
+        "p": 35
+      }
+    },
+    {
+      "Id": 80,
+      "TopicId": 4,
+      "Text": "680 sayısının %15 kadarı kaçtır?",
+      "OptionA": "102",
+      "OptionB": "117",
+      "OptionC": "578",
+      "OptionD": "782",
+      "OptionE": "1020",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "680 · 15 / 100 = 102.",
+      "TemplateId": "MAT-YUZDE-1",
+      "Parameters": {
+        "a": 680,
+        "p": 15
+      }
+    },
+    {
+      "Id": 81,
+      "TopicId": 4,
+      "Text": "Maliyeti 1540 TL olan bir ürün %55 kârla satılıyor. Ürünün satış fiyatı kaç TL'dir?",
+      "OptionA": "2387",
+      "OptionB": "2587",
+      "OptionC": "2787",
+      "OptionD": "2987",
+      "OptionE": "3234",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Kâr 1540 · 55 / 100 = 847 TL, satış fiyatı 1540 + 847 = 2387 TL.",
+      "TemplateId": "MAT-YUZDE-2",
+      "Parameters": {
+        "m": 1540,
+        "p": 55
+      }
+    },
+    {
+      "Id": 82,
+      "TopicId": 4,
+      "Text": "Bir ürünün fiyatına önce %50 zam, ardından yeni fiyat üzerinden %40 indirim yapılıyor. Ürünün son fiyatı, ilk fiyatının yüzde kaçıdır?",
+      "OptionA": "70",
+      "OptionB": "90",
+      "OptionC": "100",
+      "OptionD": "110",
+      "OptionE": "120",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "İlk fiyat 100 olsun. Zamla 150, indirimle 150 · 60 / 100 = 90. Son fiyat / ilk fiyat = 90 / 100, yani yüzde 90.",
+      "TemplateId": "MAT-YUZDE-3",
+      "Parameters": {
+        "p": 50,
+        "q": 40
+      }
+    },
+    {
+      "Id": 83,
+      "TopicId": 4,
+      "Text": "Bir ürün %25 kârla 2225 TL'ye satılmıştır. Bu ürünün maliyeti kaç TL'dir?",
+      "OptionA": "556,25",
+      "OptionB": "1380",
+      "OptionC": "1580",
+      "OptionD": "1668,75",
+      "OptionE": "1780",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Maliyet M ise M · 125 / 100 = 2225. Buradan M = 2225 · 100 / 125 = 1780 TL. (Satış fiyatından %25 düşmek yanlıştır, kâr maliyet üzerinden hesaplanır.)",
+      "TemplateId": "MAT-YUZDE-4",
+      "Parameters": {
+        "s": 2225,
+        "p": 25
+      }
+    },
+    {
+      "Id": 84,
+      "TopicId": 4,
+      "Text": "200 sayısının %15 kadarı kaçtır?",
+      "OptionA": "15",
+      "OptionB": "20",
+      "OptionC": "25",
+      "OptionD": "30",
+      "OptionE": "170",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "200 · 15 / 100 = 30.",
+      "TemplateId": "MAT-YUZDE-1",
+      "Parameters": {
+        "a": 200,
+        "p": 15
+      }
+    },
+    {
+      "Id": 85,
+      "TopicId": 4,
+      "Text": "Maliyeti 1640 TL olan bir ürün %45 kârla satılıyor. Ürünün satış fiyatı kaç TL'dir?",
+      "OptionA": "738",
+      "OptionB": "902",
+      "OptionC": "2378",
+      "OptionD": "2578",
+      "OptionE": "3116",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Kâr 1640 · 45 / 100 = 738 TL, satış fiyatı 1640 + 738 = 2378 TL.",
+      "TemplateId": "MAT-YUZDE-2",
+      "Parameters": {
+        "m": 1640,
+        "p": 45
+      }
+    },
+    {
+      "Id": 86,
+      "TopicId": 4,
+      "Text": "Bir ürünün fiyatına önce %10 zam, ardından yeni fiyat üzerinden %50 indirim yapılıyor. Ürünün son fiyatı, ilk fiyatının yüzde kaçıdır?",
+      "OptionA": "40",
+      "OptionB": "45",
+      "OptionC": "50",
+      "OptionD": "55",
+      "OptionE": "60",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "İlk fiyat 100 olsun. Zamla 110, indirimle 110 · 50 / 100 = 55. Son fiyat / ilk fiyat = 55 / 100, yani yüzde 55.",
+      "TemplateId": "MAT-YUZDE-3",
+      "Parameters": {
+        "p": 10,
+        "q": 50
+      }
+    },
+    {
+      "Id": 87,
+      "TopicId": 4,
+      "Text": "Bir ürün %25 kârla 150 TL'ye satılmıştır. Bu ürünün maliyeti kaç TL'dir?",
+      "OptionA": "112,5",
+      "OptionB": "120",
+      "OptionC": "125",
+      "OptionD": "130",
+      "OptionE": "140",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Maliyet M ise M · 125 / 100 = 150. Buradan M = 150 · 100 / 125 = 120 TL. (Satış fiyatından %25 düşmek yanlıştır, kâr maliyet üzerinden hesaplanır.)",
+      "TemplateId": "MAT-YUZDE-4",
+      "Parameters": {
+        "s": 150,
+        "p": 25
+      }
+    },
+    {
+      "Id": 88,
+      "TopicId": 4,
+      "Text": "520 sayısının %15 kadarı kaçtır?",
+      "OptionA": "38",
+      "OptionB": "48",
+      "OptionC": "58",
+      "OptionD": "68",
+      "OptionE": "78",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "520 · 15 / 100 = 78.",
+      "TemplateId": "MAT-YUZDE-1",
+      "Parameters": {
+        "a": 520,
+        "p": 15
+      }
+    },
+    {
+      "Id": 89,
+      "TopicId": 4,
+      "Text": "Maliyeti 220 TL olan bir ürün %40 kârla satılıyor. Ürünün satış fiyatı kaç TL'dir?",
+      "OptionA": "308",
+      "OptionB": "358",
+      "OptionC": "396",
+      "OptionD": "408",
+      "OptionE": "458",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Kâr 220 · 40 / 100 = 88 TL, satış fiyatı 220 + 88 = 308 TL.",
+      "TemplateId": "MAT-YUZDE-2",
+      "Parameters": {
+        "m": 220,
+        "p": 40
+      }
+    },
+    {
+      "Id": 90,
+      "TopicId": 4,
+      "Text": "Bir ürünün fiyatına önce %10 zam, ardından yeni fiyat üzerinden %30 indirim yapılıyor. Ürünün son fiyatı, ilk fiyatının yüzde kaçıdır?",
+      "OptionA": "67",
+      "OptionB": "70",
+      "OptionC": "77",
+      "OptionD": "80",
+      "OptionE": "100",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "İlk fiyat 100 olsun. Zamla 110, indirimle 110 · 70 / 100 = 77. Son fiyat / ilk fiyat = 77 / 100, yani yüzde 77.",
+      "TemplateId": "MAT-YUZDE-3",
+      "Parameters": {
+        "p": 10,
+        "q": 30
+      }
+    },
+    {
+      "Id": 91,
+      "TopicId": 4,
+      "Text": "Bir ürün %35 kârla 1917 TL'ye satılmıştır. Bu ürünün maliyeti kaç TL'dir?",
+      "OptionA": "670,95",
+      "OptionB": "1220",
+      "OptionC": "1246,05",
+      "OptionD": "1420",
+      "OptionE": "1882",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Maliyet M ise M · 135 / 100 = 1917. Buradan M = 1917 · 100 / 135 = 1420 TL. (Satış fiyatından %35 düşmek yanlıştır, kâr maliyet üzerinden hesaplanır.)",
+      "TemplateId": "MAT-YUZDE-4",
+      "Parameters": {
+        "s": 1917,
+        "p": 35
+      }
+    },
+    {
+      "Id": 92,
+      "TopicId": 4,
+      "Text": "560 sayısının %15 kadarı kaçtır?",
+      "OptionA": "64",
+      "OptionB": "74",
+      "OptionC": "84",
+      "OptionD": "476",
+      "OptionE": "644",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "560 · 15 / 100 = 84.",
+      "TemplateId": "MAT-YUZDE-1",
+      "Parameters": {
+        "a": 560,
+        "p": 15
+      }
+    },
+    {
+      "Id": 93,
+      "TopicId": 4,
+      "Text": "Maliyeti 1440 TL olan bir ürün %35 kârla satılıyor. Ürünün satış fiyatı kaç TL'dir?",
+      "OptionA": "504",
+      "OptionB": "1944",
+      "OptionC": "2144",
+      "OptionD": "2344",
+      "OptionE": "2448",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Kâr 1440 · 35 / 100 = 504 TL, satış fiyatı 1440 + 504 = 1944 TL.",
+      "TemplateId": "MAT-YUZDE-2",
+      "Parameters": {
+        "m": 1440,
+        "p": 35
+      }
+    },
+    {
+      "Id": 94,
+      "TopicId": 4,
+      "Text": "Bir ürünün fiyatına önce %40 zam, ardından yeni fiyat üzerinden %40 indirim yapılıyor. Ürünün son fiyatı, ilk fiyatının yüzde kaçıdır?",
+      "OptionA": "54",
+      "OptionB": "60",
+      "OptionC": "64",
+      "OptionD": "74",
+      "OptionE": "84",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "İlk fiyat 100 olsun. Zamla 140, indirimle 140 · 60 / 100 = 84. Son fiyat / ilk fiyat = 84 / 100, yani yüzde 84.",
+      "TemplateId": "MAT-YUZDE-3",
+      "Parameters": {
+        "p": 40,
+        "q": 40
+      }
+    },
+    {
+      "Id": 95,
+      "TopicId": 4,
+      "Text": "Bir ürün %35 kârla 1107 TL'ye satılmıştır. Bu ürünün maliyeti kaç TL'dir?",
+      "OptionA": "820",
+      "OptionB": "920",
+      "OptionC": "1020",
+      "OptionD": "1072",
+      "OptionE": "1120",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "Maliyet M ise M · 135 / 100 = 1107. Buradan M = 1107 · 100 / 135 = 820 TL. (Satış fiyatından %35 düşmek yanlıştır, kâr maliyet üzerinden hesaplanır.)",
+      "TemplateId": "MAT-YUZDE-4",
+      "Parameters": {
+        "s": 1107,
+        "p": 35
+      }
+    },
+    {
+      "Id": 96,
+      "TopicId": 4,
+      "Text": "480 sayısının %25 kadarı kaçtır?",
+      "OptionA": "110",
+      "OptionB": "120",
+      "OptionC": "360",
+      "OptionD": "600",
+      "OptionE": "1200",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "480 · 25 / 100 = 120.",
+      "TemplateId": "MAT-YUZDE-1",
+      "Parameters": {
+        "a": 480,
+        "p": 25
+      }
+    },
+    {
+      "Id": 97,
+      "TopicId": 4,
+      "Text": "Maliyeti 1440 TL olan bir ürün %10 kârla satılıyor. Ürünün satış fiyatı kaç TL'dir?",
+      "OptionA": "144",
+      "OptionB": "1296",
+      "OptionC": "1384",
+      "OptionD": "1450",
+      "OptionE": "1584",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Kâr 1440 · 10 / 100 = 144 TL, satış fiyatı 1440 + 144 = 1584 TL.",
+      "TemplateId": "MAT-YUZDE-2",
+      "Parameters": {
+        "m": 1440,
+        "p": 10
+      }
+    },
+    {
+      "Id": 98,
+      "TopicId": 4,
+      "Text": "Bir ürünün fiyatına önce %40 zam, ardından yeni fiyat üzerinden %10 indirim yapılıyor. Ürünün son fiyatı, ilk fiyatının yüzde kaçıdır?",
+      "OptionA": "126",
+      "OptionB": "130",
+      "OptionC": "146",
+      "OptionD": "166",
+      "OptionE": "186",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "İlk fiyat 100 olsun. Zamla 140, indirimle 140 · 90 / 100 = 126. Son fiyat / ilk fiyat = 126 / 100, yani yüzde 126.",
+      "TemplateId": "MAT-YUZDE-3",
+      "Parameters": {
+        "p": 40,
+        "q": 10
+      }
+    },
+    {
+      "Id": 99,
+      "TopicId": 4,
+      "Text": "Bir ürün %25 kârla 1475 TL'ye satılmıştır. Bu ürünün maliyeti kaç TL'dir?",
+      "OptionA": "368,75",
+      "OptionB": "1080",
+      "OptionC": "1106,25",
+      "OptionD": "1180",
+      "OptionE": "1450",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Maliyet M ise M · 125 / 100 = 1475. Buradan M = 1475 · 100 / 125 = 1180 TL. (Satış fiyatından %25 düşmek yanlıştır, kâr maliyet üzerinden hesaplanır.)",
+      "TemplateId": "MAT-YUZDE-4",
+      "Parameters": {
+        "s": 1475,
+        "p": 25
+      }
+    },
+    {
+      "Id": 100,
+      "TopicId": 4,
+      "Text": "100 sayısının %75 kadarı kaçtır?",
+      "OptionA": "25",
+      "OptionB": "65",
+      "OptionC": "75",
+      "OptionD": "175",
+      "OptionE": "750",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "100 · 75 / 100 = 75.",
+      "TemplateId": "MAT-YUZDE-1",
+      "Parameters": {
+        "a": 100,
+        "p": 75
+      }
+    },
+    {
+      "Id": 101,
+      "TopicId": 5,
+      "Text": "9 kişilik bir gruptan 2 kişilik bir ekip kaç farklı şekilde seçilebilir?",
+      "OptionA": "9",
+      "OptionB": "18",
+      "OptionC": "36",
+      "OptionD": "72",
+      "OptionE": "84",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "Seçimde sıra önemli değildir: C(9, 2) = 9! / (2! · 7!) = 36.",
+      "TemplateId": "MAT-OLAS-1",
+      "Parameters": {
+        "n": 9,
+        "k": 2
+      }
+    },
+    {
+      "Id": 102,
+      "TopicId": 5,
+      "Text": "7 farklı kitap, belirli iki kitap yan yana olmak koşuluyla bir rafa kaç farklı şekilde dizilebilir?",
+      "OptionA": "240",
+      "OptionB": "720",
+      "OptionC": "1240",
+      "OptionD": "1440",
+      "OptionE": "5040",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Yan yana olacak iki kitap tek kitap gibi düşünülür: 6 nesne 6! şekilde dizilir, bu kitaplar kendi aralarında 2! şekilde yer değiştirir. 2! · 6! = 1440.",
+      "TemplateId": "MAT-OLAS-2",
+      "Parameters": {
+        "n": 7,
+        "g": 2
+      }
+    },
+    {
+      "Id": 103,
+      "TopicId": 5,
+      "Text": "Bir torbada 4 kırmızı ve 6 mavi bilye vardır. Torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+      "OptionA": "1/10",
+      "OptionB": "1/3",
+      "OptionC": "4/11",
+      "OptionD": "3/8",
+      "OptionE": "2/5",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Kırmızı bilye sayısı / toplam bilye sayısı = 4 / 10 = 2/5.",
+      "TemplateId": "MAT-OLAS-3",
+      "Parameters": {
+        "a": 4,
+        "b": 6
+      }
+    },
+    {
+      "Id": 104,
+      "TopicId": 5,
+      "Text": "Bir torbada 2 kırmızı ve 1 mavi bilye vardır. Torbadan geri konulmadan art arda iki bilye çekiliyor. İki bilyenin de kırmızı olma olasılığı kaçtır?",
+      "OptionA": "1/3",
+      "OptionB": "2/5",
+      "OptionC": "4/9",
+      "OptionD": "1/2",
+      "OptionE": "2/3",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "İlk çekişte 2/3, ikinci çekişte (bilye geri konmadığı için) 1/2. Olasılık 2/3 · 1/2 = 1/3.",
+      "TemplateId": "MAT-OLAS-4",
+      "Parameters": {
+        "a": 2,
+        "b": 1
+      }
+    },
+    {
+      "Id": 105,
+      "TopicId": 5,
+      "Text": "İki zar birlikte atılıyor. Üst yüzlere gelen sayıların toplamının 10 olma olasılığı kaçtır?",
+      "OptionA": "1/13",
+      "OptionB": "1/12",
+      "OptionC": "1/11",
+      "OptionD": "1/9",
+      "OptionE": "1/4",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Toplam 36 eşit olasılıklı sonuç vardır. Toplamı 10 olan sıralı ikililer 3 tanedir. Olasılık 3/36 = 1/12.",
+      "TemplateId": "MAT-OLAS-5",
+      "Parameters": {
+        "s": 10
+      }
+    },
+    {
+      "Id": 106,
+      "TopicId": 5,
+      "Text": "10 kişilik bir gruptan 3 kişilik bir ekip kaç farklı şekilde seçilebilir?",
+      "OptionA": "30",
+      "OptionB": "120",
+      "OptionC": "130",
+      "OptionD": "210",
+      "OptionE": "720",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "Seçimde sıra önemli değildir: C(10, 3) = 10! / (3! · 7!) = 120.",
+      "TemplateId": "MAT-OLAS-1",
+      "Parameters": {
+        "n": 10,
+        "k": 3
+      }
+    },
+    {
+      "Id": 107,
+      "TopicId": 5,
+      "Text": "6 farklı kitap, belirli iki kitap yan yana olmak koşuluyla bir rafa kaç farklı şekilde dizilebilir?",
+      "OptionA": "48",
+      "OptionB": "120",
+      "OptionC": "220",
+      "OptionD": "240",
+      "OptionE": "720",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Yan yana olacak iki kitap tek kitap gibi düşünülür: 5 nesne 5! şekilde dizilir, bu kitaplar kendi aralarında 2! şekilde yer değiştirir. 2! · 5! = 240.",
+      "TemplateId": "MAT-OLAS-2",
+      "Parameters": {
+        "n": 6,
+        "g": 2
+      }
+    },
+    {
+      "Id": 108,
+      "TopicId": 5,
+      "Text": "Bir torbada 7 kırmızı ve 3 mavi bilye vardır. Torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+      "OptionA": "7/10",
+      "OptionB": "5/7",
+      "OptionC": "8/11",
+      "OptionD": "3/4",
+      "OptionE": "10/13",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Kırmızı bilye sayısı / toplam bilye sayısı = 7 / 10 = 7/10.",
+      "TemplateId": "MAT-OLAS-3",
+      "Parameters": {
+        "a": 7,
+        "b": 3
+      }
+    },
+    {
+      "Id": 109,
+      "TopicId": 5,
+      "Text": "Bir torbada 5 kırmızı ve 7 mavi bilye vardır. Torbadan geri konulmadan art arda iki bilye çekiliyor. İki bilyenin de kırmızı olma olasılığı kaçtır?",
+      "OptionA": "2/15",
+      "OptionB": "5/36",
+      "OptionC": "1/7",
+      "OptionD": "5/34",
+      "OptionE": "5/33",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "İlk çekişte 5/12, ikinci çekişte (bilye geri konmadığı için) 4/11. Olasılık 5/12 · 4/11 = 5/33.",
+      "TemplateId": "MAT-OLAS-4",
+      "Parameters": {
+        "a": 5,
+        "b": 7
+      }
+    },
+    {
+      "Id": 110,
+      "TopicId": 5,
+      "Text": "İki zar birlikte atılıyor. Üst yüzlere gelen sayıların toplamının 3 olma olasılığı kaçtır?",
+      "OptionA": "1/20",
+      "OptionB": "1/19",
+      "OptionC": "1/18",
+      "OptionD": "1/11",
+      "OptionE": "1/6",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Toplam 36 eşit olasılıklı sonuç vardır. Toplamı 3 olan sıralı ikililer 2 tanedir. Olasılık 2/36 = 1/18.",
+      "TemplateId": "MAT-OLAS-5",
+      "Parameters": {
+        "s": 3
+      }
+    },
+    {
+      "Id": 111,
+      "TopicId": 5,
+      "Text": "5 kişilik bir gruptan 3 kişilik bir ekip kaç farklı şekilde seçilebilir?",
+      "OptionA": "5",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "9",
+      "OptionE": "10",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Seçimde sıra önemli değildir: C(5, 3) = 5! / (3! · 2!) = 10.",
+      "TemplateId": "MAT-OLAS-1",
+      "Parameters": {
+        "n": 5,
+        "k": 3
+      }
+    },
+    {
+      "Id": 112,
+      "TopicId": 5,
+      "Text": "7 farklı kitap, belirli üç kitap yan yana olmak koşuluyla bir rafa kaç farklı şekilde dizilebilir?",
+      "OptionA": "120",
+      "OptionB": "144",
+      "OptionC": "620",
+      "OptionD": "720",
+      "OptionE": "5040",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Yan yana olacak üç kitap tek kitap gibi düşünülür: 5 nesne 5! şekilde dizilir, bu kitaplar kendi aralarında 3! şekilde yer değiştirir. 3! · 5! = 720.",
+      "TemplateId": "MAT-OLAS-2",
+      "Parameters": {
+        "n": 7,
+        "g": 3
+      }
+    },
+    {
+      "Id": 113,
+      "TopicId": 5,
+      "Text": "Bir torbada 8 kırmızı ve 6 mavi bilye vardır. Torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+      "OptionA": "3/7",
+      "OptionB": "4/7",
+      "OptionC": "3/5",
+      "OptionD": "5/8",
+      "OptionE": "2/3",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "Kırmızı bilye sayısı / toplam bilye sayısı = 8 / 14 = 4/7.",
+      "TemplateId": "MAT-OLAS-3",
+      "Parameters": {
+        "a": 8,
+        "b": 6
+      }
+    },
+    {
+      "Id": 114,
+      "TopicId": 5,
+      "Text": "Bir torbada 7 kırmızı ve 3 mavi bilye vardır. Torbadan geri konulmadan art arda iki bilye çekiliyor. İki bilyenin de kırmızı olma olasılığı kaçtır?",
+      "OptionA": "21/50",
+      "OptionB": "6/13",
+      "OptionC": "7/15",
+      "OptionD": "49/100",
+      "OptionE": "7/10",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "İlk çekişte 7/10, ikinci çekişte (bilye geri konmadığı için) 6/9. Olasılık 7/10 · 6/9 = 7/15.",
+      "TemplateId": "MAT-OLAS-4",
+      "Parameters": {
+        "a": 7,
+        "b": 3
+      }
+    },
+    {
+      "Id": 115,
+      "TopicId": 5,
+      "Text": "İki zar birlikte atılıyor. Üst yüzlere gelen sayıların toplamının 4 olma olasılığı kaçtır?",
+      "OptionA": "1/12",
+      "OptionB": "1/11",
+      "OptionC": "1/9",
+      "OptionD": "1/6",
+      "OptionE": "1/4",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Toplam 36 eşit olasılıklı sonuç vardır. Toplamı 4 olan sıralı ikililer 3 tanedir. Olasılık 3/36 = 1/12.",
+      "TemplateId": "MAT-OLAS-5",
+      "Parameters": {
+        "s": 4
+      }
+    },
+    {
+      "Id": 116,
+      "TopicId": 5,
+      "Text": "7 kişilik bir gruptan 3 kişilik bir ekip kaç farklı şekilde seçilebilir?",
+      "OptionA": "35",
+      "OptionB": "40",
+      "OptionC": "45",
+      "OptionD": "50",
+      "OptionE": "210",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Seçimde sıra önemli değildir: C(7, 3) = 7! / (3! · 4!) = 35.",
+      "TemplateId": "MAT-OLAS-1",
+      "Parameters": {
+        "n": 7,
+        "k": 3
+      }
+    },
+    {
+      "Id": 117,
+      "TopicId": 5,
+      "Text": "5 farklı kitap, belirli üç kitap yan yana olmak koşuluyla bir rafa kaç farklı şekilde dizilebilir?",
+      "OptionA": "6",
+      "OptionB": "12",
+      "OptionC": "36",
+      "OptionD": "84",
+      "OptionE": "120",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Yan yana olacak üç kitap tek kitap gibi düşünülür: 3 nesne 3! şekilde dizilir, bu kitaplar kendi aralarında 3! şekilde yer değiştirir. 3! · 3! = 36.",
+      "TemplateId": "MAT-OLAS-2",
+      "Parameters": {
+        "n": 5,
+        "g": 3
+      }
+    },
+    {
+      "Id": 118,
+      "TopicId": 5,
+      "Text": "Bir torbada 2 kırmızı ve 2 mavi bilye vardır. Torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+      "OptionA": "1/4",
+      "OptionB": "1/2",
+      "OptionC": "3/5",
+      "OptionD": "2/3",
+      "OptionE": "1",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "Kırmızı bilye sayısı / toplam bilye sayısı = 2 / 4 = 1/2.",
+      "TemplateId": "MAT-OLAS-3",
+      "Parameters": {
+        "a": 2,
+        "b": 2
+      }
+    },
+    {
+      "Id": 119,
+      "TopicId": 5,
+      "Text": "Bir torbada 5 kırmızı ve 8 mavi bilye vardır. Torbadan geri konulmadan art arda iki bilye çekiliyor. İki bilyenin de kırmızı olma olasılığı kaçtır?",
+      "OptionA": "20/169",
+      "OptionB": "5/41",
+      "OptionC": "1/8",
+      "OptionD": "5/39",
+      "OptionE": "25/169",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "İlk çekişte 5/13, ikinci çekişte (bilye geri konmadığı için) 4/12. Olasılık 5/13 · 4/12 = 5/39.",
+      "TemplateId": "MAT-OLAS-4",
+      "Parameters": {
+        "a": 5,
+        "b": 8
+      }
+    },
+    {
+      "Id": 120,
+      "TopicId": 5,
+      "Text": "İki zar birlikte atılıyor. Üst yüzlere gelen sayıların toplamının 7 olma olasılığı kaçtır?",
+      "OptionA": "1/11",
+      "OptionB": "1/9",
+      "OptionC": "1/8",
+      "OptionD": "1/7",
+      "OptionE": "1/6",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Toplam 36 eşit olasılıklı sonuç vardır. Toplamı 7 olan sıralı ikililer 6 tanedir. Olasılık 6/36 = 1/6.",
+      "TemplateId": "MAT-OLAS-5",
+      "Parameters": {
+        "s": 7
+      }
+    },
+    {
+      "Id": 121,
+      "TopicId": 5,
+      "Text": "10 kişilik bir gruptan 4 kişilik bir ekip kaç farklı şekilde seçilebilir?",
+      "OptionA": "40",
+      "OptionB": "120",
+      "OptionC": "210",
+      "OptionD": "252",
+      "OptionE": "5040",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "Seçimde sıra önemli değildir: C(10, 4) = 10! / (4! · 6!) = 210.",
+      "TemplateId": "MAT-OLAS-1",
+      "Parameters": {
+        "n": 10,
+        "k": 4
+      }
+    },
+    {
+      "Id": 122,
+      "TopicId": 5,
+      "Text": "5 farklı kitap, belirli iki kitap yan yana olmak koşuluyla bir rafa kaç farklı şekilde dizilebilir?",
+      "OptionA": "12",
+      "OptionB": "24",
+      "OptionC": "38",
+      "OptionD": "43",
+      "OptionE": "48",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Yan yana olacak iki kitap tek kitap gibi düşünülür: 4 nesne 4! şekilde dizilir, bu kitaplar kendi aralarında 2! şekilde yer değiştirir. 2! · 4! = 48.",
+      "TemplateId": "MAT-OLAS-2",
+      "Parameters": {
+        "n": 5,
+        "g": 2
+      }
+    },
+    {
+      "Id": 123,
+      "TopicId": 5,
+      "Text": "Bir torbada 1 kırmızı ve 8 mavi bilye vardır. Torbadan rastgele çekilen bir bilyenin kırmızı olma olasılığı kaçtır?",
+      "OptionA": "1/9",
+      "OptionB": "1/8",
+      "OptionC": "1/7",
+      "OptionD": "1/6",
+      "OptionE": "8/9",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Kırmızı bilye sayısı / toplam bilye sayısı = 1 / 9 = 1/9.",
+      "TemplateId": "MAT-OLAS-3",
+      "Parameters": {
+        "a": 1,
+        "b": 8
+      }
+    },
+    {
+      "Id": 124,
+      "TopicId": 5,
+      "Text": "Bir torbada 8 kırmızı ve 5 mavi bilye vardır. Torbadan geri konulmadan art arda iki bilye çekiliyor. İki bilyenin de kırmızı olma olasılığı kaçtır?",
+      "OptionA": "56/169",
+      "OptionB": "14/39",
+      "OptionC": "64/169",
+      "OptionD": "7/12",
+      "OptionE": "8/13",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "İlk çekişte 8/13, ikinci çekişte (bilye geri konmadığı için) 7/12. Olasılık 8/13 · 7/12 = 14/39.",
+      "TemplateId": "MAT-OLAS-4",
+      "Parameters": {
+        "a": 8,
+        "b": 5
+      }
+    },
+    {
+      "Id": 125,
+      "TopicId": 5,
+      "Text": "İki zar birlikte atılıyor. Üst yüzlere gelen sayıların toplamının 6 olma olasılığı kaçtır?",
+      "OptionA": "1/11",
+      "OptionB": "5/38",
+      "OptionC": "5/37",
+      "OptionD": "5/36",
+      "OptionE": "5/12",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Toplam 36 eşit olasılıklı sonuç vardır. Toplamı 6 olan sıralı ikililer 5 tanedir. Olasılık 5/36 = 5/36.",
+      "TemplateId": "MAT-OLAS-5",
+      "Parameters": {
+        "s": 6
+      }
+    },
+    {
+      "Id": 126,
+      "TopicId": 6,
+      "Text": "log₇ 343 ifadesinin değeri kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "21",
+      "OptionE": "49",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "343 = 7³ olduğundan log₇ 343 = 3.",
+      "TemplateId": "MAT-LOG-1",
+      "Parameters": {
+        "b": 7,
+        "k": 3
+      }
+    },
+    {
+      "Id": 127,
+      "TopicId": 6,
+      "Text": "log₁₂ 18 + log₁₂ 96 ifadesinin değeri kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "6",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Toplam, çarpımın logaritmasıdır: log₁₂ (18 · 96) = log₁₂ 1728 = log₁₂ 12³ = 3.",
+      "TemplateId": "MAT-LOG-2",
+      "Parameters": {
+        "b": 12,
+        "x": 18,
+        "y": 96
+      }
+    },
+    {
+      "Id": 128,
+      "TopicId": 6,
+      "Text": "log₆ x = 3 olduğuna göre x kaçtır?",
+      "OptionA": "216",
+      "OptionB": "236",
+      "OptionC": "256",
+      "OptionD": "729",
+      "OptionE": "1296",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Logaritmanın tanımından x = 6³ = 216.",
+      "TemplateId": "MAT-LOG-3",
+      "Parameters": {
+        "b": 6,
+        "k": 3
+      }
+    },
+    {
+      "Id": 129,
+      "TopicId": 6,
+      "Text": "log₃ 16 · log₂ 27 çarpımının değeri kaçtır?",
+      "OptionA": "4/3",
+      "OptionB": "7",
+      "OptionC": "10",
+      "OptionD": "11",
+      "OptionE": "12",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "log₃ 16 = 4 · log₃ 2 ve log₂ 27 = 3 · log₂ 3. log₃ 2 · log₂ 3 = 1 olduğundan sonuç 4 · 3 = 12.",
+      "TemplateId": "MAT-LOG-4",
+      "Parameters": {
+        "p": 3,
+        "q": 2,
+        "m": 4,
+        "n": 3
+      }
+    },
+    {
+      "Id": 130,
+      "TopicId": 6,
+      "Text": "log₄ 1024 ifadesinin değeri kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "1024 = 4⁵ olduğundan log₄ 1024 = 5.",
+      "TemplateId": "MAT-LOG-1",
+      "Parameters": {
+        "b": 4,
+        "k": 5
+      }
+    },
+    {
+      "Id": 131,
+      "TopicId": 6,
+      "Text": "log₁₂ 9 + log₁₂ 192 ifadesinin değeri kaçtır?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "7",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Toplam, çarpımın logaritmasıdır: log₁₂ (9 · 192) = log₁₂ 1728 = log₁₂ 12³ = 3.",
+      "TemplateId": "MAT-LOG-2",
+      "Parameters": {
+        "b": 12,
+        "x": 9,
+        "y": 192
+      }
+    },
+    {
+      "Id": 132,
+      "TopicId": 6,
+      "Text": "log₃ x = 5 olduğuna göre x kaçtır?",
+      "OptionA": "15",
+      "OptionB": "125",
+      "OptionC": "243",
+      "OptionD": "263",
+      "OptionE": "729",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "Logaritmanın tanımından x = 3⁵ = 243.",
+      "TemplateId": "MAT-LOG-3",
+      "Parameters": {
+        "b": 3,
+        "k": 5
+      }
+    },
+    {
+      "Id": 133,
+      "TopicId": 6,
+      "Text": "log₅ 81 · log₃ 25 çarpımının değeri kaçtır?",
+      "OptionA": "2",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "40",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "log₅ 81 = 4 · log₅ 3 ve log₃ 25 = 2 · log₃ 5. log₅ 3 · log₃ 5 = 1 olduğundan sonuç 4 · 2 = 8.",
+      "TemplateId": "MAT-LOG-4",
+      "Parameters": {
+        "p": 5,
+        "q": 3,
+        "m": 4,
+        "n": 2
+      }
+    },
+    {
+      "Id": 134,
+      "TopicId": 6,
+      "Text": "log₂ 16 ifadesinin değeri kaçtır?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "8",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "16 = 2⁴ olduğundan log₂ 16 = 4.",
+      "TemplateId": "MAT-LOG-1",
+      "Parameters": {
+        "b": 2,
+        "k": 4
+      }
+    },
+    {
+      "Id": 135,
+      "TopicId": 6,
+      "Text": "log₁₂ 4 + log₁₂ 36 ifadesinin değeri kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Toplam, çarpımın logaritmasıdır: log₁₂ (4 · 36) = log₁₂ 144 = log₁₂ 12² = 2.",
+      "TemplateId": "MAT-LOG-2",
+      "Parameters": {
+        "b": 12,
+        "x": 4,
+        "y": 36
+      }
+    },
+    {
+      "Id": 136,
+      "TopicId": 6,
+      "Text": "log₄ x = 3 olduğuna göre x kaçtır?",
+      "OptionA": "12",
+      "OptionB": "16",
+      "OptionC": "44",
+      "OptionD": "54",
+      "OptionE": "64",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Logaritmanın tanımından x = 4³ = 64.",
+      "TemplateId": "MAT-LOG-3",
+      "Parameters": {
+        "b": 4,
+        "k": 3
+      }
+    },
+    {
+      "Id": 137,
+      "TopicId": 6,
+      "Text": "log₅ 27 · log₃ 625 çarpımının değeri kaçtır?",
+      "OptionA": "7",
+      "OptionB": "12",
+      "OptionC": "13",
+      "OptionD": "14",
+      "OptionE": "60",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "log₅ 27 = 3 · log₅ 3 ve log₃ 625 = 4 · log₃ 5. log₅ 3 · log₃ 5 = 1 olduğundan sonuç 3 · 4 = 12.",
+      "TemplateId": "MAT-LOG-4",
+      "Parameters": {
+        "p": 5,
+        "q": 3,
+        "m": 3,
+        "n": 4
+      }
+    },
+    {
+      "Id": 138,
+      "TopicId": 6,
+      "Text": "log₇ 49 ifadesinin değeri kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "7",
+      "OptionE": "14",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "49 = 7² olduğundan log₇ 49 = 2.",
+      "TemplateId": "MAT-LOG-1",
+      "Parameters": {
+        "b": 7,
+        "k": 2
+      }
+    },
+    {
+      "Id": 139,
+      "TopicId": 6,
+      "Text": "log₆ 4 + log₆ 9 ifadesinin değeri kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Toplam, çarpımın logaritmasıdır: log₆ (4 · 9) = log₆ 36 = log₆ 6² = 2.",
+      "TemplateId": "MAT-LOG-2",
+      "Parameters": {
+        "b": 6,
+        "x": 4,
+        "y": 9
+      }
+    },
+    {
+      "Id": 140,
+      "TopicId": 6,
+      "Text": "log₆ x = 4 olduğuna göre x kaçtır?",
+      "OptionA": "24",
+      "OptionB": "216",
+      "OptionC": "896",
+      "OptionD": "1096",
+      "OptionE": "1296",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Logaritmanın tanımından x = 6⁴ = 1296.",
+      "TemplateId": "MAT-LOG-3",
+      "Parameters": {
+        "b": 6,
+        "k": 4
+      }
+    },
+    {
+      "Id": 141,
+      "TopicId": 6,
+      "Text": "log₃ 25 · log₅ 81 çarpımının değeri kaçtır?",
+      "OptionA": "1/2",
+      "OptionB": "6",
+      "OptionC": "8",
+      "OptionD": "9",
+      "OptionE": "24",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "log₃ 25 = 2 · log₃ 5 ve log₅ 81 = 4 · log₅ 3. log₃ 5 · log₅ 3 = 1 olduğundan sonuç 2 · 4 = 8.",
+      "TemplateId": "MAT-LOG-4",
+      "Parameters": {
+        "p": 3,
+        "q": 5,
+        "m": 2,
+        "n": 4
+      }
+    },
+    {
+      "Id": 142,
+      "TopicId": 6,
+      "Text": "log₄ 256 ifadesinin değeri kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "256 = 4⁴ olduğundan log₄ 256 = 4.",
+      "TemplateId": "MAT-LOG-1",
+      "Parameters": {
+        "b": 4,
+        "k": 4
+      }
+    },
+    {
+      "Id": 143,
+      "TopicId": 6,
+      "Text": "log₂₀ 8 + log₂₀ 1000 ifadesinin değeri kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "6",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Toplam, çarpımın logaritmasıdır: log₂₀ (8 · 1000) = log₂₀ 8000 = log₂₀ 20³ = 3.",
+      "TemplateId": "MAT-LOG-2",
+      "Parameters": {
+        "b": 20,
+        "x": 8,
+        "y": 1000
+      }
+    },
+    {
+      "Id": 144,
+      "TopicId": 6,
+      "Text": "log₂ x = 2 olduğuna göre x kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "8",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "Logaritmanın tanımından x = 2² = 4.",
+      "TemplateId": "MAT-LOG-3",
+      "Parameters": {
+        "b": 2,
+        "k": 2
+      }
+    },
+    {
+      "Id": 145,
+      "TopicId": 6,
+      "Text": "log₅ 4 · log₂ 125 çarpımının değeri kaçtır?",
+      "OptionA": "2/3",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "log₅ 4 = 2 · log₅ 2 ve log₂ 125 = 3 · log₂ 5. log₅ 2 · log₂ 5 = 1 olduğundan sonuç 2 · 3 = 6.",
+      "TemplateId": "MAT-LOG-4",
+      "Parameters": {
+        "p": 5,
+        "q": 2,
+        "m": 2,
+        "n": 3
+      }
+    },
+    {
+      "Id": 146,
+      "TopicId": 6,
+      "Text": "log₆ 216 ifadesinin değeri kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "18",
+      "OptionE": "36",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "216 = 6³ olduğundan log₆ 216 = 3.",
+      "TemplateId": "MAT-LOG-1",
+      "Parameters": {
+        "b": 6,
+        "k": 3
+      }
+    },
+    {
+      "Id": 147,
+      "TopicId": 6,
+      "Text": "log₁₀ 5 + log₁₀ 20 ifadesinin değeri kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Toplam, çarpımın logaritmasıdır: log₁₀ (5 · 20) = log₁₀ 100 = log₁₀ 10² = 2.",
+      "TemplateId": "MAT-LOG-2",
+      "Parameters": {
+        "b": 10,
+        "x": 5,
+        "y": 20
+      }
+    },
+    {
+      "Id": 148,
+      "TopicId": 6,
+      "Text": "log₂ x = 6 olduğuna göre x kaçtır?",
+      "OptionA": "12",
+      "OptionB": "32",
+      "OptionC": "36",
+      "OptionD": "54",
+      "OptionE": "64",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Logaritmanın tanımından x = 2⁶ = 64.",
+      "TemplateId": "MAT-LOG-3",
+      "Parameters": {
+        "b": 2,
+        "k": 6
+      }
+    },
+    {
+      "Id": 149,
+      "TopicId": 6,
+      "Text": "log₂ 27 · log₃ 8 çarpımının değeri kaçtır?",
+      "OptionA": "1",
+      "OptionB": "6",
+      "OptionC": "9",
+      "OptionD": "10",
+      "OptionE": "18",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "log₂ 27 = 3 · log₂ 3 ve log₃ 8 = 3 · log₃ 2. log₂ 3 · log₃ 2 = 1 olduğundan sonuç 3 · 3 = 9.",
+      "TemplateId": "MAT-LOG-4",
+      "Parameters": {
+        "p": 2,
+        "q": 3,
+        "m": 3,
+        "n": 3
+      }
+    },
+    {
+      "Id": 150,
+      "TopicId": 6,
+      "Text": "log₂ 32 ifadesinin değeri kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "32 = 2⁵ olduğundan log₂ 32 = 5.",
+      "TemplateId": "MAT-LOG-1",
+      "Parameters": {
+        "b": 2,
+        "k": 5
+      }
+    },
+    {
+      "Id": 151,
+      "TopicId": 7,
+      "Text": "f(x) = 9x² olduğuna göre f′(2) kaçtır?",
+      "OptionA": "18",
+      "OptionB": "21",
+      "OptionC": "26",
+      "OptionD": "31",
+      "OptionE": "36",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "f′(x) = 18x. f′(2) = 18 · 2 = 36.",
+      "TemplateId": "MAT-TUREV-1",
+      "Parameters": {
+        "a": 9,
+        "n": 2,
+        "x0": 2
+      }
+    },
+    {
+      "Id": 152,
+      "TopicId": 7,
+      "Text": "f(x) = 4x³ + 5x² + 6x − 6 olduğuna göre f′(2) kaçtır?",
+      "OptionA": "58",
+      "OptionB": "64",
+      "OptionC": "68",
+      "OptionD": "74",
+      "OptionE": "84",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "f′(x) = 12x² + 10x + 6. x = 2 yazılırsa f′(2) = 74.",
+      "TemplateId": "MAT-TUREV-2",
+      "Parameters": {
+        "a": 4,
+        "b": 5,
+        "c": 6,
+        "d": -6,
+        "x0": 2
+      }
+    },
+    {
+      "Id": 153,
+      "TopicId": 7,
+      "Text": "y = −x² − x − 8 eğrisine x = 1 apsisli noktasından çizilen teğetin eğimi kaçtır?",
+      "OptionA": "-10",
+      "OptionB": "-3",
+      "OptionC": "-2",
+      "OptionD": "-1",
+      "OptionE": "0",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Teğetin eğimi türevin o noktadaki değeridir: y′ = −2x − 1, x = 1 için −3.",
+      "TemplateId": "MAT-TUREV-3",
+      "Parameters": {
+        "a": -1,
+        "b": -1,
+        "c": -8,
+        "x0": 1
+      }
+    },
+    {
+      "Id": 154,
+      "TopicId": 7,
+      "Text": "f(x) = (x − 4)(4x − 2) olduğuna göre f′(0) kaçtır?",
+      "OptionA": "-22",
+      "OptionB": "-20",
+      "OptionC": "-18",
+      "OptionD": "4",
+      "OptionE": "8",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Çarpım kuralı: f′(x) = (4x − 2) + 4(x − 4). x = 0 için −18.",
+      "TemplateId": "MAT-TUREV-4",
+      "Parameters": {
+        "a": 1,
+        "b": -4,
+        "c": 4,
+        "d": -2,
+        "x0": 0
+      }
+    },
+    {
+      "Id": 155,
+      "TopicId": 7,
+      "Text": "f(x) = x² − 8x + 13 fonksiyonunun alabileceği en küçük değer kaçtır?",
+      "OptionA": "-3",
+      "OptionB": "1",
+      "OptionC": "4",
+      "OptionD": "13",
+      "OptionE": "29",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "f′(x) = 2x − 8 = 0 ise x = 4. En küçük değer f(4) = −3.",
+      "TemplateId": "MAT-TUREV-5",
+      "Parameters": {
+        "b": -8,
+        "c": 13
+      }
+    },
+    {
+      "Id": 156,
+      "TopicId": 7,
+      "Text": "f(x) = 4x³ olduğuna göre f′(2) kaçtır?",
+      "OptionA": "48",
+      "OptionB": "53",
+      "OptionC": "58",
+      "OptionD": "63",
+      "OptionE": "96",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "f′(x) = 12x². f′(2) = 12 · 2² = 48.",
+      "TemplateId": "MAT-TUREV-1",
+      "Parameters": {
+        "a": 4,
+        "n": 3,
+        "x0": 2
+      }
+    },
+    {
+      "Id": 157,
+      "TopicId": 7,
+      "Text": "f(x) = 3x³ − 2x² + 5x + 1 olduğuna göre f′(1) kaçtır?",
+      "OptionA": "5",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "9",
+      "OptionE": "10",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "f′(x) = 9x² − 4x + 5. x = 1 yazılırsa f′(1) = 10.",
+      "TemplateId": "MAT-TUREV-2",
+      "Parameters": {
+        "a": 3,
+        "b": -2,
+        "c": 5,
+        "d": 1,
+        "x0": 1
+      }
+    },
+    {
+      "Id": 158,
+      "TopicId": 7,
+      "Text": "y = x² + 5 eğrisine x = −1 apsisli noktasından çizilen teğetin eğimi kaçtır?",
+      "OptionA": "-5",
+      "OptionB": "-4",
+      "OptionC": "-3",
+      "OptionD": "-2",
+      "OptionE": "6",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Teğetin eğimi türevin o noktadaki değeridir: y′ = 2x, x = −1 için −2.",
+      "TemplateId": "MAT-TUREV-3",
+      "Parameters": {
+        "a": 1,
+        "b": 0,
+        "c": 5,
+        "x0": -1
+      }
+    },
+    {
+      "Id": 159,
+      "TopicId": 7,
+      "Text": "f(x) = (x + 4)(x − 2) olduğuna göre f′(0) kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Çarpım kuralı: f′(x) = (x − 2) + (x + 4). x = 0 için 2.",
+      "TemplateId": "MAT-TUREV-4",
+      "Parameters": {
+        "a": 1,
+        "b": 4,
+        "c": 1,
+        "d": -2,
+        "x0": 0
+      }
+    },
+    {
+      "Id": 160,
+      "TopicId": 7,
+      "Text": "f(x) = x² + 4x + 4 fonksiyonunun alabileceği en küçük değer kaçtır?",
+      "OptionA": "-2",
+      "OptionB": "-1",
+      "OptionC": "0",
+      "OptionD": "4",
+      "OptionE": "8",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "f′(x) = 2x + 4 = 0 ise x = −2. En küçük değer f(−2) = 0.",
+      "TemplateId": "MAT-TUREV-5",
+      "Parameters": {
+        "b": 4,
+        "c": 4
+      }
+    },
+    {
+      "Id": 161,
+      "TopicId": 7,
+      "Text": "f(x) = 2x² olduğuna göre f′(3) kaçtır?",
+      "OptionA": "6",
+      "OptionB": "12",
+      "OptionC": "13",
+      "OptionD": "18",
+      "OptionE": "36",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "f′(x) = 4x. f′(3) = 4 · 3 = 12.",
+      "TemplateId": "MAT-TUREV-1",
+      "Parameters": {
+        "a": 2,
+        "n": 2,
+        "x0": 3
+      }
+    },
+    {
+      "Id": 162,
+      "TopicId": 7,
+      "Text": "f(x) = 3x³ − x² − 2x + 5 olduğuna göre f′(−2) kaçtır?",
+      "OptionA": "-19",
+      "OptionB": "28",
+      "OptionC": "33",
+      "OptionD": "36",
+      "OptionE": "38",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "f′(x) = 9x² − 2x − 2. x = −2 yazılırsa f′(−2) = 38.",
+      "TemplateId": "MAT-TUREV-2",
+      "Parameters": {
+        "a": 3,
+        "b": -1,
+        "c": -2,
+        "d": 5,
+        "x0": -2
+      }
+    },
+    {
+      "Id": 163,
+      "TopicId": 7,
+      "Text": "y = x² eğrisine x = 2 apsisli noktasından çizilen teğetin eğimi kaçtır?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Teğetin eğimi türevin o noktadaki değeridir: y′ = 2x, x = 2 için 4.",
+      "TemplateId": "MAT-TUREV-3",
+      "Parameters": {
+        "a": 1,
+        "b": 0,
+        "c": 0,
+        "x0": 2
+      }
+    },
+    {
+      "Id": 164,
+      "TopicId": 7,
+      "Text": "f(x) = (2x + 4)(4x + 4) olduğuna göre f′(0) kaçtır?",
+      "OptionA": "24",
+      "OptionB": "26",
+      "OptionC": "28",
+      "OptionD": "30",
+      "OptionE": "32",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "Çarpım kuralı: f′(x) = 2(4x + 4) + 4(2x + 4). x = 0 için 24.",
+      "TemplateId": "MAT-TUREV-4",
+      "Parameters": {
+        "a": 2,
+        "b": 4,
+        "c": 4,
+        "d": 4,
+        "x0": 0
+      }
+    },
+    {
+      "Id": 165,
+      "TopicId": 7,
+      "Text": "f(x) = x² + 8x − 4 fonksiyonunun alabileceği en küçük değer kaçtır?",
+      "OptionA": "-26",
+      "OptionB": "-24",
+      "OptionC": "-22",
+      "OptionD": "-20",
+      "OptionE": "-4",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "f′(x) = 2x + 8 = 0 ise x = −4. En küçük değer f(−4) = −20.",
+      "TemplateId": "MAT-TUREV-5",
+      "Parameters": {
+        "b": 8,
+        "c": -4
+      }
+    },
+    {
+      "Id": 166,
+      "TopicId": 7,
+      "Text": "f(x) = 3x² olduğuna göre f′(1) kaçtır?",
+      "OptionA": "3",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "9",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "f′(x) = 6x. f′(1) = 6 · 1 = 6.",
+      "TemplateId": "MAT-TUREV-1",
+      "Parameters": {
+        "a": 3,
+        "n": 2,
+        "x0": 1
+      }
+    },
+    {
+      "Id": 167,
+      "TopicId": 7,
+      "Text": "f(x) = 4x³ + 3x² − 4x + 3 olduğuna göre f′(3) kaçtır?",
+      "OptionA": "102",
+      "OptionB": "113",
+      "OptionC": "122",
+      "OptionD": "125",
+      "OptionE": "126",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "f′(x) = 12x² + 6x − 4. x = 3 yazılırsa f′(3) = 122.",
+      "TemplateId": "MAT-TUREV-2",
+      "Parameters": {
+        "a": 4,
+        "b": 3,
+        "c": -4,
+        "d": 3,
+        "x0": 3
+      }
+    },
+    {
+      "Id": 168,
+      "TopicId": 7,
+      "Text": "y = −3x² + x + 2 eğrisine x = 1 apsisli noktasından çizilen teğetin eğimi kaçtır?",
+      "OptionA": "-9",
+      "OptionB": "-8",
+      "OptionC": "-7",
+      "OptionD": "-6",
+      "OptionE": "-5",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Teğetin eğimi türevin o noktadaki değeridir: y′ = −6x + 1, x = 1 için −5.",
+      "TemplateId": "MAT-TUREV-3",
+      "Parameters": {
+        "a": -3,
+        "b": 1,
+        "c": 2,
+        "x0": 1
+      }
+    },
+    {
+      "Id": 169,
+      "TopicId": 7,
+      "Text": "f(x) = (x + 1)(3x − 1) olduğuna göre f′(3) kaçtır?",
+      "OptionA": "3",
+      "OptionB": "8",
+      "OptionC": "18",
+      "OptionD": "20",
+      "OptionE": "32",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Çarpım kuralı: f′(x) = (3x − 1) + 3(x + 1). x = 3 için 20.",
+      "TemplateId": "MAT-TUREV-4",
+      "Parameters": {
+        "a": 1,
+        "b": 1,
+        "c": 3,
+        "d": -1,
+        "x0": 3
+      }
+    },
+    {
+      "Id": 170,
+      "TopicId": 7,
+      "Text": "f(x) = x² − 6x + 9 fonksiyonunun alabileceği en küçük değer kaçtır?",
+      "OptionA": "0",
+      "OptionB": "1",
+      "OptionC": "3",
+      "OptionD": "9",
+      "OptionE": "18",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "f′(x) = 2x − 6 = 0 ise x = 3. En küçük değer f(3) = 0.",
+      "TemplateId": "MAT-TUREV-5",
+      "Parameters": {
+        "b": -6,
+        "c": 9
+      }
+    },
+    {
+      "Id": 171,
+      "TopicId": 7,
+      "Text": "f(x) = 7x⁵ olduğuna göre f′(1) kaçtır?",
+      "OptionA": "7",
+      "OptionB": "28",
+      "OptionC": "35",
+      "OptionD": "40",
+      "OptionE": "45",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "f′(x) = 35x⁴. f′(1) = 35 · 1⁴ = 35.",
+      "TemplateId": "MAT-TUREV-1",
+      "Parameters": {
+        "a": 7,
+        "n": 5,
+        "x0": 1
+      }
+    },
+    {
+      "Id": 172,
+      "TopicId": 7,
+      "Text": "f(x) = 4x³ − x² + 5x − 6 olduğuna göre f′(3) kaçtır?",
+      "OptionA": "87",
+      "OptionB": "97",
+      "OptionC": "101",
+      "OptionD": "102",
+      "OptionE": "107",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "f′(x) = 12x² − 2x + 5. x = 3 yazılırsa f′(3) = 107.",
+      "TemplateId": "MAT-TUREV-2",
+      "Parameters": {
+        "a": 4,
+        "b": -1,
+        "c": 5,
+        "d": -6,
+        "x0": 3
+      }
+    },
+    {
+      "Id": 173,
+      "TopicId": 7,
+      "Text": "y = −3x² + 2x − 5 eğrisine x = −3 apsisli noktasından çizilen teğetin eğimi kaçtır?",
+      "OptionA": "-38",
+      "OptionB": "11",
+      "OptionC": "18",
+      "OptionD": "20",
+      "OptionE": "22",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Teğetin eğimi türevin o noktadaki değeridir: y′ = −6x + 2, x = −3 için 20.",
+      "TemplateId": "MAT-TUREV-3",
+      "Parameters": {
+        "a": -3,
+        "b": 2,
+        "c": -5,
+        "x0": -3
+      }
+    },
+    {
+      "Id": 174,
+      "TopicId": 7,
+      "Text": "f(x) = (2x + 2)(4x + 1) olduğuna göre f′(0) kaçtır?",
+      "OptionA": "8",
+      "OptionB": "10",
+      "OptionC": "11",
+      "OptionD": "12",
+      "OptionE": "13",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Çarpım kuralı: f′(x) = 2(4x + 1) + 4(2x + 2). x = 0 için 10.",
+      "TemplateId": "MAT-TUREV-4",
+      "Parameters": {
+        "a": 2,
+        "b": 2,
+        "c": 4,
+        "d": 1,
+        "x0": 0
+      }
+    },
+    {
+      "Id": 175,
+      "TopicId": 7,
+      "Text": "f(x) = x² + 10x + 10 fonksiyonunun alabileceği en küçük değer kaçtır?",
+      "OptionA": "-15",
+      "OptionB": "-13",
+      "OptionC": "-5",
+      "OptionD": "10",
+      "OptionE": "35",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "f′(x) = 2x + 10 = 0 ise x = −5. En küçük değer f(−5) = −15.",
+      "TemplateId": "MAT-TUREV-5",
+      "Parameters": {
+        "b": 10,
+        "c": 10
+      }
+    },
+    {
+      "Id": 176,
+      "TopicId": 8,
+      "Text": "∫₀³ 4x dx integralinin değeri kaçtır?",
+      "OptionA": "6",
+      "OptionB": "12",
+      "OptionC": "18",
+      "OptionD": "20",
+      "OptionE": "36",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "∫ 4x dx = 2x². Sınırlar yazılırsa 2 · 3² = 18.",
+      "TemplateId": "MAT-INT-1",
+      "Parameters": {
+        "a": 4,
+        "k": 3
+      }
+    },
+    {
+      "Id": 177,
+      "TopicId": 8,
+      "Text": "∫₁⁴ (3x² + 8x) dx integralinin değeri kaçtır?",
+      "OptionA": "63",
+      "OptionB": "123",
+      "OptionC": "128",
+      "OptionD": "143",
+      "OptionE": "249",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon F(x) = x³ + 4x². F(4) − F(1) = 128 − 5 = 123.",
+      "TemplateId": "MAT-INT-2",
+      "Parameters": {
+        "p": 1,
+        "q": 4,
+        "b": 4
+      }
+    },
+    {
+      "Id": 178,
+      "TopicId": 8,
+      "Text": "∫₀⁴ (3x² + 4) dx integralinin değeri kaçtır?",
+      "OptionA": "40",
+      "OptionB": "64",
+      "OptionC": "68",
+      "OptionD": "80",
+      "OptionE": "208",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon x³ + 4x. x = 4 için 4³ + 4 · 4 = 80.",
+      "TemplateId": "MAT-INT-3",
+      "Parameters": {
+        "a": 3,
+        "c": 4,
+        "k": 4
+      }
+    },
+    {
+      "Id": 179,
+      "TopicId": 8,
+      "Text": "y = x² parabolü ile y = 6x doğrusu arasında kalan kapalı bölgenin alanı kaç birimkaredir?",
+      "OptionA": "18",
+      "OptionB": "21",
+      "OptionC": "26",
+      "OptionD": "31",
+      "OptionE": "36",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Kesişim noktaları x = 0 ve x = 6. Alan ∫₀⁶ (6x − x²) dx = 6³/2 − 6³/3 = 6³/6 = 36.",
+      "TemplateId": "MAT-INT-4",
+      "Parameters": {
+        "m": 6
+      }
+    },
+    {
+      "Id": 180,
+      "TopicId": 8,
+      "Text": "∫₀⁴ 4x dx integralinin değeri kaçtır?",
+      "OptionA": "32",
+      "OptionB": "37",
+      "OptionC": "42",
+      "OptionD": "47",
+      "OptionE": "64",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "∫ 4x dx = 2x². Sınırlar yazılırsa 2 · 4² = 32.",
+      "TemplateId": "MAT-INT-1",
+      "Parameters": {
+        "a": 4,
+        "k": 4
+      }
+    },
+    {
+      "Id": 181,
+      "TopicId": 8,
+      "Text": "∫₂⁴ (3x² + 6x) dx integralinin değeri kaçtır?",
+      "OptionA": "92",
+      "OptionB": "102",
+      "OptionC": "112",
+      "OptionD": "122",
+      "OptionE": "204",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon F(x) = x³ + 3x². F(4) − F(2) = 112 − 20 = 92.",
+      "TemplateId": "MAT-INT-2",
+      "Parameters": {
+        "p": 2,
+        "q": 4,
+        "b": 3
+      }
+    },
+    {
+      "Id": 182,
+      "TopicId": 8,
+      "Text": "∫₀⁴ (9x² + 4) dx integralinin değeri kaçtır?",
+      "OptionA": "88",
+      "OptionB": "188",
+      "OptionC": "192",
+      "OptionD": "196",
+      "OptionE": "208",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon 3x³ + 4x. x = 4 için 3 · 4³ + 4 · 4 = 208.",
+      "TemplateId": "MAT-INT-3",
+      "Parameters": {
+        "a": 9,
+        "c": 4,
+        "k": 4
+      }
+    },
+    {
+      "Id": 183,
+      "TopicId": 8,
+      "Text": "y = x² parabolü ile y = 3x doğrusu arasında kalan kapalı bölgenin alanı kaç birimkaredir?",
+      "OptionA": "9/4",
+      "OptionB": "11/3",
+      "OptionC": "4",
+      "OptionD": "9/2",
+      "OptionE": "9",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Kesişim noktaları x = 0 ve x = 3. Alan ∫₀³ (3x − x²) dx = 3³/2 − 3³/3 = 3³/6 = 9/2.",
+      "TemplateId": "MAT-INT-4",
+      "Parameters": {
+        "m": 3
+      }
+    },
+    {
+      "Id": 184,
+      "TopicId": 8,
+      "Text": "∫₀⁵ 6x dx integralinin değeri kaçtır?",
+      "OptionA": "30",
+      "OptionB": "75",
+      "OptionC": "85",
+      "OptionD": "95",
+      "OptionE": "150",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "∫ 6x dx = 3x². Sınırlar yazılırsa 3 · 5² = 75.",
+      "TemplateId": "MAT-INT-1",
+      "Parameters": {
+        "a": 6,
+        "k": 5
+      }
+    },
+    {
+      "Id": 185,
+      "TopicId": 8,
+      "Text": "∫₂³ (3x² + 2x) dx integralinin değeri kaçtır?",
+      "OptionA": "17",
+      "OptionB": "19",
+      "OptionC": "24",
+      "OptionD": "36",
+      "OptionE": "62",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon F(x) = x³ + 1x². F(3) − F(2) = 36 − 12 = 24.",
+      "TemplateId": "MAT-INT-2",
+      "Parameters": {
+        "p": 2,
+        "q": 3,
+        "b": 1
+      }
+    },
+    {
+      "Id": 186,
+      "TopicId": 8,
+      "Text": "∫₀² (3x² + 5) dx integralinin değeri kaçtır?",
+      "OptionA": "8",
+      "OptionB": "13",
+      "OptionC": "16",
+      "OptionD": "18",
+      "OptionE": "34",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon x³ + 5x. x = 2 için 2³ + 5 · 2 = 18.",
+      "TemplateId": "MAT-INT-3",
+      "Parameters": {
+        "a": 3,
+        "c": 5,
+        "k": 2
+      }
+    },
+    {
+      "Id": 187,
+      "TopicId": 8,
+      "Text": "y = x² parabolü ile y = 5x doğrusu arasında kalan kapalı bölgenin alanı kaç birimkaredir?",
+      "OptionA": "125/12",
+      "OptionB": "25/2",
+      "OptionC": "41/2",
+      "OptionD": "62/3",
+      "OptionE": "125/6",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Kesişim noktaları x = 0 ve x = 5. Alan ∫₀⁵ (5x − x²) dx = 5³/2 − 5³/3 = 5³/6 = 125/6.",
+      "TemplateId": "MAT-INT-4",
+      "Parameters": {
+        "m": 5
+      }
+    },
+    {
+      "Id": 188,
+      "TopicId": 8,
+      "Text": "∫₀³ 2x dx integralinin değeri kaçtır?",
+      "OptionA": "9",
+      "OptionB": "10",
+      "OptionC": "11",
+      "OptionD": "12",
+      "OptionE": "18",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "∫ 2x dx = x². Sınırlar yazılırsa 1 · 3² = 9.",
+      "TemplateId": "MAT-INT-1",
+      "Parameters": {
+        "a": 2,
+        "k": 3
+      }
+    },
+    {
+      "Id": 189,
+      "TopicId": 8,
+      "Text": "∫₀¹ (3x² + 2x) dx integralinin değeri kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon F(x) = x³ + 1x². F(1) − F(0) = 2 − 0 = 2.",
+      "TemplateId": "MAT-INT-2",
+      "Parameters": {
+        "p": 0,
+        "q": 1,
+        "b": 1
+      }
+    },
+    {
+      "Id": 190,
+      "TopicId": 8,
+      "Text": "∫₀¹ (9x² + 2) dx integralinin değeri kaçtır?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "11",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon 3x³ + 2x. x = 1 için 3 · 1³ + 2 · 1 = 5.",
+      "TemplateId": "MAT-INT-3",
+      "Parameters": {
+        "a": 9,
+        "c": 2,
+        "k": 1
+      }
+    },
+    {
+      "Id": 191,
+      "TopicId": 8,
+      "Text": "y = x² parabolü ile y = 9x doğrusu arasında kalan kapalı bölgenin alanı kaç birimkaredir?",
+      "OptionA": "81/2",
+      "OptionB": "243/4",
+      "OptionC": "121",
+      "OptionD": "243/2",
+      "OptionE": "243",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Kesişim noktaları x = 0 ve x = 9. Alan ∫₀⁹ (9x − x²) dx = 9³/2 − 9³/3 = 9³/6 = 243/2.",
+      "TemplateId": "MAT-INT-4",
+      "Parameters": {
+        "m": 9
+      }
+    },
+    {
+      "Id": 192,
+      "TopicId": 8,
+      "Text": "∫₀⁴ 8x dx integralinin değeri kaçtır?",
+      "OptionA": "16",
+      "OptionB": "32",
+      "OptionC": "64",
+      "OptionD": "74",
+      "OptionE": "128",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "∫ 8x dx = 4x². Sınırlar yazılırsa 4 · 4² = 64.",
+      "TemplateId": "MAT-INT-1",
+      "Parameters": {
+        "a": 8,
+        "k": 4
+      }
+    },
+    {
+      "Id": 193,
+      "TopicId": 8,
+      "Text": "∫₀¹ (3x² + 4x) dx integralinin değeri kaçtır?",
+      "OptionA": "1",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "7",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon F(x) = x³ + 2x². F(1) − F(0) = 3 − 0 = 3.",
+      "TemplateId": "MAT-INT-2",
+      "Parameters": {
+        "p": 0,
+        "q": 1,
+        "b": 2
+      }
+    },
+    {
+      "Id": 194,
+      "TopicId": 8,
+      "Text": "∫₀⁴ (9x² + 5) dx integralinin değeri kaçtır?",
+      "OptionA": "212",
+      "OptionB": "232",
+      "OptionC": "252",
+      "OptionD": "272",
+      "OptionE": "596",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon 3x³ + 5x. x = 4 için 3 · 4³ + 5 · 4 = 212.",
+      "TemplateId": "MAT-INT-3",
+      "Parameters": {
+        "a": 9,
+        "c": 5,
+        "k": 4
+      }
+    },
+    {
+      "Id": 195,
+      "TopicId": 8,
+      "Text": "y = x² parabolü ile y = 2x doğrusu arasında kalan kapalı bölgenin alanı kaç birimkaredir?",
+      "OptionA": "2/3",
+      "OptionB": "7/6",
+      "OptionC": "6/5",
+      "OptionD": "5/4",
+      "OptionE": "4/3",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Kesişim noktaları x = 0 ve x = 2. Alan ∫₀² (2x − x²) dx = 2³/2 − 2³/3 = 2³/6 = 4/3.",
+      "TemplateId": "MAT-INT-4",
+      "Parameters": {
+        "m": 2
+      }
+    },
+    {
+      "Id": 196,
+      "TopicId": 8,
+      "Text": "∫₀¹ 2x dx integralinin değeri kaçtır?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "∫ 2x dx = x². Sınırlar yazılırsa 1 · 1² = 1.",
+      "TemplateId": "MAT-INT-1",
+      "Parameters": {
+        "a": 2,
+        "k": 1
+      }
+    },
+    {
+      "Id": 197,
+      "TopicId": 8,
+      "Text": "∫₀⁴ (3x² + 2x) dx integralinin değeri kaçtır?",
+      "OptionA": "64",
+      "OptionB": "80",
+      "OptionC": "90",
+      "OptionD": "100",
+      "OptionE": "208",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon F(x) = x³ + 1x². F(4) − F(0) = 80 − 0 = 80.",
+      "TemplateId": "MAT-INT-2",
+      "Parameters": {
+        "p": 0,
+        "q": 4,
+        "b": 1
+      }
+    },
+    {
+      "Id": 198,
+      "TopicId": 8,
+      "Text": "∫₀² (9x² + 3) dx integralinin değeri kaçtır?",
+      "OptionA": "24",
+      "OptionB": "25",
+      "OptionC": "27",
+      "OptionD": "30",
+      "OptionE": "78",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "İlkel fonksiyon 3x³ + 3x. x = 2 için 3 · 2³ + 3 · 2 = 30.",
+      "TemplateId": "MAT-INT-3",
+      "Parameters": {
+        "a": 9,
+        "c": 3,
+        "k": 2
+      }
+    },
+    {
+      "Id": 199,
+      "TopicId": 8,
+      "Text": "y = x² parabolü ile y = x doğrusu arasında kalan kapalı bölgenin alanı kaç birimkaredir?",
+      "OptionA": "1/12",
+      "OptionB": "1/7",
+      "OptionC": "1/6",
+      "OptionD": "1/3",
+      "OptionE": "1/2",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Kesişim noktaları x = 0 ve x = 1. Alan ∫₀¹ (x − x²) dx = 1³/2 − 1³/3 = 1³/6 = 1/6.",
+      "TemplateId": "MAT-INT-4",
+      "Parameters": {
+        "m": 1
+      }
+    },
+    {
+      "Id": 200,
+      "TopicId": 8,
+      "Text": "∫₀⁶ x dx integralinin değeri kaçtır?",
+      "OptionA": "1",
+      "OptionB": "3",
+      "OptionC": "6",
+      "OptionD": "16",
+      "OptionE": "18",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "∫ x dx = (1/2)x². Sınırlar yazılırsa (1/2) · 6² = 18.",
+      "TemplateId": "MAT-INT-1",
+      "Parameters": {
+        "a": 1,
+        "k": 6
+      }
+    },
+    {
+      "Id": 201,
+      "TopicId": 9,
+      "Text": "Sabit 15 m/s hızla hareket eden bir araç 20 saniyede kaç metre yol alır?",
+      "OptionA": "35",
+      "OptionB": "150",
+      "OptionC": "200",
+      "OptionD": "250",
+      "OptionE": "300",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Sabit hızlı harekette yol = hız · zaman = 15 · 20 = 300 m.",
+      "TemplateId": "FIZ-HAREKET-1",
+      "Parameters": {
+        "v": 15,
+        "t": 20
+      }
+    },
+    {
+      "Id": 202,
+      "TopicId": 9,
+      "Text": "Durgun hâlden harekete geçen bir cisim 5 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. Cisim 6 saniyede kaç metre yol alır?",
+      "OptionA": "30",
+      "OptionB": "90",
+      "OptionC": "100",
+      "OptionD": "110",
+      "OptionE": "180",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "x = ½ · a · t² = ½ · 5 · 6² = 90 m.",
+      "TemplateId": "FIZ-HAREKET-2",
+      "Parameters": {
+        "a": 5,
+        "t": 6
+      }
+    },
+    {
+      "Id": 203,
+      "TopicId": 9,
+      "Text": "4 m/s hızla giden bir araç 3 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. 10 saniye sonra aracın hızı kaç m/s olur?",
+      "OptionA": "34",
+      "OptionB": "39",
+      "OptionC": "44",
+      "OptionD": "120",
+      "OptionE": "154",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "v = v₀ + a · t = 4 + 3 · 10 = 34 m/s.",
+      "TemplateId": "FIZ-HAREKET-3",
+      "Parameters": {
+        "v0": 4,
+        "a": 3,
+        "t": 10
+      }
+    },
+    {
+      "Id": 204,
+      "TopicId": 9,
+      "Text": "Serbest bırakılan bir cisim 5 saniyede yere ulaşıyor. Cisim kaç metre yükseklikten bırakılmıştır? (g = 10 m/s²)",
+      "OptionA": "25",
+      "OptionB": "50",
+      "OptionC": "125",
+      "OptionD": "145",
+      "OptionE": "250",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "h = ½ · g · t² = ½ · 10 · 5² = 125 m.",
+      "TemplateId": "FIZ-HAREKET-4",
+      "Parameters": {
+        "t": 5
+      }
+    },
+    {
+      "Id": 205,
+      "TopicId": 9,
+      "Text": "180 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere ulaşır? (g = 10 m/s²)",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "18",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "h = 5t² olduğundan 180 = 5t², t² = 36, t = 6 s.",
+      "TemplateId": "FIZ-HAREKET-5",
+      "Parameters": {
+        "h": 180
+      }
+    },
+    {
+      "Id": 206,
+      "TopicId": 9,
+      "Text": "Sabit 12 m/s hızla hareket eden bir araç 8 saniyede kaç metre yol alır?",
+      "OptionA": "20",
+      "OptionB": "96",
+      "OptionC": "106",
+      "OptionD": "116",
+      "OptionE": "192",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "Sabit hızlı harekette yol = hız · zaman = 12 · 8 = 96 m.",
+      "TemplateId": "FIZ-HAREKET-1",
+      "Parameters": {
+        "v": 12,
+        "t": 8
+      }
+    },
+    {
+      "Id": 207,
+      "TopicId": 9,
+      "Text": "Durgun hâlden harekete geçen bir cisim 6 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. Cisim 7 saniyede kaç metre yol alır?",
+      "OptionA": "42",
+      "OptionB": "73,5",
+      "OptionC": "127",
+      "OptionD": "147",
+      "OptionE": "294",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "x = ½ · a · t² = ½ · 6 · 7² = 147 m.",
+      "TemplateId": "FIZ-HAREKET-2",
+      "Parameters": {
+        "a": 6,
+        "t": 7
+      }
+    },
+    {
+      "Id": 208,
+      "TopicId": 9,
+      "Text": "12 m/s hızla giden bir araç 5 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. 3 saniye sonra aracın hızı kaç m/s olur?",
+      "OptionA": "15",
+      "OptionB": "17",
+      "OptionC": "23",
+      "OptionD": "25",
+      "OptionE": "27",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "v = v₀ + a · t = 12 + 5 · 3 = 27 m/s.",
+      "TemplateId": "FIZ-HAREKET-3",
+      "Parameters": {
+        "v0": 12,
+        "a": 5,
+        "t": 3
+      }
+    },
+    {
+      "Id": 209,
+      "TopicId": 9,
+      "Text": "Serbest bırakılan bir cisim 3 saniyede yere ulaşıyor. Cisim kaç metre yükseklikten bırakılmıştır? (g = 10 m/s²)",
+      "OptionA": "45",
+      "OptionB": "50",
+      "OptionC": "55",
+      "OptionD": "60",
+      "OptionE": "90",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "h = ½ · g · t² = ½ · 10 · 3² = 45 m.",
+      "TemplateId": "FIZ-HAREKET-4",
+      "Parameters": {
+        "t": 3
+      }
+    },
+    {
+      "Id": 210,
+      "TopicId": 9,
+      "Text": "80 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere ulaşır? (g = 10 m/s²)",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "8",
+      "OptionE": "16",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "h = 5t² olduğundan 80 = 5t², t² = 16, t = 4 s.",
+      "TemplateId": "FIZ-HAREKET-5",
+      "Parameters": {
+        "h": 80
+      }
+    },
+    {
+      "Id": 211,
+      "TopicId": 9,
+      "Text": "Sabit 8 m/s hızla hareket eden bir araç 13 saniyede kaç metre yol alır?",
+      "OptionA": "21",
+      "OptionB": "104",
+      "OptionC": "114",
+      "OptionD": "124",
+      "OptionE": "208",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "Sabit hızlı harekette yol = hız · zaman = 8 · 13 = 104 m.",
+      "TemplateId": "FIZ-HAREKET-1",
+      "Parameters": {
+        "v": 8,
+        "t": 13
+      }
+    },
+    {
+      "Id": 212,
+      "TopicId": 9,
+      "Text": "Durgun hâlden harekete geçen bir cisim 3 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. Cisim 4 saniyede kaç metre yol alır?",
+      "OptionA": "24",
+      "OptionB": "26",
+      "OptionC": "28",
+      "OptionD": "30",
+      "OptionE": "48",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "x = ½ · a · t² = ½ · 3 · 4² = 24 m.",
+      "TemplateId": "FIZ-HAREKET-2",
+      "Parameters": {
+        "a": 3,
+        "t": 4
+      }
+    },
+    {
+      "Id": 213,
+      "TopicId": 9,
+      "Text": "16 m/s hızla giden bir araç 5 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. 6 saniye sonra aracın hızı kaç m/s olur?",
+      "OptionA": "21",
+      "OptionB": "30",
+      "OptionC": "36",
+      "OptionD": "41",
+      "OptionE": "46",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "v = v₀ + a · t = 16 + 5 · 6 = 46 m/s.",
+      "TemplateId": "FIZ-HAREKET-3",
+      "Parameters": {
+        "v0": 16,
+        "a": 5,
+        "t": 6
+      }
+    },
+    {
+      "Id": 214,
+      "TopicId": 9,
+      "Text": "Serbest bırakılan bir cisim 7 saniyede yere ulaşıyor. Cisim kaç metre yükseklikten bırakılmıştır? (g = 10 m/s²)",
+      "OptionA": "35",
+      "OptionB": "70",
+      "OptionC": "225",
+      "OptionD": "245",
+      "OptionE": "490",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "h = ½ · g · t² = ½ · 10 · 7² = 245 m.",
+      "TemplateId": "FIZ-HAREKET-4",
+      "Parameters": {
+        "t": 7
+      }
+    },
+    {
+      "Id": 215,
+      "TopicId": 9,
+      "Text": "125 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere ulaşır? (g = 10 m/s²)",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "12,5",
+      "OptionE": "25",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "h = 5t² olduğundan 125 = 5t², t² = 25, t = 5 s.",
+      "TemplateId": "FIZ-HAREKET-5",
+      "Parameters": {
+        "h": 125
+      }
+    },
+    {
+      "Id": 216,
+      "TopicId": 9,
+      "Text": "Sabit 20 m/s hızla hareket eden bir araç 3 saniyede kaç metre yol alır?",
+      "OptionA": "60",
+      "OptionB": "65",
+      "OptionC": "70",
+      "OptionD": "75",
+      "OptionE": "120",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Sabit hızlı harekette yol = hız · zaman = 20 · 3 = 60 m.",
+      "TemplateId": "FIZ-HAREKET-1",
+      "Parameters": {
+        "v": 20,
+        "t": 3
+      }
+    },
+    {
+      "Id": 217,
+      "TopicId": 9,
+      "Text": "Durgun hâlden harekete geçen bir cisim 5 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. Cisim 10 saniyede kaç metre yol alır?",
+      "OptionA": "50",
+      "OptionB": "125",
+      "OptionC": "250",
+      "OptionD": "270",
+      "OptionE": "500",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "x = ½ · a · t² = ½ · 5 · 10² = 250 m.",
+      "TemplateId": "FIZ-HAREKET-2",
+      "Parameters": {
+        "a": 5,
+        "t": 10
+      }
+    },
+    {
+      "Id": 218,
+      "TopicId": 9,
+      "Text": "11 m/s hızla giden bir araç 3 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. 3 saniye sonra aracın hızı kaç m/s olur?",
+      "OptionA": "9",
+      "OptionB": "14",
+      "OptionC": "18",
+      "OptionD": "20",
+      "OptionE": "99",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "v = v₀ + a · t = 11 + 3 · 3 = 20 m/s.",
+      "TemplateId": "FIZ-HAREKET-3",
+      "Parameters": {
+        "v0": 11,
+        "a": 3,
+        "t": 3
+      }
+    },
+    {
+      "Id": 219,
+      "TopicId": 9,
+      "Text": "Serbest bırakılan bir cisim 4 saniyede yere ulaşıyor. Cisim kaç metre yükseklikten bırakılmıştır? (g = 10 m/s²)",
+      "OptionA": "20",
+      "OptionB": "40",
+      "OptionC": "60",
+      "OptionD": "70",
+      "OptionE": "80",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "h = ½ · g · t² = ½ · 10 · 4² = 80 m.",
+      "TemplateId": "FIZ-HAREKET-4",
+      "Parameters": {
+        "t": 4
+      }
+    },
+    {
+      "Id": 220,
+      "TopicId": 9,
+      "Text": "45 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere ulaşır? (g = 10 m/s²)",
+      "OptionA": "2,25",
+      "OptionB": "3",
+      "OptionC": "4,5",
+      "OptionD": "6",
+      "OptionE": "9",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "h = 5t² olduğundan 45 = 5t², t² = 9, t = 3 s.",
+      "TemplateId": "FIZ-HAREKET-5",
+      "Parameters": {
+        "h": 45
+      }
+    },
+    {
+      "Id": 221,
+      "TopicId": 9,
+      "Text": "Sabit 13 m/s hızla hareket eden bir araç 2 saniyede kaç metre yol alır?",
+      "OptionA": "13",
+      "OptionB": "15",
+      "OptionC": "26",
+      "OptionD": "28",
+      "OptionE": "52",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "Sabit hızlı harekette yol = hız · zaman = 13 · 2 = 26 m.",
+      "TemplateId": "FIZ-HAREKET-1",
+      "Parameters": {
+        "v": 13,
+        "t": 2
+      }
+    },
+    {
+      "Id": 222,
+      "TopicId": 9,
+      "Text": "Durgun hâlden harekete geçen bir cisim 2 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. Cisim 5 saniyede kaç metre yol alır?",
+      "OptionA": "10",
+      "OptionB": "12,5",
+      "OptionC": "21",
+      "OptionD": "23",
+      "OptionE": "25",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "x = ½ · a · t² = ½ · 2 · 5² = 25 m.",
+      "TemplateId": "FIZ-HAREKET-2",
+      "Parameters": {
+        "a": 2,
+        "t": 5
+      }
+    },
+    {
+      "Id": 223,
+      "TopicId": 9,
+      "Text": "2 m/s hızla giden bir araç 5 m/s² büyüklüğünde sabit ivmeyle hızlanıyor. 7 saniye sonra aracın hızı kaç m/s olur?",
+      "OptionA": "35",
+      "OptionB": "37",
+      "OptionC": "42",
+      "OptionD": "70",
+      "OptionE": "124",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "v = v₀ + a · t = 2 + 5 · 7 = 37 m/s.",
+      "TemplateId": "FIZ-HAREKET-3",
+      "Parameters": {
+        "v0": 2,
+        "a": 5,
+        "t": 7
+      }
+    },
+    {
+      "Id": 224,
+      "TopicId": 9,
+      "Text": "Serbest bırakılan bir cisim 8 saniyede yere ulaşıyor. Cisim kaç metre yükseklikten bırakılmıştır? (g = 10 m/s²)",
+      "OptionA": "320",
+      "OptionB": "370",
+      "OptionC": "420",
+      "OptionD": "470",
+      "OptionE": "640",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "h = ½ · g · t² = ½ · 10 · 8² = 320 m.",
+      "TemplateId": "FIZ-HAREKET-4",
+      "Parameters": {
+        "t": 8
+      }
+    },
+    {
+      "Id": 225,
+      "TopicId": 9,
+      "Text": "245 m yükseklikten serbest bırakılan bir cisim kaç saniyede yere ulaşır? (g = 10 m/s²)",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "7",
+      "OptionE": "24,5",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "h = 5t² olduğundan 245 = 5t², t² = 49, t = 7 s.",
+      "TemplateId": "FIZ-HAREKET-5",
+      "Parameters": {
+        "h": 245
+      }
+    },
+    {
+      "Id": 226,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 10 kg kütleli bir cisme yatay doğrultuda 60 N büyüklüğünde kuvvet uygulanıyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "3",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "50",
+      "OptionE": "600",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "F = m · a eşitliğinden a = 60 / 10 = 6 m/s².",
+      "TemplateId": "FIZ-NEWTON-1",
+      "Parameters": {
+        "m": 10,
+        "f": 60
+      }
+    },
+    {
+      "Id": 227,
+      "TopicId": 10,
+      "Text": "Yatay düzlemde duran 7 kg kütleli bir cisme yatay doğrultuda 28 N büyüklüğünde kuvvet uygulanıyor. Cisim ile düzlem arasındaki sürtünme katsayısı 0,2 olduğuna göre cismin ivmesi kaç m/s² olur? (g = 10 m/s²)",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "6",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Sürtünme kuvveti k · m · g = 0,2 · 7 · 10 = 14 N. Net kuvvet 28 − 14 = 14 N, ivme 14 / 7 = 2 m/s².",
+      "TemplateId": "FIZ-NEWTON-2",
+      "Parameters": {
+        "m": 7,
+        "f": 28,
+        "k": 0.2
+      }
+    },
+    {
+      "Id": 228,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemde birbirine iple bağlı 6 kg ve 2 kg kütleli iki cisim vardır. 6 kg kütleli cisme yatay doğrultuda 16 N büyüklüğünde kuvvet uygulanarak cisimler birlikte çekiliyor. İpteki gerilme kuvveti kaç N'dur?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "16",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Sistemin ivmesi a = 16 / (6 + 2) = 2 m/s². İp, 2 kg kütleli cismi çeker: T = 2 · 2 = 4 N.",
+      "TemplateId": "FIZ-NEWTON-3",
+      "Parameters": {
+        "m1": 6,
+        "m2": 2,
+        "f": 16
+      }
+    },
+    {
+      "Id": 229,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 2 kg kütleli bir cisme aynı doğrultuda, zıt yönlü 20 N ve 16 N büyüklüğünde iki kuvvet etki ediyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "2",
+      "OptionB": "4",
+      "OptionC": "8",
+      "OptionD": "10",
+      "OptionE": "18",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Zıt yönlü kuvvetlerin bileşkesi 20 − 16 = 4 N. a = 4 / 2 = 2 m/s².",
+      "TemplateId": "FIZ-NEWTON-4",
+      "Parameters": {
+        "m": 2,
+        "f1": 20,
+        "f2": 16
+      }
+    },
+    {
+      "Id": 230,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 10 kg kütleli bir cisme yatay doğrultuda 20 N büyüklüğünde kuvvet uygulanıyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "10",
+      "OptionE": "200",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "F = m · a eşitliğinden a = 20 / 10 = 2 m/s².",
+      "TemplateId": "FIZ-NEWTON-1",
+      "Parameters": {
+        "m": 10,
+        "f": 20
+      }
+    },
+    {
+      "Id": 231,
+      "TopicId": 10,
+      "Text": "Yatay düzlemde duran 10 kg kütleli bir cisme yatay doğrultuda 80 N büyüklüğünde kuvvet uygulanıyor. Cisim ile düzlem arasındaki sürtünme katsayısı 0,2 olduğuna göre cismin ivmesi kaç m/s² olur? (g = 10 m/s²)",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Sürtünme kuvveti k · m · g = 0,2 · 10 · 10 = 20 N. Net kuvvet 80 − 20 = 60 N, ivme 60 / 10 = 6 m/s².",
+      "TemplateId": "FIZ-NEWTON-2",
+      "Parameters": {
+        "m": 10,
+        "f": 80,
+        "k": 0.2
+      }
+    },
+    {
+      "Id": 232,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemde birbirine iple bağlı 6 kg ve 4 kg kütleli iki cisim vardır. 6 kg kütleli cisme yatay doğrultuda 10 N büyüklüğünde kuvvet uygulanarak cisimler birlikte çekiliyor. İpteki gerilme kuvveti kaç N'dur?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "10",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Sistemin ivmesi a = 10 / (6 + 4) = 1 m/s². İp, 4 kg kütleli cismi çeker: T = 4 · 1 = 4 N.",
+      "TemplateId": "FIZ-NEWTON-3",
+      "Parameters": {
+        "m1": 6,
+        "m2": 4,
+        "f": 10
+      }
+    },
+    {
+      "Id": 233,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 4 kg kütleli bir cisme aynı doğrultuda, zıt yönlü 14 N ve 10 N büyüklüğünde iki kuvvet etki ediyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "2,5",
+      "OptionD": "3,5",
+      "OptionE": "6",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Zıt yönlü kuvvetlerin bileşkesi 14 − 10 = 4 N. a = 4 / 4 = 1 m/s².",
+      "TemplateId": "FIZ-NEWTON-4",
+      "Parameters": {
+        "m": 4,
+        "f1": 14,
+        "f2": 10
+      }
+    },
+    {
+      "Id": 234,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 10 kg kütleli bir cisme yatay doğrultuda 80 N büyüklüğünde kuvvet uygulanıyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "4",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "800",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "F = m · a eşitliğinden a = 80 / 10 = 8 m/s².",
+      "TemplateId": "FIZ-NEWTON-1",
+      "Parameters": {
+        "m": 10,
+        "f": 80
+      }
+    },
+    {
+      "Id": 235,
+      "TopicId": 10,
+      "Text": "Yatay düzlemde duran 4 kg kütleli bir cisme yatay doğrultuda 24 N büyüklüğünde kuvvet uygulanıyor. Cisim ile düzlem arasındaki sürtünme katsayısı 0,2 olduğuna göre cismin ivmesi kaç m/s² olur? (g = 10 m/s²)",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "6",
+      "OptionE": "8",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Sürtünme kuvveti k · m · g = 0,2 · 4 · 10 = 8 N. Net kuvvet 24 − 8 = 16 N, ivme 16 / 4 = 4 m/s².",
+      "TemplateId": "FIZ-NEWTON-2",
+      "Parameters": {
+        "m": 4,
+        "f": 24,
+        "k": 0.2
+      }
+    },
+    {
+      "Id": 236,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemde birbirine iple bağlı 1 kg ve 3 kg kütleli iki cisim vardır. 1 kg kütleli cisme yatay doğrultuda 4 N büyüklüğünde kuvvet uygulanarak cisimler birlikte çekiliyor. İpteki gerilme kuvveti kaç N'dur?",
+      "OptionA": "1",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Sistemin ivmesi a = 4 / (1 + 3) = 1 m/s². İp, 3 kg kütleli cismi çeker: T = 3 · 1 = 3 N.",
+      "TemplateId": "FIZ-NEWTON-3",
+      "Parameters": {
+        "m1": 1,
+        "m2": 3,
+        "f": 4
+      }
+    },
+    {
+      "Id": 237,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 3 kg kütleli bir cisme aynı doğrultuda, zıt yönlü 43 N ve 25 N büyüklüğünde iki kuvvet etki ediyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Zıt yönlü kuvvetlerin bileşkesi 43 − 25 = 18 N. a = 18 / 3 = 6 m/s².",
+      "TemplateId": "FIZ-NEWTON-4",
+      "Parameters": {
+        "m": 3,
+        "f1": 43,
+        "f2": 25
+      }
+    },
+    {
+      "Id": 238,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 2 kg kütleli bir cisme yatay doğrultuda 10 N büyüklüğünde kuvvet uygulanıyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "2,5",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "20",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "F = m · a eşitliğinden a = 10 / 2 = 5 m/s².",
+      "TemplateId": "FIZ-NEWTON-1",
+      "Parameters": {
+        "m": 2,
+        "f": 10
+      }
+    },
+    {
+      "Id": 239,
+      "TopicId": 10,
+      "Text": "Yatay düzlemde duran 2 kg kütleli bir cisme yatay doğrultuda 18 N büyüklüğünde kuvvet uygulanıyor. Cisim ile düzlem arasındaki sürtünme katsayısı 0,5 olduğuna göre cismin ivmesi kaç m/s² olur? (g = 10 m/s²)",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "9",
+      "OptionE": "14",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Sürtünme kuvveti k · m · g = 0,5 · 2 · 10 = 10 N. Net kuvvet 18 − 10 = 8 N, ivme 8 / 2 = 4 m/s².",
+      "TemplateId": "FIZ-NEWTON-2",
+      "Parameters": {
+        "m": 2,
+        "f": 18,
+        "k": 0.5
+      }
+    },
+    {
+      "Id": 240,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemde birbirine iple bağlı 5 kg ve 6 kg kütleli iki cisim vardır. 5 kg kütleli cisme yatay doğrultuda 55 N büyüklüğünde kuvvet uygulanarak cisimler birlikte çekiliyor. İpteki gerilme kuvveti kaç N'dur?",
+      "OptionA": "15",
+      "OptionB": "20",
+      "OptionC": "25",
+      "OptionD": "27,5",
+      "OptionE": "30",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Sistemin ivmesi a = 55 / (5 + 6) = 5 m/s². İp, 6 kg kütleli cismi çeker: T = 6 · 5 = 30 N.",
+      "TemplateId": "FIZ-NEWTON-3",
+      "Parameters": {
+        "m1": 5,
+        "m2": 6,
+        "f": 55
+      }
+    },
+    {
+      "Id": 241,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 3 kg kütleli bir cisme aynı doğrultuda, zıt yönlü 30 N ve 27 N büyüklüğünde iki kuvvet etki ediyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "9",
+      "OptionD": "10",
+      "OptionE": "19",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Zıt yönlü kuvvetlerin bileşkesi 30 − 27 = 3 N. a = 3 / 3 = 1 m/s².",
+      "TemplateId": "FIZ-NEWTON-4",
+      "Parameters": {
+        "m": 3,
+        "f1": 30,
+        "f2": 27
+      }
+    },
+    {
+      "Id": 242,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 2 kg kütleli bir cisme yatay doğrultuda 6 N büyüklüğünde kuvvet uygulanıyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "1",
+      "OptionB": "1,5",
+      "OptionC": "2",
+      "OptionD": "3",
+      "OptionE": "12",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "F = m · a eşitliğinden a = 6 / 2 = 3 m/s².",
+      "TemplateId": "FIZ-NEWTON-1",
+      "Parameters": {
+        "m": 2,
+        "f": 6
+      }
+    },
+    {
+      "Id": 243,
+      "TopicId": 10,
+      "Text": "Yatay düzlemde duran 5 kg kütleli bir cisme yatay doğrultuda 30 N büyüklüğünde kuvvet uygulanıyor. Cisim ile düzlem arasındaki sürtünme katsayısı 0,5 olduğuna göre cismin ivmesi kaç m/s² olur? (g = 10 m/s²)",
+      "OptionA": "0,5",
+      "OptionB": "1",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "11",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Sürtünme kuvveti k · m · g = 0,5 · 5 · 10 = 25 N. Net kuvvet 30 − 25 = 5 N, ivme 5 / 5 = 1 m/s².",
+      "TemplateId": "FIZ-NEWTON-2",
+      "Parameters": {
+        "m": 5,
+        "f": 30,
+        "k": 0.5
+      }
+    },
+    {
+      "Id": 244,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemde birbirine iple bağlı 5 kg ve 4 kg kütleli iki cisim vardır. 5 kg kütleli cisme yatay doğrultuda 45 N büyüklüğünde kuvvet uygulanarak cisimler birlikte çekiliyor. İpteki gerilme kuvveti kaç N'dur?",
+      "OptionA": "16",
+      "OptionB": "18",
+      "OptionC": "20",
+      "OptionD": "25",
+      "OptionE": "45",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Sistemin ivmesi a = 45 / (5 + 4) = 5 m/s². İp, 4 kg kütleli cismi çeker: T = 4 · 5 = 20 N.",
+      "TemplateId": "FIZ-NEWTON-3",
+      "Parameters": {
+        "m1": 5,
+        "m2": 4,
+        "f": 45
+      }
+    },
+    {
+      "Id": 245,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 9 kg kütleli bir cisme aynı doğrultuda, zıt yönlü 58 N ve 4 N büyüklüğünde iki kuvvet etki ediyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Zıt yönlü kuvvetlerin bileşkesi 58 − 4 = 54 N. a = 54 / 9 = 6 m/s².",
+      "TemplateId": "FIZ-NEWTON-4",
+      "Parameters": {
+        "m": 9,
+        "f1": 58,
+        "f2": 4
+      }
+    },
+    {
+      "Id": 246,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 6 kg kütleli bir cisme yatay doğrultuda 6 N büyüklüğünde kuvvet uygulanıyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "36",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "F = m · a eşitliğinden a = 6 / 6 = 1 m/s².",
+      "TemplateId": "FIZ-NEWTON-1",
+      "Parameters": {
+        "m": 6,
+        "f": 6
+      }
+    },
+    {
+      "Id": 247,
+      "TopicId": 10,
+      "Text": "Yatay düzlemde duran 3 kg kütleli bir cisme yatay doğrultuda 18 N büyüklüğünde kuvvet uygulanıyor. Cisim ile düzlem arasındaki sürtünme katsayısı 0,5 olduğuna göre cismin ivmesi kaç m/s² olur? (g = 10 m/s²)",
+      "OptionA": "0,5",
+      "OptionB": "1",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "11",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Sürtünme kuvveti k · m · g = 0,5 · 3 · 10 = 15 N. Net kuvvet 18 − 15 = 3 N, ivme 3 / 3 = 1 m/s².",
+      "TemplateId": "FIZ-NEWTON-2",
+      "Parameters": {
+        "m": 3,
+        "f": 18,
+        "k": 0.5
+      }
+    },
+    {
+      "Id": 248,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemde birbirine iple bağlı 6 kg ve 2 kg kütleli iki cisim vardır. 6 kg kütleli cisme yatay doğrultuda 32 N büyüklüğünde kuvvet uygulanarak cisimler birlikte çekiliyor. İpteki gerilme kuvveti kaç N'dur?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "32",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Sistemin ivmesi a = 32 / (6 + 2) = 4 m/s². İp, 2 kg kütleli cismi çeker: T = 2 · 4 = 8 N.",
+      "TemplateId": "FIZ-NEWTON-3",
+      "Parameters": {
+        "m1": 6,
+        "m2": 2,
+        "f": 32
+      }
+    },
+    {
+      "Id": 249,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 9 kg kütleli bir cisme aynı doğrultuda, zıt yönlü 57 N ve 12 N büyüklüğünde iki kuvvet etki ediyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Zıt yönlü kuvvetlerin bileşkesi 57 − 12 = 45 N. a = 45 / 9 = 5 m/s².",
+      "TemplateId": "FIZ-NEWTON-4",
+      "Parameters": {
+        "m": 9,
+        "f1": 57,
+        "f2": 12
+      }
+    },
+    {
+      "Id": 250,
+      "TopicId": 10,
+      "Text": "Sürtünmesiz yatay düzlemdeki 2 kg kütleli bir cisme yatay doğrultuda 16 N büyüklüğünde kuvvet uygulanıyor. Cismin ivmesi kaç m/s² olur?",
+      "OptionA": "4",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "14",
+      "OptionE": "32",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "F = m · a eşitliğinden a = 16 / 2 = 8 m/s².",
+      "TemplateId": "FIZ-NEWTON-1",
+      "Parameters": {
+        "m": 2,
+        "f": 16
+      }
+    },
+    {
+      "Id": 251,
+      "TopicId": 11,
+      "Text": "Bir cisme hareket doğrultusunda 45 N büyüklüğünde sabit bir kuvvet uygulanarak cisim 3 m yer değiştiriyor. Kuvvetin yaptığı iş kaç J'dür?",
+      "OptionA": "48",
+      "OptionB": "67,5",
+      "OptionC": "115",
+      "OptionD": "135",
+      "OptionE": "270",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "W = F · d = 45 · 3 = 135 J.",
+      "TemplateId": "FIZ-ENERJI-1",
+      "Parameters": {
+        "f": 45,
+        "d": 3
+      }
+    },
+    {
+      "Id": 252,
+      "TopicId": 11,
+      "Text": "4 kg kütleli bir cisim 8 m/s hızla hareket etmektedir. Cismin kinetik enerjisi kaç J'dür?",
+      "OptionA": "16",
+      "OptionB": "32",
+      "OptionC": "88",
+      "OptionD": "108",
+      "OptionE": "128",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Eₖ = ½ · m · v² = ½ · 4 · 8² = 128 J.",
+      "TemplateId": "FIZ-ENERJI-2",
+      "Parameters": {
+        "m": 4,
+        "v": 8
+      }
+    },
+    {
+      "Id": 253,
+      "TopicId": 11,
+      "Text": "20 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı kaç m/s'dir? (g = 10 m/s², hava direnci önemsiz)",
+      "OptionA": "10",
+      "OptionB": "20",
+      "OptionC": "22",
+      "OptionD": "40",
+      "OptionE": "200",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Enerji korunumu: m · g · h = ½ · m · v². v² = 2 · 10 · 20 = 400, v = 20 m/s.",
+      "TemplateId": "FIZ-ENERJI-3",
+      "Parameters": {
+        "h": 20
+      }
+    },
+    {
+      "Id": 254,
+      "TopicId": 11,
+      "Text": "90 N büyüklüğündeki sabit bir kuvvet, bir cismi 2 saniyede kuvvet doğrultusunda 30 m hareket ettiriyor. Kuvvetin ortalama gücü kaç watt'tır?",
+      "OptionA": "6",
+      "OptionB": "1150",
+      "OptionC": "1350",
+      "OptionD": "2700",
+      "OptionE": "5400",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "İş W = 90 · 30 = 2700 J. Güç P = W / t = 2700 / 2 = 1350 W.",
+      "TemplateId": "FIZ-ENERJI-4",
+      "Parameters": {
+        "f": 90,
+        "d": 30,
+        "t": 2
+      }
+    },
+    {
+      "Id": 255,
+      "TopicId": 11,
+      "Text": "Bir motor, 90 kg kütleli bir yükü 8 saniyede sabit hızla 14 m yükseğe çıkarıyor. Motorun gücü kaç watt'tır? (g = 10 m/s²)",
+      "OptionA": "1575",
+      "OptionB": "1775",
+      "OptionC": "1975",
+      "OptionD": "2175",
+      "OptionE": "12600",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "Yapılan iş potansiyel enerji artışıdır: m · g · h = 90 · 10 · 14 = 12600 J. Güç 12600 / 8 = 1575 W.",
+      "TemplateId": "FIZ-ENERJI-5",
+      "Parameters": {
+        "m": 90,
+        "h": 14,
+        "t": 8
+      }
+    },
+    {
+      "Id": 256,
+      "TopicId": 11,
+      "Text": "Bir cisme hareket doğrultusunda 35 N büyüklüğünde sabit bir kuvvet uygulanarak cisim 10 m yer değiştiriyor. Kuvvetin yaptığı iş kaç J'dür?",
+      "OptionA": "350",
+      "OptionB": "400",
+      "OptionC": "450",
+      "OptionD": "500",
+      "OptionE": "700",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "W = F · d = 35 · 10 = 350 J.",
+      "TemplateId": "FIZ-ENERJI-1",
+      "Parameters": {
+        "f": 35,
+        "d": 10
+      }
+    },
+    {
+      "Id": 257,
+      "TopicId": 11,
+      "Text": "8 kg kütleli bir cisim 5 m/s hızla hareket etmektedir. Cismin kinetik enerjisi kaç J'dür?",
+      "OptionA": "20",
+      "OptionB": "40",
+      "OptionC": "90",
+      "OptionD": "100",
+      "OptionE": "200",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "Eₖ = ½ · m · v² = ½ · 8 · 5² = 100 J.",
+      "TemplateId": "FIZ-ENERJI-2",
+      "Parameters": {
+        "m": 8,
+        "v": 5
+      }
+    },
+    {
+      "Id": 258,
+      "TopicId": 11,
+      "Text": "180 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı kaç m/s'dir? (g = 10 m/s², hava direnci önemsiz)",
+      "OptionA": "30",
+      "OptionB": "60",
+      "OptionC": "120",
+      "OptionD": "360",
+      "OptionE": "1800",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Enerji korunumu: m · g · h = ½ · m · v². v² = 2 · 10 · 180 = 3600, v = 60 m/s.",
+      "TemplateId": "FIZ-ENERJI-3",
+      "Parameters": {
+        "h": 180
+      }
+    },
+    {
+      "Id": 259,
+      "TopicId": 11,
+      "Text": "70 N büyüklüğündeki sabit bir kuvvet, bir cismi 2 saniyede kuvvet doğrultusunda 4 m hareket ettiriyor. Kuvvetin ortalama gücü kaç watt'tır?",
+      "OptionA": "35",
+      "OptionB": "80",
+      "OptionC": "100",
+      "OptionD": "120",
+      "OptionE": "140",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "İş W = 70 · 4 = 280 J. Güç P = W / t = 280 / 2 = 140 W.",
+      "TemplateId": "FIZ-ENERJI-4",
+      "Parameters": {
+        "f": 70,
+        "d": 4,
+        "t": 2
+      }
+    },
+    {
+      "Id": 260,
+      "TopicId": 11,
+      "Text": "Bir motor, 100 kg kütleli bir yükü 20 saniyede sabit hızla 12 m yükseğe çıkarıyor. Motorun gücü kaç watt'tır? (g = 10 m/s²)",
+      "OptionA": "60",
+      "OptionB": "550",
+      "OptionC": "600",
+      "OptionD": "650",
+      "OptionE": "12000",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Yapılan iş potansiyel enerji artışıdır: m · g · h = 100 · 10 · 12 = 12000 J. Güç 12000 / 20 = 600 W.",
+      "TemplateId": "FIZ-ENERJI-5",
+      "Parameters": {
+        "m": 100,
+        "h": 12,
+        "t": 20
+      }
+    },
+    {
+      "Id": 261,
+      "TopicId": 11,
+      "Text": "Bir cisme hareket doğrultusunda 50 N büyüklüğünde sabit bir kuvvet uygulanarak cisim 14 m yer değiştiriyor. Kuvvetin yaptığı iş kaç J'dür?",
+      "OptionA": "64",
+      "OptionB": "350",
+      "OptionC": "700",
+      "OptionD": "800",
+      "OptionE": "1400",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "W = F · d = 50 · 14 = 700 J.",
+      "TemplateId": "FIZ-ENERJI-1",
+      "Parameters": {
+        "f": 50,
+        "d": 14
+      }
+    },
+    {
+      "Id": 262,
+      "TopicId": 11,
+      "Text": "9 kg kütleli bir cisim 4 m/s hızla hareket etmektedir. Cismin kinetik enerjisi kaç J'dür?",
+      "OptionA": "18",
+      "OptionB": "36",
+      "OptionC": "62",
+      "OptionD": "72",
+      "OptionE": "144",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "Eₖ = ½ · m · v² = ½ · 9 · 4² = 72 J.",
+      "TemplateId": "FIZ-ENERJI-2",
+      "Parameters": {
+        "m": 9,
+        "v": 4
+      }
+    },
+    {
+      "Id": 263,
+      "TopicId": 11,
+      "Text": "45 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı kaç m/s'dir? (g = 10 m/s², hava direnci önemsiz)",
+      "OptionA": "30",
+      "OptionB": "35",
+      "OptionC": "60",
+      "OptionD": "90",
+      "OptionE": "450",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Enerji korunumu: m · g · h = ½ · m · v². v² = 2 · 10 · 45 = 900, v = 30 m/s.",
+      "TemplateId": "FIZ-ENERJI-3",
+      "Parameters": {
+        "h": 45
+      }
+    },
+    {
+      "Id": 264,
+      "TopicId": 11,
+      "Text": "100 N büyüklüğündeki sabit bir kuvvet, bir cismi 10 saniyede kuvvet doğrultusunda 10 m hareket ettiriyor. Kuvvetin ortalama gücü kaç watt'tır?",
+      "OptionA": "90",
+      "OptionB": "100",
+      "OptionC": "110",
+      "OptionD": "1000",
+      "OptionE": "10000",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "İş W = 100 · 10 = 1000 J. Güç P = W / t = 1000 / 10 = 100 W.",
+      "TemplateId": "FIZ-ENERJI-4",
+      "Parameters": {
+        "f": 100,
+        "d": 10,
+        "t": 10
+      }
+    },
+    {
+      "Id": 265,
+      "TopicId": 11,
+      "Text": "Bir motor, 50 kg kütleli bir yükü 4 saniyede sabit hızla 7 m yükseğe çıkarıyor. Motorun gücü kaç watt'tır? (g = 10 m/s²)",
+      "OptionA": "87,5",
+      "OptionB": "575",
+      "OptionC": "675",
+      "OptionD": "775",
+      "OptionE": "875",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Yapılan iş potansiyel enerji artışıdır: m · g · h = 50 · 10 · 7 = 3500 J. Güç 3500 / 4 = 875 W.",
+      "TemplateId": "FIZ-ENERJI-5",
+      "Parameters": {
+        "m": 50,
+        "h": 7,
+        "t": 4
+      }
+    },
+    {
+      "Id": 266,
+      "TopicId": 11,
+      "Text": "Bir cisme hareket doğrultusunda 25 N büyüklüğünde sabit bir kuvvet uygulanarak cisim 14 m yer değiştiriyor. Kuvvetin yaptığı iş kaç J'dür?",
+      "OptionA": "39",
+      "OptionB": "175",
+      "OptionC": "300",
+      "OptionD": "350",
+      "OptionE": "700",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "W = F · d = 25 · 14 = 350 J.",
+      "TemplateId": "FIZ-ENERJI-1",
+      "Parameters": {
+        "f": 25,
+        "d": 14
+      }
+    },
+    {
+      "Id": 267,
+      "TopicId": 11,
+      "Text": "3 kg kütleli bir cisim 4 m/s hızla hareket etmektedir. Cismin kinetik enerjisi kaç J'dür?",
+      "OptionA": "24",
+      "OptionB": "26",
+      "OptionC": "28",
+      "OptionD": "30",
+      "OptionE": "48",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Eₖ = ½ · m · v² = ½ · 3 · 4² = 24 J.",
+      "TemplateId": "FIZ-ENERJI-2",
+      "Parameters": {
+        "m": 3,
+        "v": 4
+      }
+    },
+    {
+      "Id": 268,
+      "TopicId": 11,
+      "Text": "80 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı kaç m/s'dir? (g = 10 m/s², hava direnci önemsiz)",
+      "OptionA": "20",
+      "OptionB": "25",
+      "OptionC": "30",
+      "OptionD": "35",
+      "OptionE": "40",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Enerji korunumu: m · g · h = ½ · m · v². v² = 2 · 10 · 80 = 1600, v = 40 m/s.",
+      "TemplateId": "FIZ-ENERJI-3",
+      "Parameters": {
+        "h": 80
+      }
+    },
+    {
+      "Id": 269,
+      "TopicId": 11,
+      "Text": "40 N büyüklüğündeki sabit bir kuvvet, bir cismi 4 saniyede kuvvet doğrultusunda 26 m hareket ettiriyor. Kuvvetin ortalama gücü kaç watt'tır?",
+      "OptionA": "240",
+      "OptionB": "260",
+      "OptionC": "280",
+      "OptionD": "1040",
+      "OptionE": "4160",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "İş W = 40 · 26 = 1040 J. Güç P = W / t = 1040 / 4 = 260 W.",
+      "TemplateId": "FIZ-ENERJI-4",
+      "Parameters": {
+        "f": 40,
+        "d": 26,
+        "t": 4
+      }
+    },
+    {
+      "Id": 270,
+      "TopicId": 11,
+      "Text": "Bir motor, 90 kg kütleli bir yükü 10 saniyede sabit hızla 3 m yükseğe çıkarıyor. Motorun gücü kaç watt'tır? (g = 10 m/s²)",
+      "OptionA": "27",
+      "OptionB": "250",
+      "OptionC": "270",
+      "OptionD": "2700",
+      "OptionE": "3000",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Yapılan iş potansiyel enerji artışıdır: m · g · h = 90 · 10 · 3 = 2700 J. Güç 2700 / 10 = 270 W.",
+      "TemplateId": "FIZ-ENERJI-5",
+      "Parameters": {
+        "m": 90,
+        "h": 3,
+        "t": 10
+      }
+    },
+    {
+      "Id": 271,
+      "TopicId": 11,
+      "Text": "Bir cisme hareket doğrultusunda 40 N büyüklüğünde sabit bir kuvvet uygulanarak cisim 5 m yer değiştiriyor. Kuvvetin yaptığı iş kaç J'dür?",
+      "OptionA": "45",
+      "OptionB": "200",
+      "OptionC": "220",
+      "OptionD": "240",
+      "OptionE": "400",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "W = F · d = 40 · 5 = 200 J.",
+      "TemplateId": "FIZ-ENERJI-1",
+      "Parameters": {
+        "f": 40,
+        "d": 5
+      }
+    },
+    {
+      "Id": 272,
+      "TopicId": 11,
+      "Text": "6 kg kütleli bir cisim 9 m/s hızla hareket etmektedir. Cismin kinetik enerjisi kaç J'dür?",
+      "OptionA": "27",
+      "OptionB": "54",
+      "OptionC": "223",
+      "OptionD": "243",
+      "OptionE": "486",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "Eₖ = ½ · m · v² = ½ · 6 · 9² = 243 J.",
+      "TemplateId": "FIZ-ENERJI-2",
+      "Parameters": {
+        "m": 6,
+        "v": 9
+      }
+    },
+    {
+      "Id": 273,
+      "TopicId": 11,
+      "Text": "5 m yükseklikten serbest bırakılan bir cismin yere çarpma hızı kaç m/s'dir? (g = 10 m/s², hava direnci önemsiz)",
+      "OptionA": "5",
+      "OptionB": "7",
+      "OptionC": "8",
+      "OptionD": "9",
+      "OptionE": "10",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Enerji korunumu: m · g · h = ½ · m · v². v² = 2 · 10 · 5 = 100, v = 10 m/s.",
+      "TemplateId": "FIZ-ENERJI-3",
+      "Parameters": {
+        "h": 5
+      }
+    },
+    {
+      "Id": 274,
+      "TopicId": 11,
+      "Text": "90 N büyüklüğündeki sabit bir kuvvet, bir cismi 3 saniyede kuvvet doğrultusunda 17 m hareket ettiriyor. Kuvvetin ortalama gücü kaç watt'tır?",
+      "OptionA": "410",
+      "OptionB": "460",
+      "OptionC": "510",
+      "OptionD": "1530",
+      "OptionE": "4590",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "İş W = 90 · 17 = 1530 J. Güç P = W / t = 1530 / 3 = 510 W.",
+      "TemplateId": "FIZ-ENERJI-4",
+      "Parameters": {
+        "f": 90,
+        "d": 17,
+        "t": 3
+      }
+    },
+    {
+      "Id": 275,
+      "TopicId": 11,
+      "Text": "Bir motor, 20 kg kütleli bir yükü 4 saniyede sabit hızla 3 m yükseğe çıkarıyor. Motorun gücü kaç watt'tır? (g = 10 m/s²)",
+      "OptionA": "150",
+      "OptionB": "170",
+      "OptionC": "190",
+      "OptionD": "210",
+      "OptionE": "600",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "Yapılan iş potansiyel enerji artışıdır: m · g · h = 20 · 10 · 3 = 600 J. Güç 600 / 4 = 150 W.",
+      "TemplateId": "FIZ-ENERJI-5",
+      "Parameters": {
+        "m": 20,
+        "h": 3,
+        "t": 4
+      }
+    },
+    {
+      "Id": 276,
+      "TopicId": 12,
+      "Text": "Ağırlığı 990 N olan bir cisim, 3 m² büyüklüğündeki yüzeyi üzerine yatay zemine konuluyor. Cismin zemine yaptığı basınç kaç pascaldır?",
+      "OptionA": "280",
+      "OptionB": "330",
+      "OptionC": "990",
+      "OptionD": "993",
+      "OptionE": "2970",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "P = F / A = 990 / 3 = 330 Pa.",
+      "TemplateId": "FIZ-BASINC-1",
+      "Parameters": {
+        "f": 990,
+        "a": 3
+      }
+    },
+    {
+      "Id": 277,
+      "TopicId": 12,
+      "Text": "Özkütlesi 1000 kg/m³ olan bir sıvının serbest yüzeyinden 10 m derinlikteki bir noktada sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "10000",
+      "OptionB": "11000",
+      "OptionC": "80000",
+      "OptionD": "90000",
+      "OptionE": "100000",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "P = d · g · h = 1000 · 10 · 10 = 100000 Pa.",
+      "TemplateId": "FIZ-BASINC-2",
+      "Parameters": {
+        "d": 1000,
+        "h": 10
+      }
+    },
+    {
+      "Id": 278,
+      "TopicId": 12,
+      "Text": "Bir sıvının serbest yüzeyinden 1 m derinlikteki bir noktada sıvı basıncı 8000 Pa olarak ölçülüyor. Sıvının özkütlesi kaç kg/m³'tür? (g = 10 m/s²)",
+      "OptionA": "800",
+      "OptionB": "900",
+      "OptionC": "1000",
+      "OptionD": "1100",
+      "OptionE": "8000",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "P = d · g · h eşitliğinden d = 8000 / (10 · 1) = 800 kg/m³.",
+      "TemplateId": "FIZ-BASINC-3",
+      "Parameters": {
+        "p": 8000,
+        "h": 1
+      }
+    },
+    {
+      "Id": 279,
+      "TopicId": 12,
+      "Text": "Bir kapta birbirine karışmayan iki sıvı vardır. Üstte özkütlesi 800 kg/m³ olan 2 m yüksekliğinde, altta özkütlesi 1200 kg/m³ olan 3 m yüksekliğinde sıvı bulunmaktadır. Kabın tabanındaki sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "36000",
+      "OptionB": "40000",
+      "OptionC": "48000",
+      "OptionD": "52000",
+      "OptionE": "60000",
+      "CorrectOption": "D",
+      "Difficulty": 3,
+      "Explanation": "Basınçlar toplanır: 10 · (1200 · 3 + 800 · 2) = 52000 Pa.",
+      "TemplateId": "FIZ-BASINC-4",
+      "Parameters": {
+        "d1": 1200,
+        "h1": 3,
+        "d2": 800,
+        "h2": 2
+      }
+    },
+    {
+      "Id": 280,
+      "TopicId": 12,
+      "Text": "Ağırlığı 20 N olan bir cisim, 1 m² büyüklüğündeki yüzeyi üzerine yatay zemine konuluyor. Cismin zemine yaptığı basınç kaç pascaldır?",
+      "OptionA": "16",
+      "OptionB": "18",
+      "OptionC": "20",
+      "OptionD": "21",
+      "OptionE": "22",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "P = F / A = 20 / 1 = 20 Pa.",
+      "TemplateId": "FIZ-BASINC-1",
+      "Parameters": {
+        "f": 20,
+        "a": 1
+      }
+    },
+    {
+      "Id": 281,
+      "TopicId": 12,
+      "Text": "Özkütlesi 800 kg/m³ olan bir sıvının serbest yüzeyinden 2 m derinlikteki bir noktada sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "1600",
+      "OptionB": "8000",
+      "OptionC": "16000",
+      "OptionD": "18000",
+      "OptionE": "20000",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "P = d · g · h = 800 · 10 · 2 = 16000 Pa.",
+      "TemplateId": "FIZ-BASINC-2",
+      "Parameters": {
+        "d": 800,
+        "h": 2
+      }
+    },
+    {
+      "Id": 282,
+      "TopicId": 12,
+      "Text": "Bir sıvının serbest yüzeyinden 4 m derinlikteki bir noktada sıvı basıncı 80000 Pa olarak ölçülüyor. Sıvının özkütlesi kaç kg/m³'tür? (g = 10 m/s²)",
+      "OptionA": "1400",
+      "OptionB": "1600",
+      "OptionC": "1800",
+      "OptionD": "2000",
+      "OptionE": "20000",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "P = d · g · h eşitliğinden d = 80000 / (10 · 4) = 2000 kg/m³.",
+      "TemplateId": "FIZ-BASINC-3",
+      "Parameters": {
+        "p": 80000,
+        "h": 4
+      }
+    },
+    {
+      "Id": 283,
+      "TopicId": 12,
+      "Text": "Bir kapta birbirine karışmayan iki sıvı vardır. Üstte özkütlesi 600 kg/m³ olan 3 m yüksekliğinde, altta özkütlesi 1200 kg/m³ olan 1 m yüksekliğinde sıvı bulunmaktadır. Kabın tabanındaki sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "30000",
+      "OptionB": "35000",
+      "OptionC": "40000",
+      "OptionD": "42000",
+      "OptionE": "48000",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "Basınçlar toplanır: 10 · (1200 · 1 + 600 · 3) = 30000 Pa.",
+      "TemplateId": "FIZ-BASINC-4",
+      "Parameters": {
+        "d1": 1200,
+        "h1": 1,
+        "d2": 600,
+        "h2": 3
+      }
+    },
+    {
+      "Id": 284,
+      "TopicId": 12,
+      "Text": "Ağırlığı 290 N olan bir cisim, 1 m² büyüklüğündeki yüzeyi üzerine yatay zemine konuluyor. Cismin zemine yaptığı basınç kaç pascaldır?",
+      "OptionA": "90",
+      "OptionB": "140",
+      "OptionC": "190",
+      "OptionD": "240",
+      "OptionE": "290",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "P = F / A = 290 / 1 = 290 Pa.",
+      "TemplateId": "FIZ-BASINC-1",
+      "Parameters": {
+        "f": 290,
+        "a": 1
+      }
+    },
+    {
+      "Id": 285,
+      "TopicId": 12,
+      "Text": "Özkütlesi 1200 kg/m³ olan bir sıvının serbest yüzeyinden 6 m derinlikteki bir noktada sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "7200",
+      "OptionB": "72000",
+      "OptionC": "82000",
+      "OptionD": "92000",
+      "OptionE": "102000",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "P = d · g · h = 1200 · 10 · 6 = 72000 Pa.",
+      "TemplateId": "FIZ-BASINC-2",
+      "Parameters": {
+        "d": 1200,
+        "h": 6
+      }
+    },
+    {
+      "Id": 286,
+      "TopicId": 12,
+      "Text": "Bir sıvının serbest yüzeyinden 5 m derinlikteki bir noktada sıvı basıncı 60000 Pa olarak ölçülüyor. Sıvının özkütlesi kaç kg/m³'tür? (g = 10 m/s²)",
+      "OptionA": "800",
+      "OptionB": "900",
+      "OptionC": "1000",
+      "OptionD": "1100",
+      "OptionE": "1200",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "P = d · g · h eşitliğinden d = 60000 / (10 · 5) = 1200 kg/m³.",
+      "TemplateId": "FIZ-BASINC-3",
+      "Parameters": {
+        "p": 60000,
+        "h": 5
+      }
+    },
+    {
+      "Id": 287,
+      "TopicId": 12,
+      "Text": "Bir kapta birbirine karışmayan iki sıvı vardır. Üstte özkütlesi 600 kg/m³ olan 4 m yüksekliğinde, altta özkütlesi 1000 kg/m³ olan 2 m yüksekliğinde sıvı bulunmaktadır. Kabın tabanındaki sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "36000",
+      "OptionB": "44000",
+      "OptionC": "49000",
+      "OptionD": "52000",
+      "OptionE": "60000",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Basınçlar toplanır: 10 · (1000 · 2 + 600 · 4) = 44000 Pa.",
+      "TemplateId": "FIZ-BASINC-4",
+      "Parameters": {
+        "d1": 1000,
+        "h1": 2,
+        "d2": 600,
+        "h2": 4
+      }
+    },
+    {
+      "Id": 288,
+      "TopicId": 12,
+      "Text": "Ağırlığı 120 N olan bir cisim, 3 m² büyüklüğündeki yüzeyi üzerine yatay zemine konuluyor. Cismin zemine yaptığı basınç kaç pascaldır?",
+      "OptionA": "25",
+      "OptionB": "30",
+      "OptionC": "35",
+      "OptionD": "40",
+      "OptionE": "360",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "P = F / A = 120 / 3 = 40 Pa.",
+      "TemplateId": "FIZ-BASINC-1",
+      "Parameters": {
+        "f": 120,
+        "a": 3
+      }
+    },
+    {
+      "Id": 289,
+      "TopicId": 12,
+      "Text": "Özkütlesi 1000 kg/m³ olan bir sıvının serbest yüzeyinden 6 m derinlikteki bir noktada sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "60000",
+      "OptionB": "65000",
+      "OptionC": "70000",
+      "OptionD": "75000",
+      "OptionE": "80000",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "P = d · g · h = 1000 · 10 · 6 = 60000 Pa.",
+      "TemplateId": "FIZ-BASINC-2",
+      "Parameters": {
+        "d": 1000,
+        "h": 6
+      }
+    },
+    {
+      "Id": 290,
+      "TopicId": 12,
+      "Text": "Bir sıvının serbest yüzeyinden 1 m derinlikteki bir noktada sıvı basıncı 12000 Pa olarak ölçülüyor. Sıvının özkütlesi kaç kg/m³'tür? (g = 10 m/s²)",
+      "OptionA": "1000",
+      "OptionB": "1100",
+      "OptionC": "1200",
+      "OptionD": "1300",
+      "OptionE": "12000",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "P = d · g · h eşitliğinden d = 12000 / (10 · 1) = 1200 kg/m³.",
+      "TemplateId": "FIZ-BASINC-3",
+      "Parameters": {
+        "p": 12000,
+        "h": 1
+      }
+    },
+    {
+      "Id": 291,
+      "TopicId": 12,
+      "Text": "Bir kapta birbirine karışmayan iki sıvı vardır. Üstte özkütlesi 800 kg/m³ olan 3 m yüksekliğinde, altta özkütlesi 1500 kg/m³ olan 3 m yüksekliğinde sıvı bulunmaktadır. Kabın tabanındaki sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "45000",
+      "OptionB": "48000",
+      "OptionC": "49000",
+      "OptionD": "59000",
+      "OptionE": "69000",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Basınçlar toplanır: 10 · (1500 · 3 + 800 · 3) = 69000 Pa.",
+      "TemplateId": "FIZ-BASINC-4",
+      "Parameters": {
+        "d1": 1500,
+        "h1": 3,
+        "d2": 800,
+        "h2": 3
+      }
+    },
+    {
+      "Id": 292,
+      "TopicId": 12,
+      "Text": "Ağırlığı 410 N olan bir cisim, 1 m² büyüklüğündeki yüzeyi üzerine yatay zemine konuluyor. Cismin zemine yaptığı basınç kaç pascaldır?",
+      "OptionA": "410",
+      "OptionB": "411",
+      "OptionC": "460",
+      "OptionD": "510",
+      "OptionE": "560",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "P = F / A = 410 / 1 = 410 Pa.",
+      "TemplateId": "FIZ-BASINC-1",
+      "Parameters": {
+        "f": 410,
+        "a": 1
+      }
+    },
+    {
+      "Id": 293,
+      "TopicId": 12,
+      "Text": "Özkütlesi 1200 kg/m³ olan bir sıvının serbest yüzeyinden 5 m derinlikteki bir noktada sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "6000",
+      "OptionB": "7200",
+      "OptionC": "12000",
+      "OptionD": "60000",
+      "OptionE": "65000",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "P = d · g · h = 1200 · 10 · 5 = 60000 Pa.",
+      "TemplateId": "FIZ-BASINC-2",
+      "Parameters": {
+        "d": 1200,
+        "h": 5
+      }
+    },
+    {
+      "Id": 294,
+      "TopicId": 12,
+      "Text": "Bir sıvının serbest yüzeyinden 3 m derinlikteki bir noktada sıvı basıncı 24000 Pa olarak ölçülüyor. Sıvının özkütlesi kaç kg/m³'tür? (g = 10 m/s²)",
+      "OptionA": "600",
+      "OptionB": "700",
+      "OptionC": "800",
+      "OptionD": "2400",
+      "OptionE": "8000",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "P = d · g · h eşitliğinden d = 24000 / (10 · 3) = 800 kg/m³.",
+      "TemplateId": "FIZ-BASINC-3",
+      "Parameters": {
+        "p": 24000,
+        "h": 3
+      }
+    },
+    {
+      "Id": 295,
+      "TopicId": 12,
+      "Text": "Bir kapta birbirine karışmayan iki sıvı vardır. Üstte özkütlesi 600 kg/m³ olan 1 m yüksekliğinde, altta özkütlesi 1500 kg/m³ olan 1 m yüksekliğinde sıvı bulunmaktadır. Kabın tabanındaki sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "12000",
+      "OptionB": "21000",
+      "OptionC": "23000",
+      "OptionD": "25000",
+      "OptionE": "30000",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Basınçlar toplanır: 10 · (1500 · 1 + 600 · 1) = 21000 Pa.",
+      "TemplateId": "FIZ-BASINC-4",
+      "Parameters": {
+        "d1": 1500,
+        "h1": 1,
+        "d2": 600,
+        "h2": 1
+      }
+    },
+    {
+      "Id": 296,
+      "TopicId": 12,
+      "Text": "Ağırlığı 40 N olan bir cisim, 1 m² büyüklüğündeki yüzeyi üzerine yatay zemine konuluyor. Cismin zemine yaptığı basınç kaç pascaldır?",
+      "OptionA": "40",
+      "OptionB": "41",
+      "OptionC": "45",
+      "OptionD": "50",
+      "OptionE": "55",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "P = F / A = 40 / 1 = 40 Pa.",
+      "TemplateId": "FIZ-BASINC-1",
+      "Parameters": {
+        "f": 40,
+        "a": 1
+      }
+    },
+    {
+      "Id": 297,
+      "TopicId": 12,
+      "Text": "Özkütlesi 1000 kg/m³ olan bir sıvının serbest yüzeyinden 2 m derinlikteki bir noktada sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "2000",
+      "OptionB": "3000",
+      "OptionC": "10000",
+      "OptionD": "20000",
+      "OptionE": "22000",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "P = d · g · h = 1000 · 10 · 2 = 20000 Pa.",
+      "TemplateId": "FIZ-BASINC-2",
+      "Parameters": {
+        "d": 1000,
+        "h": 2
+      }
+    },
+    {
+      "Id": 298,
+      "TopicId": 12,
+      "Text": "Bir sıvının serbest yüzeyinden 1 m derinlikteki bir noktada sıvı basıncı 20000 Pa olarak ölçülüyor. Sıvının özkütlesi kaç kg/m³'tür? (g = 10 m/s²)",
+      "OptionA": "1600",
+      "OptionB": "1800",
+      "OptionC": "2000",
+      "OptionD": "2200",
+      "OptionE": "20000",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "P = d · g · h eşitliğinden d = 20000 / (10 · 1) = 2000 kg/m³.",
+      "TemplateId": "FIZ-BASINC-3",
+      "Parameters": {
+        "p": 20000,
+        "h": 1
+      }
+    },
+    {
+      "Id": 299,
+      "TopicId": 12,
+      "Text": "Bir kapta birbirine karışmayan iki sıvı vardır. Üstte özkütlesi 800 kg/m³ olan 1 m yüksekliğinde, altta özkütlesi 1200 kg/m³ olan 4 m yüksekliğinde sıvı bulunmaktadır. Kabın tabanındaki sıvı basıncı kaç pascaldır? (g = 10 m/s²)",
+      "OptionA": "40000",
+      "OptionB": "44000",
+      "OptionC": "48000",
+      "OptionD": "51000",
+      "OptionE": "56000",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Basınçlar toplanır: 10 · (1200 · 4 + 800 · 1) = 56000 Pa.",
+      "TemplateId": "FIZ-BASINC-4",
+      "Parameters": {
+        "d1": 1200,
+        "h1": 4,
+        "d2": 800,
+        "h2": 1
+      }
+    },
+    {
+      "Id": 300,
+      "TopicId": 12,
+      "Text": "Ağırlığı 2450 N olan bir cisim, 5 m² büyüklüğündeki yüzeyi üzerine yatay zemine konuluyor. Cismin zemine yaptığı basınç kaç pascaldır?",
+      "OptionA": "440",
+      "OptionB": "490",
+      "OptionC": "2450",
+      "OptionD": "2455",
+      "OptionE": "12250",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "P = F / A = 2450 / 5 = 490 Pa.",
+      "TemplateId": "FIZ-BASINC-1",
+      "Parameters": {
+        "f": 2450,
+        "a": 5
+      }
+    },
+    {
+      "Id": 301,
+      "TopicId": 13,
+      "Text": "14 Ω'luk bir direncin uçları arasındaki potansiyel farkı 112 V'tur. Dirençten geçen akım kaç amperdir?",
+      "OptionA": "8",
+      "OptionB": "9",
+      "OptionC": "10",
+      "OptionD": "98",
+      "OptionE": "1568",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Ohm yasası: I = V / R = 112 / 14 = 8 A.",
+      "TemplateId": "FIZ-ELEKTRIK-1",
+      "Parameters": {
+        "r": 14,
+        "v": 112
+      }
+    },
+    {
+      "Id": 302,
+      "TopicId": 13,
+      "Text": "3 Ω, 5 Ω ve 10 Ω'luk üç direnç seri bağlanarak 18 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre devreden geçen akım kaç amperdir?",
+      "OptionA": "1",
+      "OptionB": "1,8",
+      "OptionC": "2",
+      "OptionD": "6",
+      "OptionE": "324",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Seri bağlı dirençlerin eşdeğeri 3 + 5 + 10 = 18 Ω. I = 18 / 18 = 1 A.",
+      "TemplateId": "FIZ-ELEKTRIK-2",
+      "Parameters": {
+        "r1": 3,
+        "r2": 5,
+        "r3": 10,
+        "v": 18
+      }
+    },
+    {
+      "Id": 303,
+      "TopicId": 13,
+      "Text": "12 Ω ve 4 Ω'luk iki direnç paralel bağlanıyor. Eşdeğer direnç kaç ohm'dur?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "8",
+      "OptionD": "16",
+      "OptionE": "48",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Paralel bağlamada 1/R = 1/12 + 1/4, R = 12 · 4 / (12 + 4) = 3 Ω.",
+      "TemplateId": "FIZ-ELEKTRIK-3",
+      "Parameters": {
+        "r1": 12,
+        "r2": 4
+      }
+    },
+    {
+      "Id": 304,
+      "TopicId": 13,
+      "Text": "4 Ω'luk bir dirençten 6 saniye boyunca 5 A akım geçiyor. Dirençte harcanan elektrik enerjisi kaç J'dür?",
+      "OptionA": "100",
+      "OptionB": "120",
+      "OptionC": "600",
+      "OptionD": "650",
+      "OptionE": "700",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "E = I² · R · t = 5² · 4 · 6 = 600 J.",
+      "TemplateId": "FIZ-ELEKTRIK-4",
+      "Parameters": {
+        "i": 5,
+        "r": 4,
+        "t": 6
+      }
+    },
+    {
+      "Id": 305,
+      "TopicId": 13,
+      "Text": "12 Ω ve 24 Ω'luk iki direnç paralel bağlanarak 8 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre ana koldan geçen akım kaç amperdir?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "Eşdeğer direnç 12 · 24 / (12 + 24) = 8 Ω. Ana kol akımı 8 / 8 = 1 A.",
+      "TemplateId": "FIZ-ELEKTRIK-5",
+      "Parameters": {
+        "r1": 12,
+        "r2": 24,
+        "v": 8
+      }
+    },
+    {
+      "Id": 306,
+      "TopicId": 13,
+      "Text": "17 Ω'luk bir direncin uçları arasındaki potansiyel farkı 51 V'tur. Dirençten geçen akım kaç amperdir?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "34",
+      "OptionE": "867",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "Ohm yasası: I = V / R = 51 / 17 = 3 A.",
+      "TemplateId": "FIZ-ELEKTRIK-1",
+      "Parameters": {
+        "r": 17,
+        "v": 51
+      }
+    },
+    {
+      "Id": 307,
+      "TopicId": 13,
+      "Text": "2 Ω, 8 Ω ve 5 Ω'luk üç direnç seri bağlanarak 75 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre devreden geçen akım kaç amperdir?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "5",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "Seri bağlı dirençlerin eşdeğeri 2 + 8 + 5 = 15 Ω. I = 75 / 15 = 5 A.",
+      "TemplateId": "FIZ-ELEKTRIK-2",
+      "Parameters": {
+        "r1": 2,
+        "r2": 8,
+        "r3": 5,
+        "v": 75
+      }
+    },
+    {
+      "Id": 308,
+      "TopicId": 13,
+      "Text": "6 Ω ve 12 Ω'luk iki direnç paralel bağlanıyor. Eşdeğer direnç kaç ohm'dur?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "4",
+      "OptionE": "18",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Paralel bağlamada 1/R = 1/6 + 1/12, R = 6 · 12 / (6 + 12) = 4 Ω.",
+      "TemplateId": "FIZ-ELEKTRIK-3",
+      "Parameters": {
+        "r1": 6,
+        "r2": 12
+      }
+    },
+    {
+      "Id": 309,
+      "TopicId": 13,
+      "Text": "2 Ω'luk bir dirençten 6 saniye boyunca 1 A akım geçiyor. Dirençte harcanan elektrik enerjisi kaç J'dür?",
+      "OptionA": "2",
+      "OptionB": "9",
+      "OptionC": "10",
+      "OptionD": "11",
+      "OptionE": "12",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "E = I² · R · t = 1² · 2 · 6 = 12 J.",
+      "TemplateId": "FIZ-ELEKTRIK-4",
+      "Parameters": {
+        "i": 1,
+        "r": 2,
+        "t": 6
+      }
+    },
+    {
+      "Id": 310,
+      "TopicId": 13,
+      "Text": "5 Ω ve 20 Ω'luk iki direnç paralel bağlanarak 4 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre ana koldan geçen akım kaç amperdir?",
+      "OptionA": "0,16",
+      "OptionB": "0,8",
+      "OptionC": "1",
+      "OptionD": "2",
+      "OptionE": "3",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Eşdeğer direnç 5 · 20 / (5 + 20) = 4 Ω. Ana kol akımı 4 / 4 = 1 A.",
+      "TemplateId": "FIZ-ELEKTRIK-5",
+      "Parameters": {
+        "r1": 5,
+        "r2": 20,
+        "v": 4
+      }
+    },
+    {
+      "Id": 311,
+      "TopicId": 13,
+      "Text": "11 Ω'luk bir direncin uçları arasındaki potansiyel farkı 55 V'tur. Dirençten geçen akım kaç amperdir?",
+      "OptionA": "0,2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "605",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "Ohm yasası: I = V / R = 55 / 11 = 5 A.",
+      "TemplateId": "FIZ-ELEKTRIK-1",
+      "Parameters": {
+        "r": 11,
+        "v": 55
+      }
+    },
+    {
+      "Id": 312,
+      "TopicId": 13,
+      "Text": "8 Ω, 6 Ω ve 8 Ω'luk üç direnç seri bağlanarak 44 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre devreden geçen akım kaç amperdir?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3",
+      "OptionD": "5,5",
+      "OptionE": "968",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Seri bağlı dirençlerin eşdeğeri 8 + 6 + 8 = 22 Ω. I = 44 / 22 = 2 A.",
+      "TemplateId": "FIZ-ELEKTRIK-2",
+      "Parameters": {
+        "r1": 8,
+        "r2": 6,
+        "r3": 8,
+        "v": 44
+      }
+    },
+    {
+      "Id": 313,
+      "TopicId": 13,
+      "Text": "10 Ω ve 15 Ω'luk iki direnç paralel bağlanıyor. Eşdeğer direnç kaç ohm'dur?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "12,5",
+      "OptionE": "25",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Paralel bağlamada 1/R = 1/10 + 1/15, R = 10 · 15 / (10 + 15) = 6 Ω.",
+      "TemplateId": "FIZ-ELEKTRIK-3",
+      "Parameters": {
+        "r1": 10,
+        "r2": 15
+      }
+    },
+    {
+      "Id": 314,
+      "TopicId": 13,
+      "Text": "8 Ω'luk bir dirençten 3 saniye boyunca 5 A akım geçiyor. Dirençte harcanan elektrik enerjisi kaç J'dür?",
+      "OptionA": "120",
+      "OptionB": "200",
+      "OptionC": "550",
+      "OptionD": "600",
+      "OptionE": "960",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "E = I² · R · t = 5² · 8 · 3 = 600 J.",
+      "TemplateId": "FIZ-ELEKTRIK-4",
+      "Parameters": {
+        "i": 5,
+        "r": 8,
+        "t": 3
+      }
+    },
+    {
+      "Id": 315,
+      "TopicId": 13,
+      "Text": "6 Ω ve 6 Ω'luk iki direnç paralel bağlanarak 18 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre ana koldan geçen akım kaç amperdir?",
+      "OptionA": "1,5",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "5",
+      "OptionE": "6",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Eşdeğer direnç 6 · 6 / (6 + 6) = 3 Ω. Ana kol akımı 18 / 3 = 6 A.",
+      "TemplateId": "FIZ-ELEKTRIK-5",
+      "Parameters": {
+        "r1": 6,
+        "r2": 6,
+        "v": 18
+      }
+    },
+    {
+      "Id": 316,
+      "TopicId": 13,
+      "Text": "3 Ω'luk bir direncin uçları arasındaki potansiyel farkı 24 V'tur. Dirençten geçen akım kaç amperdir?",
+      "OptionA": "4",
+      "OptionB": "5",
+      "OptionC": "6",
+      "OptionD": "7",
+      "OptionE": "8",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Ohm yasası: I = V / R = 24 / 3 = 8 A.",
+      "TemplateId": "FIZ-ELEKTRIK-1",
+      "Parameters": {
+        "r": 3,
+        "v": 24
+      }
+    },
+    {
+      "Id": 317,
+      "TopicId": 13,
+      "Text": "5 Ω, 10 Ω ve 3 Ω'luk üç direnç seri bağlanarak 18 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre devreden geçen akım kaç amperdir?",
+      "OptionA": "1",
+      "OptionB": "2",
+      "OptionC": "3,6",
+      "OptionD": "6",
+      "OptionE": "324",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Seri bağlı dirençlerin eşdeğeri 5 + 10 + 3 = 18 Ω. I = 18 / 18 = 1 A.",
+      "TemplateId": "FIZ-ELEKTRIK-2",
+      "Parameters": {
+        "r1": 5,
+        "r2": 10,
+        "r3": 3,
+        "v": 18
+      }
+    },
+    {
+      "Id": 318,
+      "TopicId": 13,
+      "Text": "12 Ω ve 24 Ω'luk iki direnç paralel bağlanıyor. Eşdeğer direnç kaç ohm'dur?",
+      "OptionA": "5",
+      "OptionB": "6",
+      "OptionC": "7",
+      "OptionD": "8",
+      "OptionE": "36",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Paralel bağlamada 1/R = 1/12 + 1/24, R = 12 · 24 / (12 + 24) = 8 Ω.",
+      "TemplateId": "FIZ-ELEKTRIK-3",
+      "Parameters": {
+        "r1": 12,
+        "r2": 24
+      }
+    },
+    {
+      "Id": 319,
+      "TopicId": 13,
+      "Text": "5 Ω'luk bir dirençten 6 saniye boyunca 1 A akım geçiyor. Dirençte harcanan elektrik enerjisi kaç J'dür?",
+      "OptionA": "5",
+      "OptionB": "30",
+      "OptionC": "35",
+      "OptionD": "40",
+      "OptionE": "150",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "E = I² · R · t = 1² · 5 · 6 = 30 J.",
+      "TemplateId": "FIZ-ELEKTRIK-4",
+      "Parameters": {
+        "i": 1,
+        "r": 5,
+        "t": 6
+      }
+    },
+    {
+      "Id": 320,
+      "TopicId": 13,
+      "Text": "12 Ω ve 4 Ω'luk iki direnç paralel bağlanarak 6 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre ana koldan geçen akım kaç amperdir?",
+      "OptionA": "0,5",
+      "OptionB": "1,5",
+      "OptionC": "2",
+      "OptionD": "3",
+      "OptionE": "4",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Eşdeğer direnç 12 · 4 / (12 + 4) = 3 Ω. Ana kol akımı 6 / 3 = 2 A.",
+      "TemplateId": "FIZ-ELEKTRIK-5",
+      "Parameters": {
+        "r1": 12,
+        "r2": 4,
+        "v": 6
+      }
+    },
+    {
+      "Id": 321,
+      "TopicId": 13,
+      "Text": "12 Ω'luk bir direncin uçları arasındaki potansiyel farkı 108 V'tur. Dirençten geçen akım kaç amperdir?",
+      "OptionA": "9",
+      "OptionB": "10",
+      "OptionC": "11",
+      "OptionD": "96",
+      "OptionE": "1296",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Ohm yasası: I = V / R = 108 / 12 = 9 A.",
+      "TemplateId": "FIZ-ELEKTRIK-1",
+      "Parameters": {
+        "r": 12,
+        "v": 108
+      }
+    },
+    {
+      "Id": 322,
+      "TopicId": 13,
+      "Text": "7 Ω, 3 Ω ve 6 Ω'luk üç direnç seri bağlanarak 64 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre devreden geçen akım kaç amperdir?",
+      "OptionA": "3",
+      "OptionB": "4",
+      "OptionC": "5",
+      "OptionD": "6",
+      "OptionE": "1024",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Seri bağlı dirençlerin eşdeğeri 7 + 3 + 6 = 16 Ω. I = 64 / 16 = 4 A.",
+      "TemplateId": "FIZ-ELEKTRIK-2",
+      "Parameters": {
+        "r1": 7,
+        "r2": 3,
+        "r3": 6,
+        "v": 64
+      }
+    },
+    {
+      "Id": 323,
+      "TopicId": 13,
+      "Text": "8 Ω ve 8 Ω'luk iki direnç paralel bağlanıyor. Eşdeğer direnç kaç ohm'dur?",
+      "OptionA": "2",
+      "OptionB": "3",
+      "OptionC": "4",
+      "OptionD": "8",
+      "OptionE": "16",
+      "CorrectOption": "C",
+      "Difficulty": 2,
+      "Explanation": "Paralel bağlamada 1/R = 1/8 + 1/8, R = 8 · 8 / (8 + 8) = 4 Ω.",
+      "TemplateId": "FIZ-ELEKTRIK-3",
+      "Parameters": {
+        "r1": 8,
+        "r2": 8
+      }
+    },
+    {
+      "Id": 324,
+      "TopicId": 13,
+      "Text": "4 Ω'luk bir dirençten 2 saniye boyunca 5 A akım geçiyor. Dirençte harcanan elektrik enerjisi kaç J'dür?",
+      "OptionA": "40",
+      "OptionB": "100",
+      "OptionC": "160",
+      "OptionD": "180",
+      "OptionE": "200",
+      "CorrectOption": "E",
+      "Difficulty": 2,
+      "Explanation": "E = I² · R · t = 5² · 4 · 2 = 200 J.",
+      "TemplateId": "FIZ-ELEKTRIK-4",
+      "Parameters": {
+        "i": 5,
+        "r": 4,
+        "t": 2
+      }
+    },
+    {
+      "Id": 325,
+      "TopicId": 13,
+      "Text": "8 Ω ve 8 Ω'luk iki direnç paralel bağlanarak 8 V'luk bir üretecin uçlarına bağlanıyor. Üretecin iç direnci önemsiz olduğuna göre ana koldan geçen akım kaç amperdir?",
+      "OptionA": "0,5",
+      "OptionB": "1",
+      "OptionC": "2",
+      "OptionD": "3",
+      "OptionE": "4",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Eşdeğer direnç 8 · 8 / (8 + 8) = 4 Ω. Ana kol akımı 8 / 4 = 2 A.",
+      "TemplateId": "FIZ-ELEKTRIK-5",
+      "Parameters": {
+        "r1": 8,
+        "r2": 8,
+        "v": 8
+      }
+    },
+    {
+      "Id": 326,
+      "TopicId": 14,
+      "Text": "Öz ısısı 0,25 cal/g·°C olan 90 g kütleli bir maddenin sıcaklığını 10 °C artırmak için kaç kalori ısı gerekir?",
+      "OptionA": "112,5",
+      "OptionB": "185",
+      "OptionC": "205",
+      "OptionD": "225",
+      "OptionE": "900",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 90 · 0,25 · 10 = 225 cal.",
+      "TemplateId": "FIZ-ISI-1",
+      "Parameters": {
+        "m": 90,
+        "c": 0.25,
+        "dt": 10
+      }
+    },
+    {
+      "Id": 327,
+      "TopicId": 14,
+      "Text": "290 g suyun sıcaklığını 10 °C'den 55 °C'ye çıkarmak için kaç kalori ısı gerekir? (Suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "2900",
+      "OptionB": "13050",
+      "OptionC": "15050",
+      "OptionD": "15950",
+      "OptionE": "18850",
+      "CorrectOption": "B",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 290 · 1 · (55 − 10) = 13050 cal.",
+      "TemplateId": "FIZ-ISI-2",
+      "Parameters": {
+        "m": 290,
+        "t1": 10,
+        "t2": 55
+      }
+    },
+    {
+      "Id": 328,
+      "TopicId": 14,
+      "Text": "5 °C sıcaklıktaki 300 g su ile 70 °C sıcaklıktaki 350 g su karıştırılıyor. Isı alışverişi yalnızca bu sular arasında olduğuna göre karışımın denge sıcaklığı kaç °C olur?",
+      "OptionA": "40",
+      "OptionB": "45",
+      "OptionC": "50",
+      "OptionD": "55",
+      "OptionE": "65",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Alınan ısı = verilen ısı: 300 · (T − 5) = 350 · (70 − T). T = (300 · 5 + 350 · 70) / (300 + 350) = 40 °C.",
+      "TemplateId": "FIZ-ISI-3",
+      "Parameters": {
+        "m1": 300,
+        "t1": 5,
+        "m2": 350,
+        "t2": 70
+      }
+    },
+    {
+      "Id": 329,
+      "TopicId": 14,
+      "Text": "0 °C sıcaklıktaki 150 g buzun tamamını eritip 25 °C sıcaklığında su elde etmek için kaç kalori ısı gerekir? (Buzun erime ısısı 80 cal/g, suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "3750",
+      "OptionB": "8250",
+      "OptionC": "12000",
+      "OptionD": "12025",
+      "OptionE": "15750",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Erime için 150 · 80 = 12000 cal, ısınma için 150 · 1 · 25 = 3750 cal. Toplam 15750 cal.",
+      "TemplateId": "FIZ-ISI-4",
+      "Parameters": {
+        "m": 150,
+        "t": 25
+      }
+    },
+    {
+      "Id": 330,
+      "TopicId": 14,
+      "Text": "170 g kütleli bir maddeye 850 kalori ısı verildiğinde maddenin sıcaklığı 10 °C artıyor. Maddenin öz ısısı kaç cal/g·°C'dir?",
+      "OptionA": "0,2",
+      "OptionB": "0,25",
+      "OptionC": "0,4",
+      "OptionD": "0,5",
+      "OptionE": "5",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "c = Q / (m · ΔT) = 850 / (170 · 10) = 0,5 cal/g·°C.",
+      "TemplateId": "FIZ-ISI-5",
+      "Parameters": {
+        "m": 170,
+        "q": 850,
+        "dt": 10
+      }
+    },
+    {
+      "Id": 331,
+      "TopicId": 14,
+      "Text": "Öz ısısı 0,2 cal/g·°C olan 200 g kütleli bir maddenin sıcaklığını 5 °C artırmak için kaç kalori ısı gerekir?",
+      "OptionA": "200",
+      "OptionB": "220",
+      "OptionC": "240",
+      "OptionD": "400",
+      "OptionE": "1000",
+      "CorrectOption": "A",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 200 · 0,2 · 5 = 200 cal.",
+      "TemplateId": "FIZ-ISI-1",
+      "Parameters": {
+        "m": 200,
+        "c": 0.2,
+        "dt": 5
+      }
+    },
+    {
+      "Id": 332,
+      "TopicId": 14,
+      "Text": "40 g suyun sıcaklığını 15 °C'den 20 °C'ye çıkarmak için kaç kalori ısı gerekir? (Suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "140",
+      "OptionB": "160",
+      "OptionC": "180",
+      "OptionD": "200",
+      "OptionE": "800",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 40 · 1 · (20 − 15) = 200 cal.",
+      "TemplateId": "FIZ-ISI-2",
+      "Parameters": {
+        "m": 40,
+        "t1": 15,
+        "t2": 20
+      }
+    },
+    {
+      "Id": 333,
+      "TopicId": 14,
+      "Text": "40 °C sıcaklıktaki 50 g su ile 80 °C sıcaklıktaki 350 g su karıştırılıyor. Isı alışverişi yalnızca bu sular arasında olduğuna göre karışımın denge sıcaklığı kaç °C olur?",
+      "OptionA": "60",
+      "OptionB": "75",
+      "OptionC": "85",
+      "OptionD": "95",
+      "OptionE": "105",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "Alınan ısı = verilen ısı: 50 · (T − 40) = 350 · (80 − T). T = (50 · 40 + 350 · 80) / (50 + 350) = 75 °C.",
+      "TemplateId": "FIZ-ISI-3",
+      "Parameters": {
+        "m1": 50,
+        "t1": 40,
+        "m2": 350,
+        "t2": 80
+      }
+    },
+    {
+      "Id": 334,
+      "TopicId": 14,
+      "Text": "0 °C sıcaklıktaki 40 g buzun tamamını eritip 40 °C sıcaklığında su elde etmek için kaç kalori ısı gerekir? (Buzun erime ısısı 80 cal/g, suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "1600",
+      "OptionB": "3200",
+      "OptionC": "3240",
+      "OptionD": "4300",
+      "OptionE": "4800",
+      "CorrectOption": "E",
+      "Difficulty": 3,
+      "Explanation": "Erime için 40 · 80 = 3200 cal, ısınma için 40 · 1 · 40 = 1600 cal. Toplam 4800 cal.",
+      "TemplateId": "FIZ-ISI-4",
+      "Parameters": {
+        "m": 40,
+        "t": 40
+      }
+    },
+    {
+      "Id": 335,
+      "TopicId": 14,
+      "Text": "100 g kütleli bir maddeye 875 kalori ısı verildiğinde maddenin sıcaklığı 35 °C artıyor. Maddenin öz ısısı kaç cal/g·°C'dir?",
+      "OptionA": "0,25",
+      "OptionB": "0,4",
+      "OptionC": "4",
+      "OptionD": "8,75",
+      "OptionE": "25",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "c = Q / (m · ΔT) = 875 / (100 · 35) = 0,25 cal/g·°C.",
+      "TemplateId": "FIZ-ISI-5",
+      "Parameters": {
+        "m": 100,
+        "q": 875,
+        "dt": 35
+      }
+    },
+    {
+      "Id": 336,
+      "TopicId": 14,
+      "Text": "Öz ısısı 0,5 cal/g·°C olan 360 g kütleli bir maddenin sıcaklığını 45 °C artırmak için kaç kalori ısı gerekir?",
+      "OptionA": "4050",
+      "OptionB": "7100",
+      "OptionC": "8100",
+      "OptionD": "8460",
+      "OptionE": "16200",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 360 · 0,5 · 45 = 8100 cal.",
+      "TemplateId": "FIZ-ISI-1",
+      "Parameters": {
+        "m": 360,
+        "c": 0.5,
+        "dt": 45
+      }
+    },
+    {
+      "Id": 337,
+      "TopicId": 14,
+      "Text": "470 g suyun sıcaklığını 15 °C'den 65 °C'ye çıkarmak için kaç kalori ısı gerekir? (Suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "7050",
+      "OptionB": "17500",
+      "OptionC": "19500",
+      "OptionD": "21500",
+      "OptionE": "23500",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 470 · 1 · (65 − 15) = 23500 cal.",
+      "TemplateId": "FIZ-ISI-2",
+      "Parameters": {
+        "m": 470,
+        "t1": 15,
+        "t2": 65
+      }
+    },
+    {
+      "Id": 338,
+      "TopicId": 14,
+      "Text": "20 °C sıcaklıktaki 50 g su ile 60 °C sıcaklıktaki 150 g su karıştırılıyor. Isı alışverişi yalnızca bu sular arasında olduğuna göre karışımın denge sıcaklığı kaç °C olur?",
+      "OptionA": "30",
+      "OptionB": "40",
+      "OptionC": "45",
+      "OptionD": "50",
+      "OptionE": "55",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Alınan ısı = verilen ısı: 50 · (T − 20) = 150 · (60 − T). T = (50 · 20 + 150 · 60) / (50 + 150) = 50 °C.",
+      "TemplateId": "FIZ-ISI-3",
+      "Parameters": {
+        "m1": 50,
+        "t1": 20,
+        "m2": 150,
+        "t2": 60
+      }
+    },
+    {
+      "Id": 339,
+      "TopicId": 14,
+      "Text": "0 °C sıcaklıktaki 190 g buzun tamamını eritip 25 °C sıcaklığında su elde etmek için kaç kalori ısı gerekir? (Buzun erime ısısı 80 cal/g, suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "4750",
+      "OptionB": "15200",
+      "OptionC": "19950",
+      "OptionD": "21950",
+      "OptionE": "23950",
+      "CorrectOption": "C",
+      "Difficulty": 3,
+      "Explanation": "Erime için 190 · 80 = 15200 cal, ısınma için 190 · 1 · 25 = 4750 cal. Toplam 19950 cal.",
+      "TemplateId": "FIZ-ISI-4",
+      "Parameters": {
+        "m": 190,
+        "t": 25
+      }
+    },
+    {
+      "Id": 340,
+      "TopicId": 14,
+      "Text": "130 g kütleli bir maddeye 2275 kalori ısı verildiğinde maddenin sıcaklığı 35 °C artıyor. Maddenin öz ısısı kaç cal/g·°C'dir?",
+      "OptionA": "0,4",
+      "OptionB": "0,5",
+      "OptionC": "2",
+      "OptionD": "17,5",
+      "OptionE": "65",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "c = Q / (m · ΔT) = 2275 / (130 · 35) = 0,5 cal/g·°C.",
+      "TemplateId": "FIZ-ISI-5",
+      "Parameters": {
+        "m": 130,
+        "q": 2275,
+        "dt": 35
+      }
+    },
+    {
+      "Id": 341,
+      "TopicId": 14,
+      "Text": "Öz ısısı 0,2 cal/g·°C olan 210 g kütleli bir maddenin sıcaklığını 50 °C artırmak için kaç kalori ısı gerekir?",
+      "OptionA": "1050",
+      "OptionB": "1700",
+      "OptionC": "1900",
+      "OptionD": "2100",
+      "OptionE": "10500",
+      "CorrectOption": "D",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 210 · 0,2 · 50 = 2100 cal.",
+      "TemplateId": "FIZ-ISI-1",
+      "Parameters": {
+        "m": 210,
+        "c": 0.2,
+        "dt": 50
+      }
+    },
+    {
+      "Id": 342,
+      "TopicId": 14,
+      "Text": "400 g suyun sıcaklığını 30 °C'den 70 °C'ye çıkarmak için kaç kalori ısı gerekir? (Suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "8000",
+      "OptionB": "10000",
+      "OptionC": "12000",
+      "OptionD": "14000",
+      "OptionE": "16000",
+      "CorrectOption": "E",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 400 · 1 · (70 − 30) = 16000 cal.",
+      "TemplateId": "FIZ-ISI-2",
+      "Parameters": {
+        "m": 400,
+        "t1": 30,
+        "t2": 70
+      }
+    },
+    {
+      "Id": 343,
+      "TopicId": 14,
+      "Text": "25 °C sıcaklıktaki 300 g su ile 65 °C sıcaklıktaki 100 g su karıştırılıyor. Isı alışverişi yalnızca bu sular arasında olduğuna göre karışımın denge sıcaklığı kaç °C olur?",
+      "OptionA": "35",
+      "OptionB": "40",
+      "OptionC": "45",
+      "OptionD": "50",
+      "OptionE": "55",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "Alınan ısı = verilen ısı: 300 · (T − 25) = 100 · (65 − T). T = (300 · 25 + 100 · 65) / (300 + 100) = 35 °C.",
+      "TemplateId": "FIZ-ISI-3",
+      "Parameters": {
+        "m1": 300,
+        "t1": 25,
+        "m2": 100,
+        "t2": 65
+      }
+    },
+    {
+      "Id": 344,
+      "TopicId": 14,
+      "Text": "0 °C sıcaklıktaki 170 g buzun tamamını eritip 10 °C sıcaklığında su elde etmek için kaç kalori ısı gerekir? (Buzun erime ısısı 80 cal/g, suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "13600",
+      "OptionB": "15300",
+      "OptionC": "17300",
+      "OptionD": "19300",
+      "OptionE": "21300",
+      "CorrectOption": "B",
+      "Difficulty": 3,
+      "Explanation": "Erime için 170 · 80 = 13600 cal, ısınma için 170 · 1 · 10 = 1700 cal. Toplam 15300 cal.",
+      "TemplateId": "FIZ-ISI-4",
+      "Parameters": {
+        "m": 170,
+        "t": 10
+      }
+    },
+    {
+      "Id": 345,
+      "TopicId": 14,
+      "Text": "200 g kütleli bir maddeye 200 kalori ısı verildiğinde maddenin sıcaklığı 5 °C artıyor. Maddenin öz ısısı kaç cal/g·°C'dir?",
+      "OptionA": "0,1",
+      "OptionB": "0,2",
+      "OptionC": "1",
+      "OptionD": "5",
+      "OptionE": "40",
+      "CorrectOption": "B",
+      "Difficulty": 2,
+      "Explanation": "c = Q / (m · ΔT) = 200 / (200 · 5) = 0,2 cal/g·°C.",
+      "TemplateId": "FIZ-ISI-5",
+      "Parameters": {
+        "m": 200,
+        "q": 200,
+        "dt": 5
+      }
+    },
+    {
+      "Id": 346,
+      "TopicId": 14,
+      "Text": "Öz ısısı 0,2 cal/g·°C olan 210 g kütleli bir maddenin sıcaklığını 5 °C artırmak için kaç kalori ısı gerekir?",
+      "OptionA": "105",
+      "OptionB": "190",
+      "OptionC": "210",
+      "OptionD": "420",
+      "OptionE": "1050",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 210 · 0,2 · 5 = 210 cal.",
+      "TemplateId": "FIZ-ISI-1",
+      "Parameters": {
+        "m": 210,
+        "c": 0.2,
+        "dt": 5
+      }
+    },
+    {
+      "Id": 347,
+      "TopicId": 14,
+      "Text": "20 g suyun sıcaklığını 35 °C'den 75 °C'ye çıkarmak için kaç kalori ısı gerekir? (Suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "600",
+      "OptionB": "700",
+      "OptionC": "800",
+      "OptionD": "1500",
+      "OptionE": "2200",
+      "CorrectOption": "C",
+      "Difficulty": 1,
+      "Explanation": "Q = m · c · ΔT = 20 · 1 · (75 − 35) = 800 cal.",
+      "TemplateId": "FIZ-ISI-2",
+      "Parameters": {
+        "m": 20,
+        "t1": 35,
+        "t2": 75
+      }
+    },
+    {
+      "Id": 348,
+      "TopicId": 14,
+      "Text": "30 °C sıcaklıktaki 350 g su ile 90 °C sıcaklıktaki 250 g su karıştırılıyor. Isı alışverişi yalnızca bu sular arasında olduğuna göre karışımın denge sıcaklığı kaç °C olur?",
+      "OptionA": "40",
+      "OptionB": "45",
+      "OptionC": "50",
+      "OptionD": "55",
+      "OptionE": "60",
+      "CorrectOption": "D",
+      "Difficulty": 2,
+      "Explanation": "Alınan ısı = verilen ısı: 350 · (T − 30) = 250 · (90 − T). T = (350 · 30 + 250 · 90) / (350 + 250) = 55 °C.",
+      "TemplateId": "FIZ-ISI-3",
+      "Parameters": {
+        "m1": 350,
+        "t1": 30,
+        "m2": 250,
+        "t2": 90
+      }
+    },
+    {
+      "Id": 349,
+      "TopicId": 14,
+      "Text": "0 °C sıcaklıktaki 150 g buzun tamamını eritip 20 °C sıcaklığında su elde etmek için kaç kalori ısı gerekir? (Buzun erime ısısı 80 cal/g, suyun öz ısısı 1 cal/g·°C)",
+      "OptionA": "15000",
+      "OptionB": "17000",
+      "OptionC": "19000",
+      "OptionD": "21000",
+      "OptionE": "23000",
+      "CorrectOption": "A",
+      "Difficulty": 3,
+      "Explanation": "Erime için 150 · 80 = 12000 cal, ısınma için 150 · 1 · 20 = 3000 cal. Toplam 15000 cal.",
+      "TemplateId": "FIZ-ISI-4",
+      "Parameters": {
+        "m": 150,
+        "t": 20
+      }
+    },
+    {
+      "Id": 350,
+      "TopicId": 14,
+      "Text": "50 g kütleli bir maddeye 125 kalori ısı verildiğinde maddenin sıcaklığı 5 °C artıyor. Maddenin öz ısısı kaç cal/g·°C'dir?",
+      "OptionA": "0,5",
+      "OptionB": "0,6",
+      "OptionC": "2",
+      "OptionD": "2,5",
+      "OptionE": "25",
+      "CorrectOption": "A",
+      "Difficulty": 2,
+      "Explanation": "c = Q / (m · ΔT) = 125 / (50 · 5) = 0,5 cal/g·°C.",
+      "TemplateId": "FIZ-ISI-5",
+      "Parameters": {
+        "m": 50,
+        "q": 125,
+        "dt": 5
+      }
+    }
+  ]
+}

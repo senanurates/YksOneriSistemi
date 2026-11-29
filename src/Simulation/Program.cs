@@ -6,11 +6,24 @@
 //   dotnet run --project src/Simulation -- duyarlilik ayar  -> duyarlilik analizi (ciktilar/duyarlilik_*.csv)
 //   dotnet run --project src/Simulation -- fseans ayar      -> F aralik / F seans karsilastirmasi (ciktilar/fseans_ayar.csv)
 //   dotnet run --project src/Simulation -- politika ayar    -> politika kural uyumu (ciktilar/politika_ayar.csv)
+//   dotnet run --project src/Simulation -- soruhavuzu       -> soru havuzu (data/soru_havuzu.json)
 // Test seti yalnizca '<mod> test nihai' ile calisir.
 
 using Simulation;
 
 string mod = args.Length > 0 ? args[0] : "ornek";
+
+if (mod == "soruhavuzu")
+{
+    var havuz = QuestionBank.QuestionBankGenerator.Generate();
+    Directory.CreateDirectory("data");
+    string yol = Path.Combine("data", "soru_havuzu.json");
+    File.WriteAllText(yol, QuestionBank.QuestionBankGenerator.ToJson(havuz) + "\n", new System.Text.UTF8Encoding(false));
+    Console.WriteLine($"{havuz.Topics.Count} konu, {havuz.Questions.Count} soru yazildi: {yol}");
+    foreach (var g in havuz.Questions.GroupBy(q => q.CorrectOption).OrderBy(g => g.Key))
+        Console.WriteLine($"  Dogru secenek {g.Key}: {g.Count()}");
+    return;
+}
 
 if (mod == "sinir")
 {

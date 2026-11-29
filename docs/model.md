@@ -1,0 +1,384 @@
+# Model Dokümanı: Eksik Konu Belirleme ve Çalışma Önerisi Algoritması
+
+Sena Nur Ateş (230401055) · Danışman: Dr. Öğr. Üyesi Ali Murat Tiryaki
+Durum: ara değerlendirme taslağı, sürüm 2 (duyarlılık analizi eklendi, bölüm 9.3). Sonuçlar yalnızca **ayar seti** (tohum 1000–1299) üzerindedir. Test seti henüz çalıştırılmamıştır.
+
+Bu doküman kod (`src/Core`, `src/Simulation`) ile birebir uyumludur. Raporda yazmayan varsayımlar 6. bölümde ayrıca listelenmiştir.
+
+---
+
+## 1. Amaç
+
+Bir öğrencinin bir konudaki ham verisinden (çözülen soru, doğru sayısı, son çalışmadan beri geçen gün) iki ayrı çıktı üretmek:
+
+1. **Durum (Status):** Öğrencinin o konuda şu an yeterli olup olmadığına dair bilişsel yeterlilik teşhisi.
+2. **Eylem (Action):** Öğrenciye önerilen pedagojik müdahale.
+
+İkisi farklı sorulara cevap verir. Bir konu "Yeterli" iken "Tekrar" önerilebilir. Bu bir çelişki değildir.
+
+Ayrıca **eksiklik/ihtiyaç skoru (D)** ile **çalışma önceliği (P)** ayrı kavramlardır. D konunun çalışma ihtiyacını, P ise sınav ağırlığı ve belirsizlik de hesaba katılmış sıralama skorunu verir.
+
+---
+
+## 2. Girdi verisi (`TopicProgress`)
+
+| Alan | Sembol | Tür | Anlam |
+|---|---|---|---|
+| `SolvedCount` | N | tamsayı ≥ 0 | Çözülen soru sayısı |
+| `CorrectCount` | C | tamsayı, 0 ≤ C ≤ N | Doğru cevap sayısı |
+| `DaysSinceLastStudy` | Δt | gerçek ≥ 0 | Son çalışmadan beri geçen gün |
+| `ExamWeight` | W_exam | gerçek > 0 | Konunun sınav ağırlığı (varsayılan 1,5) |
+| `IdealIntervalDays` | T_ideal | gerçek > 0 | İdeal tekrar aralığı, gün (varsayılan 7) |
+
+Geçersiz girdi (C > N, negatif değer, T_ideal ≤ 0) `ArgumentException` fırlatır.
+
+---
+
+## 3. Parametreler (`AlgorithmParameters`)
+
+| Parametre | Varsayılan | Durum | Anlam |
+|---|---|---|---|
+| α | 4 | Modelleme varsayımı | Bayes önsel ağırlığı (sanal soru sayısı) |
+| μ | 0,50 | Modelleme varsayımı | Önsel başarı beklentisi |
+| K_min | 15 | Modelleme varsayımı | γ'nın doyum hızı |
+| N_min | 5 | Sezgisel eşik | Karar için gereken en az soru sayısı |
+| λ | 0,05 | Modelleme varsayımı | Unutma hızı (yarı ömür ln2/0,05 ≈ 13,9 gün) |
+| w_a, w_r, w_f | 0,50; 0,30; 0,20 | Başlangıç değeri | D skoru bileşen ağırlıkları |
+| StatusThresh | 0,50 | Eşik | S bunun altındaysa Durum = Eksik |
+| DefThresh | 0,45 | Eşik | D bunun üstündeyse Tekrar |
+| ExplorationCoef | 0,20 | Modelleme varsayımı | Keşif bonusu katsayısı |
+
+Hiçbir parametre literatürden türetilmiş kesin bir değer değildir. Duyarlılık analizi ile sınanacaktır (λ ∈ {0,03; 0,05; 0,08}, N_min ∈ {3; 5; 8; 10}, eşikler ∈ {0,45; 0,50; 0,55}, ağırlıklar).
+
+---
+
+## 4. Formüller
+
+Aşağıdaki tüm bileşenler **aynı yönde** yorumlanır: değer arttıkça konunun çalışma ihtiyacı artar (S ve R için (1 − ·) alınır).
+
+| Sembol | Ad | Formül | Aralık |
+|---|---|---|---|
+| S | Bayes düzeltmeli başarı | (C + α·μ) / (N + α) | (0, 1) |
+| γ | Örneklem ağırlığı | 1 − exp(−N / K_min) | [0, 1) |
+| R | Bilgi tazeliği göstergesi | exp(−λ·Δt) | (0, 1] |
+| F | Çalışma aralığı açığı | min(1, Δt / T_ideal) | [0, 1] |
+| D | İhtiyaç skoru | w_a·(1 − S) + w_r·(1 − R) + w_f·F | [0, 1] |
+| P | Öncelik skoru | D · W_exam · (1 + ExplorationCoef·(1 − γ)) | [0, 3,6] |
+
+P'nin üst sınırı W_exam ∈ [1, 3] için 3 × 1,2 = 3,6'dır.
+
+**Yorumlama uyarıları (hocanın istediği ayrımlar):**
+
+- **γ istatistiksel bir güven düzeyi değildir.** Örneklem büyüklüğüne bağlı sezgisel bir ağırlık fonksiyonudur.
+- **R, öğrencinin gerçekte ne kadar unuttuğunu ölçmez.** Son çalışma tarihine bağlı varsayımsal bir bilgi tazeliği göstergesidir.
+- **R ve F ikisi de Δt'ye bağlıdır** (toplam ağırlık w_r + w_f = 0,50). Bu bir model kısıtıdır. Alternatif olarak F'nin son 14 gündeki oturum sayısından türetilmesi ileride sınanacaktır.
+- **Yüksek D, kesin eksiklik demek değildir**, çalışma ihtiyacı demektir. Az soru çözülmüş bir konuda yüksek P, kesin eksiklik değil keşif önceliğidir.
+
+---
+
+## 5. Karar kuralları
+
+### Durum (Status)
+
+| Koşul | Durum |
+|---|---|
+| N < N_min | SeviyeTespitGerekli |
+| N ≥ N_min ve S < StatusThresh | Eksik |
+| N ≥ N_min ve S ≥ StatusThresh | Yeterli |
+
+S tam 0,5 olduğunda (C = N/2) durum **Yeterli**'dir (koşul kesin küçüktür).
+
+### Eylem (Action)
+
+| Kural | Koşul | Eylem |
+|---|---|---|
+| K1 | N < N_min | SeviyeTespitIlaveSoru |
+| K2 | Durum = Eksik | AcilKonuTekrari |
+| K3 | Durum = Yeterli ve D ≥ DefThresh | Tekrar |
+| K4 | Durum = Yeterli ve D < DefThresh | DuzenliDenemeIlePekistir |
+
+### Sıralama
+
+Konular P'ye göre büyükten küçüğe sıralanır.
+
+### Matematiksel not
+
+α = 4 ve μ = 0,5 için S < 0,5 koşulu 2C < N koşuyla **denktir** (her N için). Dolayısıyla Bayes düzeltmesi, eşik 0,50 iken "Eksik/Yeterli" etiketini naive C/N < 0,5 kuralına göre **değiştirmez**. Bayes'in etkisi S, D ve P değerlerinde, yani sıralamada görünür. Bu durum testle doğrulanmıştır (`EksikKurali_TumKombinasyonlar`).
+
+---
+
+## 6. Raporda açıkça yazmayan varsayımlar
+
+| # | Varsayım | Nerede kullanıldı |
+|---|---|---|
+| 1 | **T_ideal = 7 gün** | Rapor 5.6 tablosunun yeniden hesabı, tüm deneyler |
+| 2 | **W_exam = 1,5** | Rapor 5.6 senaryoları ve birim testleri |
+| 3 | **Senaryo 5 için N = 70, C = 46** (rapor yalnızca C/N ≈ 0,65 veriyor, C bu çalışmada türetildi) | Birim testi |
+| 4 | γ(1) gerçekte 0,0645 (rapor tablosunda 0,065) | Testlerde ±0,001 tolerans |
+| 5 | Sentetik veride W_exam her konu için rastgele, {1,0; 1,5; 2,0; 2,5; 3,0}, θ'dan bağımsız | Sıralama deneyi |
+| 6 | P4 profilinin gizli yeterliliği için rapor "bilinmiyor" diyor. Bu çalışmada θ ∈ [0,10; 0,90] alındı | Sentetik veri |
+| 7 | Geçmiş cevaplar unutma başlamadan önceki yeterliliğe göre (olasılık θ) üretilir. Unutma yalnızca gerçek etiketi (θ_etkin) belirler | Sentetik veri |
+| 8 | Test sonuçları ±0,001 toleransla karşılaştırılır (rapor tabloları yuvarlanmıştır) | Birim testleri |
+| 9 | N_min duyarlılığı için raporda olmayan **ek bir karma örneklem profili** kullanıldı (bölüm 7) | Yalnızca bölüm 9.3, N_min analizi |
+
+**Madde 7 önemlidir.** Raporun literal ifadesi (`θ_etkin = θ·exp(−λ_üretici·Δt)` ile cevap üretme) uygulansaydı, P3 profilinin geçmiş cevapları da unutmayla düşük çıkardı ve P3'ün amacı olan "başarısı yüksek ama unutmuş" öğrenci üretilemezdi. Kodda bu seçim `cevaplarUnutmaliUretilsin` bayrağı ile değiştirilebilir (varsayılan `false`).
+
+---
+
+## 7. Sentetik veri
+
+### Üretim
+
+Her öğrenci için 10 konu üretilir. Her konu için: gizli yeterlilik θ, üretici unutma hızı λ_üretici, Δt, N, son 14 gündeki oturum sayısı S_14 ve W_exam çekilir. Cevaplar θ olasılığıyla üretilir. **Gerçek eksik etiketi:** θ_etkin = θ·exp(−λ_üretici·Δt) < 0,50.
+
+λ_üretici, algoritmanın λ = 0,05 değerinden bağımsız olarak profil aralığından çekilir (0,02–0,08).
+
+### Profiller (kodda `Profiles.All`)
+
+| Profil | θ | N | S_14 | Δt (gün) | λ_üretici | Sınanan davranış |
+|---|---|---|---|---|---|---|
+| P1 Düzenli | 0,65–0,85 | 40–80 | 4–8 | 1–5 | 0,03–0,05 | Gereksiz eksik atamasını önleme |
+| P2 Kronik Başarısız | 0,20–0,40 | 35–70 | 2–5 | 1–7 | 0,04–0,06 | Kronik eksikleri yakalama |
+| P3 Unutma Riski | 0,75–0,90 | 30–60 | 0 | 30–45 | 0,04–0,07 | Başarılı ama unutulmuş konu |
+| P4 Düşük Örneklem | 0,10–0,90 | 1–3 | 0–1 | 1–20 | 0,02–0,08 | K1 kuralı |
+| P5 Dinamik Gelişim | 0,40 → 0,75 | 50–90 | 5–9 | 1–3 | 0,05 | Kümülatif başarının geç güncellenmesi |
+
+S_14 şu an yalnızca üretiliyor ve kaydediliyor. Algoritma henüz kullanmıyor (F, Δt'den türetiliyor).
+
+**Ek profil (raporda yok):** Yukarıdaki 5 profilde hiçbir konunun soru sayısı 4–29 aralığında değildir (P4 en çok 3, diğerleri en az 30). Bu yüzden N_min = 5, 8 ve 10 bu verilerle ayırt edilemez. N_min duyarlılığı için ayrıca bir **EK Karma Örneklem** profili kullanılmıştır: θ ∈ [0,40; 0,95], N ∈ [3, 30], Δt ∈ [1, 14] gün, λ_üretici ∈ [0,02; 0,06]. Bu profil yalnızca bölüm 9.3'teki N_min analizinde kullanılır, diğer deneylere dahil değildir. Tohumlar: baseSeed + 300 + s (ana deney tohumlarıyla çakışmaz).
+
+### Tohum ve tekrarlanabilirlik
+
+- Tohum = `baseSeed + 10·s + profilIndeksi`, s = 0…29.
+- **Ayar seti:** baseSeed = 1000 (tohum 1000–1299). **Test seti:** baseSeed = 5000 (5000–5299).
+- Test seti kodda kilitlidir. Yalnızca `... test nihai` argümanıyla çalışır.
+- Tüm sonuçlar `ciktilar/` altına CSV olarak yazılır (tohum dahil).
+
+---
+
+## 8. Doğrulama (birim testleri ve sınır analizi)
+
+`dotnet test`: **43 test, 43 geçti.** İçerik: rapor 5.6'daki 5 senaryo (S, γ, D, P, Durum, Eylem), N = 4 → 5 geçişi, γ ve S_max/S_min tabloları, R tablosu (9 hücre), "Eksik ⇔ 2C < N" kuralı (N = 5…40), N < N_min için karar verilmemesi, DefThresh sınırı, sıralama ve geçersiz girdi.
+
+### Örneklem büyüklüğüne göre davranış (dt = 1 gün)
+
+| N | γ | S_max | S_min | N ≥ 5 iken en büyük C (Eksik) |
+|---|---|---|---|---|
+| 1 | 0,064 | 0,600 | 0,400 | karar yok |
+| 3 | 0,181 | 0,714 | 0,286 | karar yok |
+| 4 | 0,234 | 0,750 | 0,250 | karar yok |
+| 5 | 0,283 | 0,778 | 0,222 | C = 2 (C/N = 0,400) |
+| 10 | 0,487 | 0,857 | 0,143 | C = 4 (C/N = 0,400) |
+| 15 | 0,632 | 0,895 | 0,105 | C = 7 (C/N = 0,467) |
+| 30 | 0,865 | 0,941 | 0,059 | C = 14 (C/N = 0,467) |
+
+### "Eksik" deme olasılığı (gerçek yeterlilik θ, binom, analitik)
+
+| N | θ = 0,4 | θ = 0,5 | θ = 0,6 | θ = 0,7 |
+|---|---|---|---|---|
+| 5 | 0,683 | 0,500 | 0,317 | 0,163 |
+| 10 | 0,633 | 0,377 | 0,166 | 0,047 |
+| 15 | 0,787 | 0,500 | 0,213 | 0,050 |
+| 30 | 0,825 | 0,428 | 0,097 | 0,006 |
+| 50 | 0,902 | 0,444 | 0,057 | 0,001 |
+
+θ = 0,6 olan yeterli bir öğrenciye yanlışlıkla "Eksik" denme olasılığı N = 5'te %31,7, N = 30'da %9,7'dir. **N_min = 5 mutlak bir optimum değil, erken cezalandırmayı önleyen sezgisel bir eşiktir.** γ(5) = 0,283 iken karar verilmesinin bedeli budur.
+
+### N = 4 → N = 5 geçişi (dt = 1)
+
+N = 4'te tüm C değerleri SeviyeTespitGerekli. N = 5'te C = 0, 1, 2 → Eksik / AcilKonuTekrari, C = 3, 4, 5 → Yeterli / DuzenliDenemeIlePekistir. Karar, skorlar sürekli değişirken (D: 0,356 → 0,377) eşik kuralı nedeniyle aniden değişir.
+
+### D = 0,45 eşiği (Pekistir → Tekrar)
+
+| N, C | dt (gün) | D | Eylem |
+|---|---|---|---|
+| 45, 40 | 18 → 19 | 0,4495 → 0,4554 | Pekistir → Tekrar |
+| 70, 46 | 6 → 7 | 0,4249 → 0,4643 | Pekistir → Tekrar |
+
+İkinci satırda sıçrama büyüktür, çünkü Δt = T_ideal = 7'de F = 1'e ulaşır. Bu T_ideal = 7 varsayımına bağlı bir sonuçtur.
+
+---
+
+## 9. Ön deney sonuçları (ayar seti, 30 tohum, ortalama ± std)
+
+### 9.1 Eksik konu belirleme
+
+Her tohum 5 profil × 10 konu = 50 konudur. Gerçek eksik konu oranı: P2 %100, P3 %100, P4 yaklaşık %83, P1 ve P5 %0.
+
+**Protokol 1: yalnızca karar verilen konular**
+
+| Yöntem | Precision | Recall | F1 | FPR | Kapsam |
+|---|---|---|---|---|---|
+| M1 Naive (C/N < 0,5) | 0,942 ± 0,055 | 0,484 ± 0,061 | 0,638 ± 0,058 | 0,040 | 1,00 |
+| M2 Yalnız Bayes | 0,942 ± 0,055 | 0,484 ± 0,061 | 0,638 ± 0,058 | 0,040 | 1,00 |
+| M4 Bayes + K1 | 0,943 ± 0,059 | 0,495 ± 0,015 | 0,649 ± 0,021 | 0,032 | 0,80 |
+| M6 Tam (Eksik veya D ≥ 0,45) | 0,970 ± 0,031 | 0,997 ± 0,013 | 0,983 ± 0,019 | 0,032 | 0,80 |
+
+**Protokol 2: karar verilmeyen konu = "müdahale yok"**
+
+| Yöntem | Precision | Recall | F1 | FPR | Kapsam |
+|---|---|---|---|---|---|
+| M4 Bayes + K1 | 0,943 ± 0,059 | 0,350 ± 0,020 | 0,510 ± 0,026 | 0,030 | 0,80 |
+| M6 Tam | 0,970 ± 0,031 | 0,705 ± 0,039 | 0,816 ± 0,031 | 0,030 | 0,80 |
+
+(M1 ve M2 için iki protokol aynıdır.)
+
+**Yorum:**
+
+- M1 ve M2 sınıflandırmada birebir aynıdır (5. bölümdeki denklik).
+- M4 ve M6, P4'te hiç karar vermez (K1). Bu yüzden Protokol 2'de Recall düşer. Kapsam her zaman birlikte raporlanmalıdır.
+- M6'nın yüksek Recall'u büyük ölçüde P3 profilinden gelir (3 yöntem P3'te 0/300, M6 300/300 yakalar). P3'te Δt ≥ 30 gün olduğundan F = 1 ve R ≈ 0,2 olur, D neredeyse her zaman 0,45'in üstünde kalır. **Veri üretici ve algoritma aynı üstel unutma ailesini kullandığından bu sonuç bağımsız bir üstünlük kanıtı değildir.** Güç yasası ile üretilmiş veride çapraz test planlanmıştır.
+- P5'te üç yöntemde de 19 yanlış pozitif vardır (kümülatif başarının geç güncellenmesi). Gerçek testi, zaman içinde adım adım simülasyon gerektirir (henüz yapılmadı).
+
+### 9.2 Sıralama kalitesi
+
+İki referans ayrı raporlanır. **A:** 1 − θ_etkin. **B:** (1 − θ_etkin) × W_exam. W_exam yalnızca M6'da bulunduğundan B referansı tanım gereği M6'yı kayırır.
+
+| Yöntem | P@3 (A) | Spearman (A) | P@3 (B) | Spearman (B) |
+|---|---|---|---|---|
+| M0 Rastgele | 0,298 | −0,014 | 0,316 | −0,005 |
+| M1 Naive | 0,498 | 0,329 | 0,362 | 0,121 |
+| M2 Bayes | 0,504 | 0,339 | 0,367 | 0,135 |
+| M3 Bayes + γ bonusu | 0,502 | 0,336 | 0,367 | 0,132 |
+| M5 D skoru | 0,593 | 0,590 | 0,402 | 0,216 |
+| M6 P skoru (tam) | 0,438 | 0,284 | 0,824 | 0,897 |
+
+Rastgele sıralama beklenen değerleri (P@3 ≈ 0,30, Spearman ≈ 0) verdiğinden ölçüm doğrulanmıştır.
+
+**Eşleştirilmiş fark (aynı tohumlar, %95 GA):**
+
+| Karşılaştırma | Metrik | Fark (A) | Sonuç (A) | Fark (B) | Sonuç (B) |
+|---|---|---|---|---|---|
+| M2 − M1 (Bayes) | P@3 | +0,007 | belirsiz | +0,004 | belirsiz |
+| M2 − M1 (Bayes) | Spearman | +0,009 | tutarlı (çok küçük) | +0,014 | tutarlı (çok küçük) |
+| M3 − M2 (γ bonusu) | P@3 | −0,002 | belirsiz | 0,000 | belirsiz |
+| M3 − M2 (γ bonusu) | Spearman | −0,003 | belirsiz | −0,003 | belirsiz |
+| M5 − M2 (unutma + sıklık) | P@3 | +0,089 | tutarlı | +0,036 | belirsiz |
+| M5 − M2 (unutma + sıklık) | Spearman | +0,252 | tutarlı | +0,082 | tutarlı |
+| M6 − M5 (W_exam + bonus) | P@3 | −0,156 | tutarlı (kötüleşme) | +0,422 | tutarlı (iyileşme) |
+| M6 − M5 (W_exam + bonus) | Spearman | −0,307 | tutarlı (kötüleşme) | +0,681 | tutarlı (iyileşme) |
+
+**Yorum:**
+
+- **Unutma ve çalışma sıklığı bileşenleri** (D skoru) saf aciliyet sıralamasına belirgin katkı sağlıyor.
+- **Bayes düzeltmesinin** sıralamaya katkısı istatistiksel olarak tutarlı ama pratikte çok küçük (Spearman +0,009 / +0,014). Beklenen etkisi en çok P4'te görülür.
+- **γ keşif bonusunun** bu veri dağılımında ölçülebilir bir katkısı gözlenmedi. N ≥ 30 olan profillerde γ ≈ 1 olduğundan bonus neredeyse sabittir. Daha karma soru sayısı dağılımlarıyla yeniden sınanmalıdır.
+- **W_exam ve bonusun etkisi referansa bağlıdır.** Saf aciliyet referansında M6 kötüleşir, sınav ağırlıklı referansta iyileşir. Bu, D (eksiklik) ile P (öncelik) arasındaki ayrımın ölçümdeki karşılığıdır. B referansındaki iyileşme tanım gereği beklenir ve bağımsız üstünlük kanıtı değildir.
+- Eşleştirilmiş farklar için çoklu karşılaştırma düzeltmesi yapılmamıştır (32 karşılaştırma). Sınırda çıkan sonuçlar (örneğin Bayes Spearman GA alt sınırı 0,001) güçlü kanıt olarak okunmamalıdır.
+
+---
+
+### 9.3 Duyarlılık analizi
+
+**Yöntem.** Tek parametreli (OAT) analiz: her seferinde bir ayar değişir, diğerleri varsayılanda kalır. Aynı 30 ayar tohumu ve 5 profil kullanılmıştır. Değerler tam model (M6) içindir. Sınıflandırmada Recall (P2) Protokol 2'yi, Recall (P1) yalnızca karar verilen konuları ifade eder. F1 değerlerinin tohumlar arası standart sapması yaklaşık 0,03'tür (w_a = 0,60 ve 0,70'te 0,04–0,05), bu nedenle 0,03'ten küçük F1 farkları anlamlı sayılmamalıdır. Varsayılan ayar satırı, önceki M6 sonuçlarıyla birebir aynı çıkmıştır (doğrulama).
+
+**Sınıflandırma**
+
+| Ayar | Precision | Recall (P2) | Recall (P1) | F1 | FPR |
+|---|---|---|---|---|---|
+| λ = 0,00 | 0,943 | 0,350 | 0,495 | 0,510 | 0,030 |
+| λ = 0,03 | 0,970 | 0,691 | 0,977 | 0,806 | 0,030 |
+| **λ = 0,05 (varsayılan)** | 0,970 | 0,705 | 0,997 | 0,816 | 0,030 |
+| λ = 0,08 | 0,966 | 0,707 | 0,998 | 0,815 | 0,034 |
+| λ = 0,12 | 0,951 | 0,707 | 0,998 | 0,810 | 0,050 |
+| **w = 0,50 / 0,30 / 0,20 (varsayılan)** | 0,970 | 0,705 | 0,997 | 0,816 | 0,030 |
+| w = 0,60 / 0,20 / 0,20 | 0,966 | 0,648 | 0,915 | 0,774 | 0,031 |
+| w = 0,40 / 0,40 / 0,20 | 0,970 | 0,705 | 0,997 | 0,816 | 0,030 |
+| w = 0,40 / 0,30 / 0,30 | 0,969 | 0,707 | 0,998 | 0,817 | 0,031 |
+| w = 0,34 / 0,33 / 0,33 | 0,966 | 0,707 | 0,998 | 0,815 | 0,034 |
+| w = 0,70 / 0,20 / 0,10 | 0,952 | 0,425 | 0,600 | 0,586 | 0,030 |
+| w = 0,30 / 0,50 / 0,20 | 0,970 | 0,704 | 0,995 | 0,815 | 0,030 |
+| StatusThresh = 0,45 | 0,994 | 0,697 | 0,985 | 0,819 | 0,006 |
+| **StatusThresh = 0,50 (varsayılan)** | 0,970 | 0,705 | 0,997 | 0,816 | 0,030 |
+| StatusThresh = 0,55 | 0,862 | 0,707 | 0,998 | 0,775 | 0,153 |
+| DefThresh = 0,40 | 0,966 | 0,707 | 0,998 | 0,815 | 0,034 |
+| **DefThresh = 0,45 (varsayılan)** | 0,970 | 0,705 | 0,997 | 0,816 | 0,030 |
+| DefThresh = 0,50 | 0,970 | 0,691 | 0,977 | 0,806 | 0,030 |
+| DefThresh = 0,55 | 0,960 | 0,535 | 0,755 | 0,685 | 0,030 |
+| Gerçek eşik = 0,45 | 0,970 | 0,717 | 0,997 | 0,824 | 0,029 |
+| **Gerçek eşik = 0,50 (varsayılan)** | 0,970 | 0,705 | 0,997 | 0,816 | 0,030 |
+| Gerçek eşik = 0,55 | 0,970 | 0,685 | 0,981 | 0,803 | 0,031 |
+| T_ideal = 2 gün | 0,844 | 0,707 | 0,998 | 0,768 | 0,175 |
+| T_ideal = 4 gün | 0,955 | 0,707 | 0,998 | 0,812 | 0,045 |
+| **T_ideal = 7 gün (varsayılan)** | 0,970 | 0,705 | 0,997 | 0,816 | 0,030 |
+
+StatusThresh, DefThresh ve gerçek eşik değiştiğinde sıralama değişmez (bu eşikler P skorunu etkilemez).
+
+**Sıralama (P skoru)**
+
+ρ D ve ρ P, ilgili skorun varsayılan ayardaki sıralamayla Spearman korelasyonudur. Top-3, ilk üç konunun varsayılan ayarla örtüşme oranıdır.
+
+| Ayar | P@3 (A) | Sp (A) | P@3 (B) | Sp (B) | ρ D | ρ P | Top-3 |
+|---|---|---|---|---|---|---|---|
+| λ = 0,00 | 0,424 | 0,256 | 0,824 | 0,898 | 0,923 | 0,971 | 0,920 |
+| λ = 0,03 | 0,431 | 0,281 | 0,833 | 0,900 | 0,989 | 0,995 | 0,982 |
+| **λ = 0,05 (varsayılan)** | 0,438 | 0,284 | 0,824 | 0,897 | 1,000 | 1,000 | 1,000 |
+| λ = 0,08 | 0,440 | 0,285 | 0,824 | 0,894 | 0,984 | 0,994 | 0,984 |
+| λ = 0,12 | 0,436 | 0,280 | 0,813 | 0,891 | 0,970 | 0,989 | 0,969 |
+| w = 0,60 / 0,20 / 0,20 | 0,427 | 0,263 | 0,829 | 0,900 | 0,963 | 0,984 | 0,958 |
+| w = 0,40 / 0,40 / 0,20 | 0,440 | 0,294 | 0,809 | 0,886 | 0,964 | 0,982 | 0,944 |
+| w = 0,40 / 0,30 / 0,30 | 0,440 | 0,300 | 0,807 | 0,876 | 0,963 | 0,977 | 0,944 |
+| w = 0,34 / 0,33 / 0,33 | 0,440 | 0,311 | 0,796 | 0,864 | 0,939 | 0,963 | 0,927 |
+| w = 0,70 / 0,20 / 0,10 | 0,427 | 0,241 | 0,818 | 0,897 | 0,882 | 0,950 | 0,893 |
+| w = 0,30 / 0,50 / 0,20 | 0,433 | 0,315 | 0,796 | 0,864 | 0,911 | 0,960 | 0,924 |
+| T_ideal = 2 gün | 0,416 | 0,241 | 0,831 | 0,900 | 0,906 | 0,959 | 0,918 |
+| T_ideal = 4 gün | 0,438 | 0,283 | 0,822 | 0,896 | 0,964 | 0,981 | 0,956 |
+
+**Bayes düzeltmesinin etiket etkisi** (M1: C/N < t, M2: (C + 2)/(N + 4) < t; 5 profil, gerçek eşik 0,50)
+
+| t | Yöntem | Precision | Recall | F1 | FPR | M1 ve M2 etiketi farklı konu |
+|---|---|---|---|---|---|---|
+| 0,45 | M1 | 0,975 | 0,475 | 0,636 | 0,017 | 1 / 1500 |
+| 0,45 | M2 | 0,975 | 0,474 | 0,635 | 0,017 | |
+| 0,50 | M1 | 0,942 | 0,484 | 0,638 | 0,040 | 0 / 1500 |
+| 0,50 | M2 | 0,942 | 0,484 | 0,638 | 0,040 | |
+| 0,55 | M1 | 0,806 | 0,532 | 0,639 | 0,171 | 1 / 1500 |
+| 0,55 | M2 | 0,804 | 0,532 | 0,638 | 0,172 | |
+
+**N_min duyarlılığı** (ek karma örneklem profili; 30 tohum × 10 konu = 300 konu, sayılar havuzlanmış, Protokol 2; gerçek eksik konu 157/300)
+
+| N_min | TP | FP | FN | TN | Precision | Recall | F1 | FPR | Kapsam |
+|---|---|---|---|---|---|---|---|---|---|
+| 3 | 122 | 31 | 35 | 112 | 0,797 | 0,777 | 0,787 | 0,217 | 1,00 |
+| 5 (varsayılan) | 113 | 26 | 44 | 117 | 0,813 | 0,720 | 0,764 | 0,182 | 0,91 |
+| 8 | 95 | 20 | 62 | 123 | 0,826 | 0,605 | 0,699 | 0,140 | 0,79 |
+| 10 | 84 | 19 | 73 | 124 | 0,816 | 0,535 | 0,646 | 0,133 | 0,71 |
+
+**Bulgular:**
+
+- **Unutma hızı (λ).** λ = 0 yapıldığında tam model unutmasız M4'e iner (Precision 0,943, Recall 0,350, F1 0,510 değerleri M4 ile aynıdır). Unutma bileşeni, P3 profilindeki başarılı ama unutulmuş konuların yakalanması için gereklidir (λ = 0 iken bu konularda D skoru 0,45 eşiğine ulaşamaz). λ ≥ 0,05'te sonuç doygundur, λ = 0,03'te bile Recall (P1) 0,977'dir. λ büyüdükçe FPR artar (0,030 → 0,050). Sıralamaya katkısı küçüktür (λ = 0 ile varsayılan arasında P@3 (A) 0,424 → 0,438, Sp (A) 0,256 → 0,284) ve sıralama λ'ya dayanıklıdır (ρ P ≥ 0,971, Top-3 ≥ 0,92). λ = 0 iken R sabit 1 olur ama F hâlâ Δt'ye bağlıdır. Bölüm 9.2'deki M5 − M2 farkının ne kadarının R'den, ne kadarının F'den geldiği henüz ayrıştırılmamıştır.
+- **Ağırlıklar.** Sınıflandırma w_a ≤ 0,50 için kararlıdır (F1 0,815–0,817). w_a = 0,60'ta düşer (F1 0,774, Recall (P1) 0,915) ve w_a = 0,70'te çöker (F1 0,586, Recall (P1) 0,600). Neden: P3 profilindeki konuların D değerleri DefThresh = 0,45'e yakındır (örnek bir öğrencide 0,48–0,59). w_a büyüdükçe D bu eşiğin altına iner ve "Tekrar" kararı kaybolur. Varsayılan ağırlıklar kararlı bölgededir ama düşüşün başladığı noktaya (w_a = 0,60) yalnızca 0,10 uzaklıktadır. Sıralama ağırlıklara dayanıklıdır (ρ P ≥ 0,950, Top-3 ≥ 0,893). w_a azaldıkça referans A'daki Spearman artar (0,284 → 0,311), referans B'dekiler azalır (0,897 → 0,864). İki referans bu açıdan zıt yönde davranır.
+- **Durum eşiği (StatusThresh).** Eşik yükseldikçe yanlış alarm artar: FPR 0,006 → 0,030 → 0,153 ve Precision 0,994 → 0,970 → 0,862. Recall neredeyse sabittir. F1'in 0,45 ve 0,50 arasındaki farkı (0,819 ve 0,816) standart sapma içindedir.
+- **Tekrar eşiği (DefThresh).** 0,40–0,50 arasında kararlıdır (F1 0,806–0,816), 0,55'te çöker (Recall (P1) 0,755, F1 0,685). Nedeni yine P3'ün D değerlerinin eşiğe yakın olmasıdır. Varsayılan 0,45, çöküşe 0,10 uzaklıktadır.
+- **Gerçek eksik eşiği.** Algoritmanın eşiği 0,50'de sabitken gerçek eşiği ±0,05 kaydırmak F1'i en çok 0,013 değiştirir (0,824 / 0,816 / 0,803). Bu duyarsızlığın bir nedeni, P2 ve P3'ün θ_etkin değerlerinin eşikten uzak olmasıdır (örnek öğrencilerde P2 0,16–0,33, P3 0,09–0,21), yani veri eşik civarında yoğunlaşmamıştır.
+- **Ideal tekrar aralığı (T_ideal).** T_ideal küçüldükçe F daha erken doyar ve düzenli çalışan P1 öğrencilerine bile "Tekrar" önerilir: T_ideal = 7 → 4 → 2 için FPR 0,030 → 0,045 → 0,175, Precision 0,970 → 0,955 → 0,844. Rapor T_ideal ∈ [2, 7] aralığını verdiğinden T_ideal = 2 geçerli bir değerdir. Bu durum, T_ideal = 7 varsayımına dayanan sonuçların bir sınırlılığıdır. Uygulamada T_ideal konu bazında öğrencinin çalışma ritmine uygun seçilmelidir.
+- **Bayes düzeltmesinin etiket etkisi.** Eşik 0,50 olduğunda M1 ve M2 etiketleri aynıdır (0/1500). Eşik 0,45 ve 0,55 olduğunda bile 1500 konunun yalnızca 1'inde ayrışırlar. Bunun nedeni bu verideki soru sayılarının ya çok küçük (N ≤ 3) ya da büyük (N ≥ 30) olmasıdır. Bayes'in etiket etkisi orta örneklemde (N = 4–29) beklenir ve henüz sınanmamıştır.
+- **N_min.** N_min arttıkça Kapsam 1,00 → 0,71, Recall 0,777 → 0,535 ve FPR 0,217 → 0,133 olur. Precision neredeyse sabittir (0,797 → 0,816). Protokol 2'de karar verilmeyen konu "müdahale yok" sayıldığından bu ölçüt küçük N_min'i yapısal olarak kayırır. Sonuç, kararlı bir optimum değil bir **kapsam ve yanlış alarm ödünleşimidir**. N_min = 5, bu ödünleşimin orta noktasıdır. Ek profilde 300 konu havuzlandığından sayılar ±0,03–0,05 düzeyinde sapabilir (güven aralığı hesaplanmamıştır).
+
+**Genel özet.** (a) Öneri sıralaması incelenen tüm ayarlara karşı dayanıklıdır. (b) Sınıflandırmadaki yüksek Recall büyük ölçüde P3 profilinin D değerlerinin 0,45 eşiğine yakınlığına bağlıdır ve w_a, DefThresh ile λ'ya karşı uçurum biçiminde duyarlıdır. (c) Yanlış alarm oranını esas olarak StatusThresh ve T_ideal belirler. Analiz tek parametrelidir, parametre etkileşimleri (örneğin w_a ile DefThresh birlikte) incelenmemiştir.
+
+---
+
+## 10. Sınırlılıklar
+
+1. **Sentetik veri, geliştirilen yöntemin tanımlı koşullar altındaki davranışını doğrular. Gerçek öğrencilerin öğrenme başarısını artırdığını kanıtlamaz.**
+2. Gerçek etiket ve algoritma aynı üstel unutma ailesine dayanır. Bağımsızlığı artırmak için güç yasası ile çapraz test yapılacaktır.
+3. Sıralama referansları (A ve B) algoritmanın mantığına yakındır. Algoritma formülünden türemeyen bağımsız bir referans (örneğin beklenen puan kazancı) için danışmanla görüşülecektir.
+4. P5 (dinamik gelişim) tek bir anlık görüntü ile değerlendirilmiştir. Adaptasyon gecikmesi zaman içinde adım adım simülasyonla ölçülecektir.
+5. Profil parametreleri (özellikle P4'ün θ aralığı ve W_exam üretimi) modelleme varsayımlarıdır.
+6. Tüm sonuçlar ayar setindedir. Nihai değerlendirme için test seti ayrı tutulmaktadır.
+7. Duyarlılık analizi tek parametrelidir. Parametre etkileşimleri incelenmemiştir. N_min analizi raporda olmayan tek bir ek profile ve havuzlanmış 300 konuya dayanır.
+8. Sınıflandırmadaki yüksek Recall, P3 profilinin D değerlerinin DefThresh'e yakınlığına bağlıdır. w_a ≥ 0,60 veya DefThresh ≥ 0,55 olduğunda bu sonuç çöker.
+
+---
+
+## 11. Açık işler (7–10. hafta)
+
+- Güç yasası ile üretilmiş veride çapraz test.
+- Zaman içinde adım adım simülasyon (P5, adaptasyon gecikmesi).
+- Sıralamadaki katkının R (unutma) ve F (çalışma aralığı) bileşenlerine ayrıştırılması.
+- Bayes düzeltmesinin etiket etkisinin orta örneklemde (N = 4–29) sınanması.
+- Parametre etkileşimlerinin incelenmesi (örneğin w_a ile DefThresh).
+- Test seti ile nihai değerlendirme (yalnızca ayarlar dondurulduktan sonra).
+- Hesaplama süresi (100 / 500 / 1000 konu).
+- Bağımsız referans konusunda danışman görüşü.

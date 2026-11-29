@@ -85,5 +85,10 @@ public class RecommendationEngineTests
     {
         Assert.Throws<ArgumentException>(() => Degerlendir(n: 3, c: 5, dt: 1));
         Assert.Throws<ArgumentException>(() => Degerlendir(n: 3, c: 1, dt: -1));
+        Assert.Throws<ArgumentException>(() => Degerlendir(n: 3, c: -1, dt: 1));
+        Assert.Throws<ArgumentException>(() => RecommendationEngine.Evaluate(
+            new TopicProgress("Konu", 10, 5, 1, ExamWeight: 0), P));
+        Assert.Throws<ArgumentException>(() => RecommendationEngine.Evaluate(
+            new TopicProgress("Konu", 10, 5, 1, IdealIntervalDays: 0), P));
     }
 }

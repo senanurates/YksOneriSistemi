@@ -176,15 +176,15 @@ public static class DuyarlilikDeney
         {
             Console.WriteLine();
             Console.WriteLine("=== " + grup.Key + " ===");
-            Console.WriteLine("SINIFLANDIRMA (M6 tam model; F1 = ortalama +/- std; P1/P2 = Protokol 1/2)");
+            Console.WriteLine("SINIFLANDIRMA (M6 tam model; F1 = ortalama +/- std; Prot1/Prot2 = Protokol 1/2)");
             Console.WriteLine(
-                $"{"Ayar",-34} {"Precision",9} {"Recall(P2)",10} {"Recall(P1)",10} {"F1(P2)",15} {"FPR(P2)",8} {"Kapsam",7}");
+                $"{"Ayar",-34} {"Precision",9} {"Recall(Prot2)",13} {"Recall(Prot1)",13} {"F1(Prot2)",15} {"FPR(Prot2)",10} {"Kapsam",7}");
             foreach (var (sc, r) in grup)
             {
                 Console.WriteLine(
                     $"{Etiket(sc),-34} {Ort(r.A2.Select(q => q.Precision)),9:F3} " +
-                    $"{Ort(r.A2.Select(q => q.Recall)),10:F3} {Ort(r.A1.Select(q => q.Recall)),10:F3} " +
-                    $"{OrtStd(r.A2.Select(q => q.F1)),15} {Ort(r.A2.Select(q => q.Fpr)),8:F3} " +
+                    $"{Ort(r.A2.Select(q => q.Recall)),13:F3} {Ort(r.A1.Select(q => q.Recall)),13:F3} " +
+                    $"{OrtStd(r.A2.Select(q => q.F1)),15} {Ort(r.A2.Select(q => q.Fpr)),10:F3} " +
                     $"{Ort(r.A2.Select(q => q.Coverage)),7:F2}");
             }
 
@@ -200,15 +200,15 @@ public static class DuyarlilikDeney
             }
         }
 
-        BayesEtiketEtkisi(ogrenciler);
-        NMinEkProfil(baseSeed);
+        BayesEtiketEtkisi(ogrenciler, setAdi);
+        NMinEkProfil(baseSeed, setAdi);
 
         // CSV
         var inv = CultureInfo.InvariantCulture;
         string F(double v) => double.IsNaN(v) ? "" : v.ToString("F4", inv);
         var csv = new StringBuilder();
         csv.AppendLine("Grup,Etiket,Lambda,NMin,Wa,Wr,Wf,StatusThresh,DefThresh,GercekEsik,TIdeal," +
-                       "Precision,RecallP2,RecallP1,F1,FprP2,Kapsam,P3A,SpA,P3B,SpB,RhoD,RhoP,Top3");
+                       "Precision,RecallProt2,RecallProt1,F1Prot2,FprProt2,Kapsam,P3A,SpA,P3B,SpB,RhoD,RhoP,Top3");
         foreach (var (sc, r) in sonuclar)
         {
             var p = sc.P;
@@ -230,8 +230,12 @@ public static class DuyarlilikDeney
     }
 
     // ---- Bayes duzeltmesinin etiket etkisi ----
-    private static void BayesEtiketEtkisi(List<Ogrenci> ogrenciler)
+    private static void BayesEtiketEtkisi(List<Ogrenci> ogrenciler, string setAdi)
     {
+        var inv = CultureInfo.InvariantCulture;
+        string F(double v) => double.IsNaN(v) ? "" : v.ToString("F4", inv);
+        var csv = new StringBuilder();
+        csv.AppendLine("Esik,Yontem,Precision,Recall,F1,FPR,FarkliKonu,ToplamKonu");
         var p = new AlgorithmParameters();
         int PC = Profiles.All.Length;
 
@@ -273,12 +277,26 @@ public static class DuyarlilikDeney
             Console.WriteLine(
                 $"{"",-6} {"M2",-8} {Ort(m2.Select(q => q.Precision)),9:F3} {Ort(m2.Select(q => q.Recall)),8:F3} " +
                 $"{Ort(m2.Select(q => q.F1)),8:F3} {Ort(m2.Select(q => q.Fpr)),8:F3}");
+
+            foreach (var (ad, l) in new[] { ("M1", m1), ("M2", m2) })
+                csv.AppendLine(string.Join(",", F(t), ad,
+                    F(Ort(l.Select(q => q.Precision))), F(Ort(l.Select(q => q.Recall))),
+                    F(Ort(l.Select(q => q.F1))), F(Ort(l.Select(q => q.Fpr))), farkli, toplam));
         }
+
+        Directory.CreateDirectory("ciktilar");
+        string yol = Path.Combine("ciktilar", $"duyarlilik_bayes_{setAdi}.csv");
+        File.WriteAllText(yol, csv.ToString(), Encoding.UTF8);
+        Console.WriteLine($"CSV yazildi: {yol}");
     }
 
     // ---- N_min duyarliligi: ek karma orneklem profili ----
-    private static void NMinEkProfil(int baseSeed)
+    private static void NMinEkProfil(int baseSeed, string setAdi)
     {
+        var inv = CultureInfo.InvariantCulture;
+        string F(double v) => double.IsNaN(v) ? "" : v.ToString("F4", inv);
+        var csv = new StringBuilder();
+        csv.AppendLine("NMin,TP,FP,FN,TN,Precision,Recall,F1,FPR,Kapsam,GercekEksik,ToplamKonu");
         int ekBase = baseSeed + 300; // ana deneylerdeki tohumlarla cakismaz
         Console.WriteLine();
         Console.WriteLine("=== N_min DUYARLILIGI (EK karma orneklem profili, raporda yok) ===");
@@ -313,7 +331,16 @@ public static class DuyarlilikDeney
             Console.WriteLine(
                 $"{nmin,5} {c.TP,5} {c.FP,5} {c.FN,5} {c.TN,5} {c.Precision,10:F3} {c.Recall,8:F3} " +
                 $"{c.F1,8:F3} {c.Fpr,8:F3} {c.Coverage,8:F2}");
+
+            csv.AppendLine(string.Join(",", nmin, c.TP, c.FP, c.FN, c.TN,
+                F(c.Precision), F(c.Recall), F(c.F1), F(c.Fpr), F(c.Coverage),
+                gercekEksik, SeedSayisi * 10));
         }
+
+        Directory.CreateDirectory("ciktilar");
+        string yol = Path.Combine("ciktilar", $"duyarlilik_nmin_{setAdi}.csv");
+        File.WriteAllText(yol, csv.ToString(), Encoding.UTF8);
+        Console.WriteLine($"CSV yazildi: {yol}");
     }
 
     // ---- Yardimcilar ----

@@ -12,6 +12,8 @@ public static class RecommendationEngine
             throw new ArgumentException("DaysSinceLastStudy negatif olamaz.");
         if (t.IdealIntervalDays <= 0)
             throw new ArgumentException("IdealIntervalDays sifirdan buyuk olmali.");
+        if (t.ExamWeight <= 0)
+            throw new ArgumentException("ExamWeight sifirdan buyuk olmali.");
 
         int n = t.SolvedCount;
         double s = Formulas.SmoothedAccuracy(t.CorrectCount, n, p);

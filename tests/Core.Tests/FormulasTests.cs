@@ -97,6 +97,15 @@ public class FormulasTests
             $"N={n}: beklenen {beklenen}, hesaplanan {gercek:F5}");
     }
 
+    // F seans (rapor 5.3 alternatifi): 1 - min(1, S14 / 4)
+    [Theory]
+    [InlineData(0, 1.00)]
+    [InlineData(2, 0.50)]
+    [InlineData(4, 0.00)]
+    [InlineData(8, 0.00)]
+    public void FrekansSeansTablosu(int s14, double beklenen)
+        => Assert.Equal(beklenen, Formulas.FrequencyGapSessions(s14, P.SessionTarget), 3);
+
     [Fact]
     public void Sinir_HicSoruCozulmemis()
     {

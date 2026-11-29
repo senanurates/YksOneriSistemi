@@ -1,7 +1,7 @@
 # Model Dokümanı: Eksik Konu Belirleme ve Çalışma Önerisi Algoritması
 
 Sena Nur Ateş (230401055) · Danışman: Dr. Öğr. Üyesi Ali Murat Tiryaki
-Durum: ara değerlendirme taslağı, sürüm 3 (sürüm 2: duyarlılık analizi, bölüm 9.3; sürüm 3: W_exam girdi kontrolü, NDCG@5, tüm duyarlılık tablolarının CSV çıktısı, protokol etiketleri ve açık işler güncellendi). Sonuçlar yalnızca **ayar seti** (tohum 1000–1299) üzerindedir. Test seti henüz çalıştırılmamıştır.
+Durum: ara değerlendirme taslağı, sürüm 3 (sürüm 2: duyarlılık analizi, bölüm 9.3; sürüm 3: W_exam girdi kontrolü, NDCG@5, tüm duyarlılık tablolarının CSV çıktısı, protokol etiketleri, F_seans karşılaştırması (bölüm 9.4) ve politika kural uyumu (bölüm 9.5) eklendi). Sonuçlar yalnızca **ayar seti** (tohum 1000–1299) üzerindedir. Test seti henüz çalıştırılmamıştır.
 
 Bu doküman kod (`src/Core`, `src/Simulation`) ile birebir uyumludur. Raporda yazmayan varsayımlar 6. bölümde ayrıca listelenmiştir.
 
@@ -29,8 +29,9 @@ Ayrıca **eksiklik/ihtiyaç skoru (D)** ile **çalışma önceliği (P)** ayrı 
 | `DaysSinceLastStudy` | Δt | gerçek ≥ 0 | Son çalışmadan beri geçen gün |
 | `ExamWeight` | W_exam | gerçek > 0 | Konunun sınav ağırlığı (varsayılan 1,5) |
 | `IdealIntervalDays` | T_ideal | gerçek > 0 | İdeal tekrar aralığı, gün (varsayılan 7) |
+| `SessionsLast14Days` | S_14 | tamsayı ≥ 0, isteğe bağlı | Son 14 gündeki oturum sayısı. Yalnızca F seans modunda kullanılır |
 
-Geçersiz girdi (C > N, negatif N, C veya Δt, T_ideal ≤ 0, W_exam ≤ 0) `ArgumentException` fırlatır.
+Geçersiz girdi (C > N, negatif N, C veya Δt, T_ideal ≤ 0, W_exam ≤ 0, F seans modunda S_14 yok veya negatif) `ArgumentException` fırlatır.
 
 ---
 
@@ -47,6 +48,8 @@ Geçersiz girdi (C > N, negatif N, C veya Δt, T_ideal ≤ 0, W_exam ≤ 0) `Arg
 | StatusThresh | 0,50 | Eşik | S bunun altındaysa Durum = Eksik |
 | DefThresh | 0,45 | Eşik | D bunun üstündeyse Tekrar |
 | ExplorationCoef | 0,20 | Modelleme varsayımı | Keşif bonusu katsayısı |
+| FrequencyMode | Interval | Model seçimi | F'nin kaynağı: Interval (Δt'den) veya Sessions (S_14'ten), bölüm 9.4 |
+| SessionTarget | 4 | Rapor 5.3 | Sessions modunda 14 günde hedeflenen oturum sayısı |
 
 Hiçbir parametre literatürden türetilmiş kesin bir değer değildir. Duyarlılık analizi ile sınanacaktır (λ ∈ {0,03; 0,05; 0,08}, N_min ∈ {3; 5; 8; 10}, eşikler ∈ {0,45; 0,50; 0,55}, ağırlıklar).
 
@@ -62,6 +65,7 @@ Aşağıdaki tüm bileşenler **aynı yönde** yorumlanır: değer arttıkça ko
 | γ | Örneklem ağırlığı | 1 − exp(−N / K_min) | [0, 1) |
 | R | Bilgi tazeliği göstergesi | exp(−λ·Δt) | (0, 1] |
 | F | Çalışma aralığı açığı | min(1, Δt / T_ideal) | [0, 1] |
+| F_seans | Oturum sıklığı açığı (alternatif, varsayılan değil) | 1 − min(1, S_14 / 4) | [0, 1] |
 | D | İhtiyaç skoru | w_a·(1 − S) + w_r·(1 − R) + w_f·F | [0, 1] |
 | P | Öncelik skoru | D · W_exam · (1 + ExplorationCoef·(1 − γ)) | [0, 3,6] |
 
@@ -71,7 +75,7 @@ P'nin üst sınırı W_exam ∈ [1, 3] için 3 × 1,2 = 3,6'dır.
 
 - **γ istatistiksel bir güven düzeyi değildir.** Örneklem büyüklüğüne bağlı sezgisel bir ağırlık fonksiyonudur.
 - **R, öğrencinin gerçekte ne kadar unuttuğunu ölçmez.** Son çalışma tarihine bağlı varsayımsal bir bilgi tazeliği göstergesidir.
-- **R ve F ikisi de Δt'ye bağlıdır** (toplam ağırlık w_r + w_f = 0,50). Bu bir model kısıtıdır. Alternatif olarak F'nin son 14 gündeki oturum sayısından türetilmesi ileride sınanacaktır.
+- **R ve F ikisi de Δt'ye bağlıdır** (toplam ağırlık w_r + w_f = 0,50). Bu bir model kısıtıdır. F'nin son 14 gündeki oturum sayısından türetilen alternatifi (F_seans) bölüm 9.4'te sınanmıştır.
 - **Yüksek D, kesin eksiklik demek değildir**, çalışma ihtiyacı demektir. Az soru çözülmüş bir konuda yüksek P, kesin eksiklik değil keşif önceliğidir.
 
 ---
@@ -119,7 +123,10 @@ Konular P'ye göre büyükten küçüğe sıralanır.
 | 6 | P4 profilinin gizli yeterliliği için rapor "bilinmiyor" diyor. Bu çalışmada θ ∈ [0,10; 0,90] alındı | Sentetik veri |
 | 7 | Geçmiş cevaplar unutma başlamadan önceki yeterliliğe göre (olasılık θ) üretilir. Unutma yalnızca gerçek etiketi (θ_etkin) belirler | Sentetik veri |
 | 8 | γ, S_max/S_min ve R tabloları ±0,001 toleransla karşılaştırılır. Rapor 5.6'daki 5 senaryonun S, γ, D, P değerleri ise rapordaki gibi 2 ondalığa yuvarlanarak karşılaştırılır (rapor tabloları yuvarlanmıştır) | Birim testleri |
-| 9 | N_min duyarlılığı için raporda olmayan **ek bir karma örneklem profili** kullanıldı (bölüm 7) | Yalnızca bölüm 9.3, N_min analizi |
+| 9 | N_min duyarlılığı için raporda olmayan **ek bir karma örneklem profili** kullanıldı (bölüm 7) | Bölüm 9.3 (N_min) ve 9.5 (politika uyumu) |
+| 10 | **S_14 tutarlılığı:** Δt > 14 ise S_14 = 0, Δt ≤ 14 ise S_14 ≥ 1 yapılır (son çalışma 14 günden eskiyse son 14 günde oturum olamaz). Yalnızca S_14 düzeltilir, rastgele sayı sırası değişmez | Sentetik veri. Önceki tüm sonuçlar birebir aynı kalmıştır (S_14 yalnızca bölüm 9.4 ve 9.5'te kullanılır) |
+| 11 | **Uzman kural eşikleri** (N < 5, C/N < 0,50, C/N ≥ 0,70 ve Δt > 10) Ekim 2026 öneri raporundaki uzman kural setinden alındı. "Taze" için Δt ≤ 3, "ağır eksik" için W_exam ≥ 2,0 kullanıldı | Bölüm 9.5 |
+| 12 | Sıralama kuralları için **karma öğrenci**: her tohumda 5 profilin her birinden ilk 2 konu (10 konu). Tek profilli öğrencide tüm konular aynı türden olduğu için bu kurallar sınanamaz | Bölüm 9.5 |
 
 **Madde 7 önemlidir.** Raporun literal ifadesi (`θ_etkin = θ·exp(−λ_üretici·Δt)` ile cevap üretme) uygulansaydı, P3 profilinin geçmiş cevapları da unutmayla düşük çıkardı ve P3'ün amacı olan "başarısı yüksek ama unutmuş" öğrenci üretilemezdi. Kodda bu seçim `cevaplarUnutmaliUretilsin` bayrağı ile değiştirilebilir (varsayılan `false`).
 
@@ -143,22 +150,22 @@ Her öğrenci için 10 konu üretilir. Her konu için: gizli yeterlilik θ, üre
 | P4 Düşük Örneklem | 0,10–0,90 | 1–3 | 0–1 | 1–20 | 0,02–0,08 | K1 kuralı |
 | P5 Dinamik Gelişim | 0,40 → 0,75 | 50–90 | 5–9 | 1–3 | 0,05 | Kümülatif başarının geç güncellenmesi |
 
-S_14 şu an yalnızca üretiliyor ve kaydediliyor. Algoritma henüz kullanmıyor (F, Δt'den türetiliyor).
+S_14 varsayılan algoritmada kullanılmaz (F, Δt'den türetilir). Yalnızca F seans modunda (bölüm 9.4) kullanılır. **S_14, θ'dan bağımsız üretilir**: gerçek eksik etiketi yalnızca θ, λ_üretici ve Δt'ye bağlıdır (bkz. bölüm 9.4 yorumu).
 
-**Ek profil (raporda yok):** Yukarıdaki 5 profilde hiçbir konunun soru sayısı 4–29 aralığında değildir (P4 en çok 3, diğerleri en az 30). Bu yüzden N_min = 5, 8 ve 10 bu verilerle ayırt edilemez. N_min duyarlılığı için ayrıca bir **EK Karma Örneklem** profili kullanılmıştır: θ ∈ [0,40; 0,95], N ∈ [3, 30], Δt ∈ [1, 14] gün, λ_üretici ∈ [0,02; 0,06]. Bu profil yalnızca bölüm 9.3'teki N_min analizinde kullanılır, diğer deneylere dahil değildir. Tohumlar: baseSeed + 300 + s (ana deney tohumlarıyla çakışmaz).
+**Ek profil (raporda yok):** Yukarıdaki 5 profilde hiçbir konunun soru sayısı 4–29 aralığında değildir (P4 en çok 3, diğerleri en az 30). Bu yüzden N_min = 5, 8 ve 10 bu verilerle ayırt edilemez. N_min duyarlılığı için ayrıca bir **EK Karma Örneklem** profili kullanılmıştır: θ ∈ [0,40; 0,95], N ∈ [3, 30], Δt ∈ [1, 14] gün, λ_üretici ∈ [0,02; 0,06]. Bu profil yalnızca bölüm 9.3'teki N_min analizinde ve bölüm 9.5'teki politika uyumunda kullanılır, diğer deneylere dahil değildir. Tohumlar: baseSeed + 300 + s (ana deney tohumlarıyla çakışmaz).
 
 ### Tohum ve tekrarlanabilirlik
 
 - Tohum = `baseSeed + 10·s + profilIndeksi`, s = 0…29.
 - **Ayar seti:** baseSeed = 1000 (tohum 1000–1299). **Test seti:** baseSeed = 5000 (5000–5299).
 - Test seti kodda kilitlidir. Yalnızca `... test nihai` argümanıyla çalışır.
-- Tüm sonuçlar `ciktilar/` altına CSV olarak yazılır (tohum dahil): `ornek_ogrenciler.csv`, `metrik_<set>.csv`, `siralama_<set>.csv`, `duyarlilik_<set>.csv`, `duyarlilik_bayes_<set>.csv`, `duyarlilik_nmin_<set>.csv`. Sınır analizi (bölüm 8) yalnızca konsola yazılır ve birim testleriyle doğrulanır.
+- Tüm sonuçlar `ciktilar/` altına CSV olarak yazılır (tohum dahil): `ornek_ogrenciler.csv`, `metrik_<set>.csv`, `siralama_<set>.csv`, `duyarlilik_<set>.csv`, `duyarlilik_bayes_<set>.csv`, `duyarlilik_nmin_<set>.csv`, `fseans_<set>.csv`, `politika_<set>.csv`. Sınır analizi (bölüm 8) yalnızca konsola yazılır ve birim testleriyle doğrulanır.
 
 ---
 
 ## 8. Doğrulama (birim testleri ve sınır analizi)
 
-`dotnet test`: **43 test, 43 geçti.** İçerik: rapor 5.6'daki 5 senaryo (S, γ, D, P, Durum, Eylem), N = 4 → 5 geçişi, γ ve S_max/S_min tabloları, R tablosu (9 hücre), "Eksik ⇔ 2C < N" kuralı (N = 5…40), N < N_min için karar verilmemesi, DefThresh sınırı, sıralama ve geçersiz girdi (C > N, C < 0, Δt < 0, W_exam ≤ 0, T_ideal ≤ 0).
+`dotnet test`: **50 test, 50 geçti.** İçerik: rapor 5.6'daki 5 senaryo (S, γ, D, P, Durum, Eylem), N = 4 → 5 geçişi, γ ve S_max/S_min tabloları, R tablosu (9 hücre), "Eksik ⇔ 2C < N" kuralı (N = 5…40), N < N_min için karar verilmemesi, DefThresh sınırı, sıralama geçersiz girdi (C > N, C < 0, Δt < 0, W_exam ≤ 0, T_ideal ≤ 0) ve F seans modu (F_seans tablosu, S_14'ün varsayılan modda sonucu değiştirmemesi, senaryo 3'ün S_14 = 4 ve 0 için sonucu, S_14 eksik/negatif girdi).
 
 ### Örneklem büyüklüğüne göre davranış (dt = 1 gün)
 
@@ -359,6 +366,79 @@ StatusThresh, DefThresh ve gerçek eşik değiştiğinde sıralama değişmez (b
 
 **Genel özet.** (a) Öneri sıralaması incelenen tüm ayarlara karşı dayanıklıdır. (b) Sınıflandırmadaki yüksek Recall büyük ölçüde P3 profilinin D değerlerinin 0,45 eşiğine yakınlığına bağlıdır ve w_a, DefThresh ile λ'ya karşı uçurum biçiminde duyarlıdır. (c) Yanlış alarm oranını esas olarak StatusThresh ve T_ideal belirler. Analiz tek parametrelidir, parametre etkileşimleri (örneğin w_a ile DefThresh birlikte) incelenmemiştir.
 
+### 9.4 F bileşeninin alternatifi: F_seans
+
+**Yöntem.** Raporda (5.3) R ve F'nin ikisinin de Δt'ye bağlı olması model kısıtı olarak belirtilmiş ve F'nin son 14 gündeki oturum sayısından türetilmesi önerilmişti. Üç varyant karşılaştırıldı: **F aralık** = min(1, Δt / 7) (varsayılan), **F seans** = 1 − min(1, S_14 / 4) ve referans olarak **F yok** (w_f = 0). Tam model (M6), aynı 30 ayar tohumu ve 5 profil. Precision, F1 ve FPR Protokol 2'dir. Komut: `dotnet run --project src/Simulation -- fseans ayar`.
+
+| Varyant | Precision | Recall (Prot. 2) | Recall (Prot. 1) | F1 | FPR | P@3 (A) | Sp (A) | P@3 (B) | Sp (B) |
+|---|---|---|---|---|---|---|---|---|---|
+| **F aralık (varsayılan)** | 0,970 | 0,705 | 0,997 | 0,816 ± 0,031 | 0,030 | 0,438 | 0,284 | 0,824 | 0,897 |
+| F seans (S_14 / 4) | 0,970 | 0,704 | 0,995 | 0,815 ± 0,030 | 0,030 | 0,418 | 0,222 | 0,813 | 0,891 |
+| F yok (w_f = 0) | 0,944 | 0,354 | 0,500 | 0,514 ± 0,028 | 0,030 | 0,429 | 0,241 | 0,804 | 0,892 |
+
+**Profil bazında müdahale** (havuzlanmış, profil başına 300 konu; müdahale / FP / FN):
+
+| Varyant | P1 | P2 | P3 | P4 | P5 |
+|---|---|---|---|---|---|
+| F aralık | 0 / 0 / 0 | 298 / 0 / 2 | 300 / 0 / 0 | 0 / 0 / 250 | 19 / 19 / 0 |
+| F seans | 0 / 0 / 0 | 297 / 0 / 3 | 300 / 0 / 0 | 0 / 0 / 250 | 19 / 19 / 0 |
+| F yok | 0 / 0 / 0 | 297 / 0 / 3 | 3 / 0 / 297 | 0 / 0 / 250 | 19 / 19 / 0 |
+
+**Eşleştirilmiş fark (varyant − F aralık, %95 GA):**
+
+| Karşılaştırma | F1 | Recall | Sp (A) | Sp (B) | P@3 (A) |
+|---|---|---|---|---|---|
+| F seans − F aralık | −0,001 (belirsiz) | −0,001 (belirsiz) | −0,062 [−0,083; −0,042] (tutarlı kötüleşme) | −0,006 (belirsiz) | −0,020 (belirsiz) |
+| F yok − F aralık | −0,302 (tutarlı) | −0,352 (tutarlı) | −0,043 (tutarlı) | −0,005 (belirsiz) | −0,009 (belirsiz) |
+
+**Yorum:**
+
+- **Sınıflandırmada F seans ile F aralık arasında fark yoktur.** P3'te S_14 = 0 ve Δt ≥ 30 olduğundan iki tanım da F = 1 verir. P1 ve P5'te F seans daha küçüktür ama bu profillerde zaten Tekrar kararı yoktur. P5'teki 19 yanlış alarm D'den değil Durum = Eksik'ten gelir (kümülatif başarının geç güncellenmesi), bu yüzden F tanımından etkilenmez.
+- **Sıralamada F seans saf aciliyet referansında (A) tutarlı biçimde kötüdür** (Spearman −0,062). Bunun nedeni veri üreticisidir: S_14 θ'dan bağımsız üretilir ve gerçek eksik etiketi yalnızca θ, λ_üretici ve Δt'ye bağlıdır. F aralık Δt üzerinden gerçek etiketle ilişkilidir, F seans ise etiketle ilişkisiz bir değişkene bakar. **Bu sonuç F seansın kötü bir tanım olduğunu göstermez**, yalnızca bu sentetik veride oturum sıklığının bilgi düzeyine etkisinin modellenmediğini gösterir. Adil bir karşılaştırma, oturum sıklığının unutma hızını etkilediği bir üretici gerektirir (açık iş).
+- **F yok:** w_f = 0 yapıldığında P3'teki unutulmuş konuların neredeyse hepsi kaçırılır (300 yerine 3 müdahale) ve F1 0,816'dan 0,514'e düşer. λ = 0 (R yok) ile de benzer çöküş görülmüştü (bölüm 9.3, F1 0,510). Yani DefThresh = 0,45 iken P3'ün yakalanması **hem R'ye hem F'ye** bağlıdır. Not: bir bileşen kapatıldığında D'nin ölçeği küçülür, sabit eşikle yapılan bu karşılaştırma bileşenin bilgi katkısını ölçek etkisinden ayırmaz.
+- **Karar:** Varsayılan F aralık olarak bırakılmıştır. F seans kodda `FrequencyMode.Sessions` ile seçilebilir ve gerçek uygulama verisinde (oturum kayıtları) yeniden sınanmalıdır.
+
+### 9.5 Politika kural uyumu
+
+**Yöntem.** Rapor 7.1 Hedef 2'deki ölçüt: algoritmanın kararlarının uzman kurallarıyla örtüşme oranı. Uzman kuralları algoritmanın S, D, P skorlarını **kullanmaz**, yalnızca ham gözlemlere (N, C/N, Δt, W_exam) dayanır. Eşikler Ekim 2026 öneri raporundaki uzman kural setinden alınmıştır (bölüm 6, madde 11). Karşılaştırılan yöntemler: M1 Naive (C/N < 0,5 ise Acil Konu Tekrarı, değilse Pekiştir; sıralama 1 − C/N), M6 Tam (F aralık) ve M6 Tam (F seans). Komut: `dotnet run --project src/Simulation -- politika ayar`.
+
+**Eylem kuralları**
+
+| Kural | Koşul → beklenen eylem | Veri | Konu | M1 Naive | M6 (F aralık) | M6 (F seans) |
+|---|---|---|---|---|---|---|
+| U1 (K1) | N < 5 → Seviye Tespit | Ana 5 profil | 300 | %0 | %100 | %100 |
+| U2 (K2) | N ≥ 5, C/N < 0,50 → Acil Konu Tekrarı | Ana 5 profil | 316 | %100 | %100 | %100 |
+| U3 (K3) | N ≥ 5, C/N ≥ 0,70, Δt > 10 → Tekrar | Ana 5 profil | 283 | %0 | %100 | %100 |
+| U4 (K4) | N ≥ 5, C/N ≥ 0,70, Δt ≤ 3 → Pekiştir | Ana 5 profil | 131 | %100 | %100 | %100 |
+| U1 (K1) | N < 5 → Seviye Tespit | EK karma | 28 | %0 | %100 | %100 |
+| U2 (K2) | N ≥ 5, C/N < 0,50 → Acil Konu Tekrarı | EK karma | 60 | %100 | %100 | %100 |
+| U3 (K3) | N ≥ 5, C/N ≥ 0,70, Δt > 10 → Tekrar | EK karma | 39 | %0 | **%53,8** (21/39) | **%2,6** (1/39) |
+| U4 (K4) | N ≥ 5, C/N ≥ 0,70, Δt ≤ 3 → Pekiştir | EK karma | 32 | %100 | %100 | %100 |
+
+Ana profillerde 1500 konunun 1030'u, EK karma profilde 300 konunun 159'u bir kurala girer. Kalanlar için (0,50 ≤ C/N < 0,70 ya da C/N ≥ 0,70 ve 4 ≤ Δt ≤ 10) uzman kuralı tanımlı değildir.
+
+**Sıralama kuralları** (karma öğrenciler, 30 öğrenci; bölüm 6, madde 12)
+
+| Kural | Tanım | Sayım | M1 Naive | M6 (F aralık) | M6 (F seans) |
+|---|---|---|---|---|---|
+| S1 (K2 önceliği) | W_exam ≥ 2,0 olan eksik konu, her taze başarılı konunun üstünde | 30 çift | %100 | %100 | %100 |
+| S2 (K4) | Taze başarılı konu ilk 3'e girmez | 26 konu | %100 | %100 | %100 |
+
+**Yorum:**
+
+- **Ana profillerde M6 tüm kurallara %100 uyar.** Bu beklenen bir sonuçtur, çünkü profiller kurallar düşünülerek tasarlanmıştır (P3 Δt ≥ 30, P1 ve P5 Δt ≤ 5). Rapordaki uyarı geçerlidir: **yüksek kural uyumu bağımsız bir başarı kanıtı değildir**, tanımlı politika ile iç tutarlılığı gösterir.
+- **M1 Naive U1 ve U3'e hiç uyamaz** (%0), çünkü teşhis ve tekrar eylemi yoktur. K1 ve K3, naive yöntemin ifade edemediği iki politikadır.
+- **Gerçek bir uyumsuzluk bulundu: U3 (EK karma profil, %53,8).** Uzman kuralı başarılı bir konuya 10 günden sonra Tekrar önerir. Algoritmada ise Tekrar'ın başladığı gün başarıya bağlıdır, çünkü D toplamsaldır ve yüksek başarı (1 − S) terimini küçültür. Varsayılan ayarlarda (λ = 0,05, T_ideal = 7, DefThresh = 0,45) Tekrar'ın başladığı gün yaklaşık olarak:
+
+  | S | 0,70 | 0,75 | 0,80 | 0,85 | 0,90 | 0,95 | 1,00 |
+  |---|---|---|---|---|---|---|---|
+  | Tekrar başlangıcı (Δt, gün) | 9 | 11 | 14 | 18 | 22 | 28 | 36 |
+
+  İhlal örnekleri: N = 25, C = 25, Δt = 14 → Pekiştir; N = 30, C = 27, Δt = 11 → Pekiştir. Ana profillerde bu görünmez, çünkü orada başarılı konuların Δt'si ya ≤ 5 (P1, P5) ya da ≥ 30'dur (P3). EK profil Δt'yi 1–14 arasında yaydığı için uyumsuzluğu ortaya çıkarmıştır.
+- **Bu bir hata değil, bir tasarım kararıdır** ve danışmanla tartışılmalıdır. Algoritmanın davranışı "çok iyi öğrenilmiş konu daha geç tekrar edilir" biçiminde savunulabilir, ancak tek bir λ kullanıldığı için bu davranış unutma modelinden değil toplamsal D'nin yapısından gelmektedir. Seçenekler: (a) davranışı olduğu gibi kabul edip uzman kuralını başarıya bağlı aralıklı tekrar olarak güncellemek, (b) K3'e "S ≥ 0,70 ve Δt > T_tekrar ise Tekrar" biçiminde ayrı bir koşul eklemek, (c) λ'yı başarıya bağlı yapmak.
+- **F seans bu uyumsuzluğu büyütür** (%2,6), çünkü EK profilde Δt ≤ 14 olan konularda S_14 ≥ 1'dir ve F seans F aralıktan küçüktür.
+- **Sıralama kuralları ayırt edici değildir:** naive dahil tüm yöntemler %100 uyar ve örneklem küçüktür (30 çift, 26 konu). Ağır eksik konular (C/N < 0,5) ile taze başarılı konular (C/N ≥ 0,7) zaten çok farklı skorlar aldığı için bu kurallar yöntemleri ayırmaz.
+
 ---
 
 ## 10. Sınırlılıklar
@@ -371,17 +451,18 @@ StatusThresh, DefThresh ve gerçek eşik değiştiğinde sıralama değişmez (b
 6. Tüm sonuçlar ayar setindedir. Nihai değerlendirme için test seti ayrı tutulmaktadır.
 7. Duyarlılık analizi tek parametrelidir. Parametre etkileşimleri incelenmemiştir. N_min analizi raporda olmayan tek bir ek profile ve havuzlanmış 300 konuya dayanır.
 8. Sınıflandırmadaki yüksek Recall, P3 profilinin D değerlerinin DefThresh'e yakınlığına bağlıdır. w_a ≥ 0,60 veya DefThresh ≥ 0,55 olduğunda bu sonuç çöker.
-9. Raporda (7.1 Hedef 2, 7.3 madde 2) tanımlanan politika kural uyumu ölçütü henüz hesaplanmamıştır. Bu sürümdeki sonuçlar yalnızca gerçek eksik etiketine (Hedef 1) göredir.
+9. Sentetik veride S_14, θ'dan bağımsız üretilir. Bu yüzden F seans ile F aralık karşılaştırması (bölüm 9.4) F seansın aleyhinedir ve gerçek veride tekrarlanmalıdır.
+10. Politika kural uyumu (bölüm 9.5) iç tutarlılık ölçüsüdür, bağımsız başarı kanıtı değildir. Uzman kuralları da aynı yazar tarafından tanımlanmıştır ve sıralama kuralları küçük örneklemde ayırt edici değildir.
 
 ---
 
 ## 11. Açık işler (7–10. hafta)
 
-- **Politika kural uyumu (rapor 7.1 Hedef 2, 7.3 madde 2):** K1–K4 kararlarının bağımsız uzman kural setiyle örtüşme oranı, rapordaki K2 (W_exam ≥ 2,0 olan eksik konuların öncelikli olması) ve K4 (taze ve başarılı konunun ilk 3'e girmemesi) kontrolleri dahil.
-- F'nin oturum sayısından türetilen alternatifi (F_seans = 1 − min(1, S_14/4)) ile karşılaştırma (rapor 5.3, İP-3).
+- **Danışman kararı:** U3 uyumsuzluğu (bölüm 9.5). Çok başarılı konularda Tekrar'ın 10 gün yerine 14–36 günde başlaması kabul mü edilecek, yoksa K3'e ayrı bir koşul mu eklenecek?
+- Oturum sıklığının unutma hızını etkilediği bir veri üreticisiyle F seans ve F aralık karşılaştırmasının tekrarlanması.
 - Güç yasası ile üretilmiş veride çapraz test.
 - Zaman içinde adım adım simülasyon (P5, adaptasyon gecikmesi).
-- Sıralamadaki katkının R (unutma) ve F (çalışma aralığı) bileşenlerine ayrıştırılması.
+- Sıralamadaki katkının R (unutma) ve F (çalışma aralığı) bileşenlerine ayrıştırılması (sınıflandırma için kısmen yapıldı: λ = 0 ve w_f = 0 ayrı ayrı P3'ü kaçırır, bölüm 9.3 ve 9.4). Ölçek etkisinden bağımsız ayrıştırma için eşik yeniden ayarlanarak tekrarlanmalı.
 - Bayes düzeltmesinin etiket etkisinin orta örneklemde (N = 4–29) sınanması.
 - Parametre etkileşimlerinin incelenmesi (örneğin w_a ile DefThresh).
 - Test seti ile nihai değerlendirme (yalnızca ayarlar dondurulduktan sonra).

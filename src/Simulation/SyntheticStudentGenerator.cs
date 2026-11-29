@@ -41,6 +41,10 @@ public static class SyntheticStudentGenerator
             int dt = rng.Next(spec.DtMin, spec.DtMax + 1);
             int n = rng.Next(spec.NMin, spec.NMax + 1);
             int s14 = rng.Next(spec.S14Min, spec.S14Max + 1);
+            // Tutarlilik: son calisma 14 gunden eskiyse son 14 gunde oturum olamaz,
+            // 14 gun icindeyse en az bir oturum vardir. Yalnizca S14'u duzeltir,
+            // rastgele sayi sirasi degismez (diger tum degerler ayni kalir).
+            s14 = dt > 14 ? 0 : Math.Max(1, s14);
             double examWeight = rng.Next(2, 7) / 2.0;   // 1.0 ... 3.0
 
             double unutma = Math.Exp(-lambda * dt);

@@ -14,6 +14,9 @@ public static class Formulas
     public static double FrequencyGap(double dt, double tIdeal)
         => Math.Min(1.0, dt / tIdeal);
 
+    public static double FrequencyGapSessions(int sessionsLast14Days, double sessionTarget)
+        => 1.0 - Math.Min(1.0, sessionsLast14Days / sessionTarget);
+
     public static double Deficiency(double s, double r, double f, AlgorithmParameters p)
         => p.Wa * (1 - s) + p.Wr * (1 - r) + p.Wf * f;
 

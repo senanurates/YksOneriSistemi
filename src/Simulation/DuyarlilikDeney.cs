@@ -31,15 +31,6 @@ public static class DuyarlilikDeney
         public readonly List<double> Top3 = new();
     }
 
-    // N_min duyarliligi icin ek profil (raporda yok). Type alani yer tutucudur, uretimde kullanilmaz.
-    private static readonly ProfileSpec EkProfil = new(
-        ProfileType.P4_DusukOrneklem, "EK Karma Orneklem",
-        0.40, 0.95,   // theta
-        3, 30,        // N
-        0, 6,         // S14 (kullanilmiyor)
-        1, 14,        // dt
-        0.02, 0.06);  // lambda_uretici
-
     private static List<Senaryo> SenaryoListesi()
     {
         var d = new AlgorithmParameters();
@@ -306,7 +297,7 @@ public static class DuyarlilikDeney
 
         int gercekEksik = 0;
         for (int s = 0; s < SeedSayisi; s++)
-            foreach (var k in SyntheticStudentGenerator.Generate(EkProfil, ekBase + s))
+            foreach (var k in SyntheticStudentGenerator.Generate(Profiles.EkKarma, ekBase + s))
                 if (k.ThetaEtkin < 0.50) gercekEksik++;
         Console.WriteLine($"Gercek eksik konu: {gercekEksik}/{SeedSayisi * 10}");
 
@@ -318,7 +309,7 @@ public static class DuyarlilikDeney
             var p = new AlgorithmParameters() with { NMin = nmin };
             var c = new Sayac();
             for (int s = 0; s < SeedSayisi; s++)
-                foreach (var k in SyntheticStudentGenerator.Generate(EkProfil, ekBase + s))
+                foreach (var k in SyntheticStudentGenerator.Generate(Profiles.EkKarma, ekBase + s))
                 {
                     var r = RecommendationEngine.Evaluate(
                         new TopicProgress(k.Konu, k.N, k.C, k.Dt, k.ExamWeight), p);

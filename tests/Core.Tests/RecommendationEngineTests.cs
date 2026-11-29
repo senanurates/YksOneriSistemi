@@ -80,6 +80,45 @@ public class RecommendationEngineTests
         Assert.Equal(new[] { "S3", "S1", "S2", "S4", "S5" }, sirali);
     }
 
+    // Varsayilan (aralik) modda S14 verilse de sonuc degismez
+    [Fact]
+    public void AralikModu_S14Gozardi()
+    {
+        var a = Degerlendir(n: 45, c: 40, dt: 38);
+        var b = RecommendationEngine.Evaluate(
+            new TopicProgress("Konu", 45, 40, 38, SessionsLast14Days: 4), P);
+        Assert.Equal(a.Deficiency, b.Deficiency, 10);
+        Assert.Equal(a.Action, b.Action);
+    }
+
+    // Seans modunda senaryo 3: S14 = 4 ise F = 0, D = 0,327 < 0,45 -> Pekistir;
+    // S14 = 0 ise F = 1 ve sonuc aralik moduyla ayni (D = 0,53, Tekrar)
+    [Fact]
+    public void SeansModu_Senaryo3()
+    {
+        var ps = P with { FrequencyMode = FrequencyMode.Sessions };
+        var dort = RecommendationEngine.Evaluate(
+            new TopicProgress("Konu", 45, 40, 38, SessionsLast14Days: 4), ps);
+        var sifir = RecommendationEngine.Evaluate(
+            new TopicProgress("Konu", 45, 40, 38, SessionsLast14Days: 0), ps);
+
+        Assert.Equal(0.327, dort.Deficiency, 3);
+        Assert.Equal(StudyAction.DuzenliDenemeIlePekistir, dort.Action);
+        Assert.Equal(Degerlendir(n: 45, c: 40, dt: 38).Deficiency, sifir.Deficiency, 10);
+        Assert.Equal(StudyAction.Tekrar, sifir.Action);
+    }
+
+    // Seans modunda S14 zorunludur ve negatif olamaz
+    [Fact]
+    public void SeansModu_S14Eksik_HataFirlatir()
+    {
+        var ps = P with { FrequencyMode = FrequencyMode.Sessions };
+        Assert.Throws<ArgumentException>(() => RecommendationEngine.Evaluate(
+            new TopicProgress("Konu", 45, 40, 38), ps));
+        Assert.Throws<ArgumentException>(() => RecommendationEngine.Evaluate(
+            new TopicProgress("Konu", 45, 40, 38, SessionsLast14Days: -1), ps));
+    }
+
     [Fact]
     public void GecersizGirdi_HataFirlatir()
     {

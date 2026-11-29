@@ -30,4 +30,16 @@ public static class Profiles
         new(ProfileType.P4_DusukOrneklem,    "P4 DusukOrneklem",    0.10, 0.90,  1,  3, 0, 1,  1, 20, 0.02, 0.08),
         new(ProfileType.P5_DinamikGelisim,   "P5 DinamikGelisim",   0.40, 0.75, 50, 90, 5, 9,  1,  3, 0.05, 0.05, Dinamik: true),
     };
+
+    /// <summary>
+    /// Raporda olmayan ek karma orneklem profili (N 3-30, dt 1-14). N_min duyarliligi ve
+    /// politika uyumu deneylerinde kullanilir. Type alani yer tutucudur, uretimde kullanilmaz.
+    /// </summary>
+    public static readonly ProfileSpec EkKarma = new(
+        ProfileType.P4_DusukOrneklem, "EK Karma Orneklem",
+        0.40, 0.95,   // theta
+        3, 30,        // N
+        0, 6,         // S14
+        1, 14,        // dt
+        0.02, 0.06);  // lambda_uretici
 }
